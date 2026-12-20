@@ -1,0 +1,162 @@
+{
+  "title": "FDE Roadmap: Step by Step",
+  "cover": {
+    "title": "FDE banna hai? ==Start kahan se karein==",
+    "theme": "blue",
+    "art": [
+      "person",
+      "laptop",
+      "robot"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "FDE banna hai, par start kahan se karein? Python? AI? Client calls? Confusion normal hai. Aaj roadmap step by step.",
+      "speak": "FDE बनना है, पर start कहाँ से करें? Python? AI? Client calls? Confusion normal है. आज roadmap step by step.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Python?",
+            "cue": "Python",
+            "icon": "laptop"
+          },
+          {
+            "text": "AI?",
+            "cue": "AI",
+            "icon": "robot"
+          },
+          {
+            "text": "Client calls?",
+            "cue": "Client",
+            "icon": "chat"
+          },
+          {
+            "text": "Roadmap?",
+            "cue": "roadmap",
+            "icon": "pin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "what",
+      "say": "FDE matlab Forward Deployed Engineer. Palantir kehta hai ye role unhone shuru kiya. Engineer seedha customer ke saath kaam karta hai, unki asli problem solve karta hai.",
+      "speak": "FDE मतलब Forward Deployed Engineer. Palantir कहता है ये role उन्होंने शुरू किया. Engineer सीधा customer के साथ काम करता है, उनकी असली problem solve करता है.",
+      "show": {
+        "kind": "letters",
+        "items": [
+          {
+            "text": "Forward",
+            "cue": "Forward"
+          },
+          {
+            "text": "Deployed",
+            "cue": "Deployed"
+          },
+          {
+            "text": "Engineer",
+            "cue": "Engineer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "step1",
+      "say": "Step one: foundation. Sarvam AI ki ek Bengaluru FDSE posting strong Python maangti hai. Sarvam ki FDSE postings mein API integrations ka kaam bhi likha hai.",
+      "speak": "Step one: foundation. Sarvam AI की एक Bengaluru FDSE posting strong Python माँगती है. Sarvam की FDSE postings में API integrations का काम भी लिखा है.",
+      "show": {
+        "kind": "big",
+        "icon": "laptop",
+        "label": "Strong Python + API integrations",
+        "cue": "Python"
+      }
+    },
+    {
+      "id": "step2",
+      "say": "Step two: APIs se baat karna seekho. Request bhejo, status check karo, JSON padho. Yahi integration ka base hai.",
+      "speak": "Step two: APIs से बात करना सीखो. Request भेजो, status check करो, JSON पढ़ो. यही integration का base है.",
+      "show": {
+        "kind": "code",
+        "label": "Python: call a REST API",
+        "cue": "Request",
+        "lines": [
+          "import requests",
+          "url = \"https://api.example.com/v1\"",
+          "r = requests.get(url, timeout=10)",
+          "r.raise_for_status()",
+          "data = r.json()",
+          "print(data)"
+        ]
+      }
+    },
+    {
+      "id": "step3",
+      "say": "Step three: AI layer. Sarvam ki ek FDSE posting mein LLMs, agents, RAG, evals aur prompt design likhe hain.",
+      "speak": "Step three: AI layer. Sarvam की एक FDSE posting में LLMs, agents, RAG, evals और prompt design लिखे हैं.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "LLMs and agents",
+            "cue": "LLMs",
+            "icon": "robot"
+          },
+          {
+            "text": "RAG and evals",
+            "cue": "RAG",
+            "icon": "database"
+          },
+          {
+            "text": "Prompt design",
+            "cue": "prompt",
+            "icon": "chat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "step4",
+      "say": "Step four: customer skills. Customer ki problem samjho, documentation likho, product team ke saath kaam karo.",
+      "speak": "Step four: customer skills. Customer की problem समझो, documentation लिखो, product team के साथ काम करो.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Understand the customer problem",
+            "cue": "problem",
+            "icon": "person"
+          },
+          {
+            "text": "Write documentation",
+            "cue": "documentation",
+            "icon": "page"
+          },
+          {
+            "text": "Work with the product team",
+            "cue": "product",
+            "icon": "gear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Jald hi aa raha hai: Fake interview test se hack. Follow kar lo, miss mat karna. Tab tak, free interview lessons hamari website par hain.",
+      "speak": "जल्द ही आ रहा है: Fake interview test से hack. Follow कर लो, miss मत करना. तब तक, free interview lessons हमारी website पर हैं."
+    }
+  ],
+  "next": {
+    "title": "Fake coding test hacked 1Password's dev",
+    "short": "Fake interview test se hack",
+    "short_speak": "Fake interview test से hack",
+    "label": "Coming soon",
+    "art": [
+      "warning",
+      "laptop",
+      "key"
+    ]
+  },
+  "caption": "Sarvam AI ki real FDSE postings ke basis pe roadmap: Python, APIs, AI layer, phir customer skills. Tumhe inme se kaunsa step sabse mushkil lagta hai?\n\n▶️ Jald hi: Fake coding test hacked 1Password's dev. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#forwarddeployedengineer #fde #softwareengineering #aiengineering #techcareersindia"
+}
