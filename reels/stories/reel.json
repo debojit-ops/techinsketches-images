@@ -1,0 +1,184 @@
+{
+  "title": "FDE kya hota hai?",
+  "cover": {
+    "title": "BTech mein ho? ==Kya seekhein?==",
+    "theme": "purple",
+    "art": [
+      "laptop",
+      "person",
+      "robot"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "BTech kar rahe ho, aur abhi bhi confuse ho ki kaunsi tech seekhein? Ek role dekho: FDE, yaani Forward Deployed Engineer. Indeed ke mutabik, India mein iski postings June 2026 mein pichhle June se lagbhag 19 guna thi, aur August mein pichhle August se 6 guna se zyada. Ye growth hai, jobs ki ginti nahi.",
+      "speak": "BTech कर रहे हो, और अभी भी confuse हो कि कौनसी tech सीखें? एक role देखो: FDE, यानी Forward Deployed Engineer. Indeed के मुताबिक, India में इसकी postings June 2026 में पिछले June से लगभग उन्नीस गुना थी, और August में पिछले August से छह गुना से ज़्यादा. ये growth है, jobs की गिनती नहीं.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "text": "India, June 2026, ek saal pehle se (Indeed)",
+            "cue": "19",
+            "value": "19x"
+          },
+          {
+            "text": "August 2026, ek saal pehle se (Indeed)",
+            "cue": "6",
+            "value": "6x+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "what",
+      "say": "FDE ek software engineer hai jo seedha customer ke saath kaam karta hai. Wo product ko customer ke system mein jodkar live chalata hai.",
+      "speak": "FDE एक software engineer है जो सीधा customer के साथ काम करता है. वो product को customer के system में जोड़कर live चलाता है.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Software engineer",
+            "cue": "software",
+            "icon": "laptop"
+          },
+          {
+            "text": "Seedha customer ke saath",
+            "cue": "customer",
+            "icon": "person"
+          },
+          {
+            "text": "Unke system mein live",
+            "cue": "live",
+            "icon": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "why",
+      "say": "FDE kahan kaam aata hai? AI ko demo se nikaalkar asli system mein chalana mushkil hai, aur FDE isi kaam mein madad karta hai. Badi companies mein purane systems ek badi rukawat hain.",
+      "speak": "FDE कहाँ काम आता है? AI को demo से निकालकर असली system में चलाना मुश्किल है, और FDE इसी काम में मदद करता है. बड़ी companies में पुराने systems एक बड़ी रुकावट हैं.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Asli system",
+          "cue": "asli"
+        },
+        "items": [
+          {
+            "text": "AI demo",
+            "cue": "demo",
+            "icon": "robot"
+          },
+          {
+            "text": "FDE",
+            "cue": "fde",
+            "icon": "person"
+          },
+          {
+            "text": "Purane systems",
+            "cue": "purane",
+            "icon": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "say": "Teen badi cheezein chahiye. Coding, jaise Python ya JavaScript, aur product ko production tak le jaana. AI ka hands-on experience, jo kai FDE jobs mein maanga jaata hai. Aur customer ki problem samajhkar saaf baat karna.",
+      "speak": "तीन बड़ी चीज़ें चाहिए. Coding, जैसे Python या JavaScript, और product को production तक ले जाना. AI का hands-on experience, जो कई FDE jobs में मांगा जाता है. और customer की problem समझकर साफ़ बात करना.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Coding",
+            "cue": "coding",
+            "icon": "laptop",
+            "tags": [
+              "Python",
+              "JavaScript",
+              "Production"
+            ]
+          },
+          {
+            "text": "AI hands-on",
+            "cue": "ai",
+            "icon": "robot",
+            "tags": []
+          },
+          {
+            "text": "Customer se baat",
+            "cue": "customer",
+            "icon": "chat",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "you",
+      "say": "First ya second year mein ho? Ek language pakdo, aur ek project poora karo. Third year? Internship dhoondho. Final year? Ek AI project banao, jo kisi ki asli problem solve kare.",
+      "speak": "First या second year में हो? एक language पकड़ो, और एक project पूरा करो. Third year? Internship ढूंढो. Final year? एक AI project बनाओ, जो किसी की असली problem solve करे.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "1st, 2nd year: language + project",
+            "cue": "first",
+            "icon": "laptop"
+          },
+          {
+            "text": "3rd year: internship",
+            "cue": "third",
+            "icon": "folder"
+          },
+          {
+            "text": "Final year: AI project",
+            "cue": "final",
+            "icon": "robot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "truth",
+      "say": "Ek sach bhi sun lo: kai FDE jobs kuch saal ka experience maangti hain, isliye apply karne se pehle requirement zaroor dekh lo. Shuruaat full stack, backend ya AI engineer jaise role se kar sakte ho.",
+      "speak": "एक सच भी सुन लो: कई FDE jobs कुछ साल का experience मांगती हैं, इसलिए apply करने से पहले requirement ज़रूर देख लो. शुरुआत full stack, backend या AI engineer जैसे role से कर सकते हो.",
+      "show": {
+        "kind": "ladder",
+        "items": [
+          {
+            "text": "Full stack, backend, AI engineer",
+            "cue": "shuruaat"
+          },
+          {
+            "text": "Experience",
+            "cue": "experience"
+          },
+          {
+            "text": "FDE",
+            "cue": "fde"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Jald hi aa raha hai: FDE ka roadmap. Follow kar lo, miss mat karna. Tab tak, free interview lessons hamari website par hain.",
+      "speak": "जल्द ही आ रहा है: FDE का roadmap. Follow कर लो, miss मत करना. तब तक, free interview lessons हमारी website पर हैं."
+    }
+  ],
+  "next": {
+    "title": "FDE roadmap, step by step",
+    "short": "FDE ka roadmap",
+    "short_speak": "FDE का roadmap",
+    "label": "Coming soon",
+    "art": [
+      "laptop",
+      "robot",
+      "chat"
+    ]
+  },
+  "caption": "BTech kar rahe ho aur confuse ho ki kya seekhein? FDE, yaani Forward Deployed Engineer, ko samajh lo. Aap kaunse year mein ho?\n\n▶️ Jald hi: FDE roadmap, step by step. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#forwarddeployedengineer #aiengineer #btech #careeradvice #softwareengineer"
+}
