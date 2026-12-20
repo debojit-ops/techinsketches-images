@@ -1,0 +1,213 @@
+{
+  "title": "Fake coding test, real breach",
+  "cover": {
+    "title": "Fake coding test se ==1Password== mein entry?",
+    "theme": "orange",
+    "art": [
+      "laptop",
+      "warning",
+      "key"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "Recruiter bola: bas ek live coding challenge solve karo. Repo download kiya, run kiya. Familiar?",
+      "speak": "Recruiter बोला: बस एक live coding challenge solve करो. Repo download किया, run किया. Familiar?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Recruiter",
+            "cue": "Recruiter",
+            "icon": "chat"
+          },
+          {
+            "text": "Live challenge",
+            "cue": "challenge",
+            "icon": "page"
+          },
+          {
+            "text": "Repo download",
+            "cue": "download",
+            "icon": "folder"
+          },
+          {
+            "text": "Run karo",
+            "cue": "run",
+            "icon": "laptop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lure",
+      "say": "Company ki root-cause report, December 17: ek developer ko fake recruiter ne live coding challenge diya. Personal computer pe solve kiya, usme malicious code tha.",
+      "speak": "Company की root-cause report, December सत्रह: एक developer को fake recruiter ने live coding challenge दिया. Personal computer पे solve किया, उसमें malicious code था.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Fake recruiter ka message",
+            "cue": "recruiter",
+            "icon": "person"
+          },
+          {
+            "text": "Live coding challenge",
+            "cue": "challenge",
+            "icon": "laptop"
+          },
+          {
+            "text": "Challenge mein malicious code",
+            "cue": "malicious",
+            "icon": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssh",
+      "say": "Phir SSH se attacker company ke Linux device tak pahuncha, aur GitHub CLI token chura liya.",
+      "speak": "फिर SSH से attacker company के Linux device तक पहुँचा, और GitHub CLI token चुरा लिया.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Linux work device",
+          "cue": "Linux"
+        },
+        "items": [
+          {
+            "text": "SSH se entry",
+            "cue": "SSH",
+            "icon": "laptop"
+          },
+          {
+            "text": "GitHub CLI token",
+            "cue": "GitHub",
+            "icon": "key"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prod",
+      "say": "Token se private repos download hue. Phir malicious code ko release tag kiya, aur automation ne production mein deploy kar diya. 24 minute baad rollback hua.",
+      "speak": "Token से private repos download हुए. फिर malicious code को release tag किया, और automation ने production में deploy कर दिया. चौबीस minute बाद rollback हुआ.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "24 min",
+            "text": "Rollback se pehle live: 1Password report",
+            "cue": "minute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "impact",
+      "say": "Company ke mutabik vault data access ka evidence nahi mila, par kuch users ke naam, email, SRP verifiers aur kuch invitation aur recovery tokens gaye.",
+      "speak": "Company के मुताबिक vault data access का evidence नहीं मिला, पर कुछ users के नाम, email, SRP verifiers और कुछ invitation और recovery tokens गए.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Vault data",
+          "icon": "lock",
+          "cue": "vault",
+          "points": [
+            {
+              "text": "Access ka evidence nahi",
+              "cue": "evidence"
+            },
+            {
+              "text": "Company ke mutabik",
+              "cue": "mutabik"
+            }
+          ]
+        },
+        "b": {
+          "title": "User records",
+          "icon": "database",
+          "cue": "users",
+          "points": [
+            {
+              "text": "Naam, email",
+              "cue": "naam"
+            },
+            {
+              "text": "SRP verifiers",
+              "cue": "SRP"
+            },
+            {
+              "text": "Invitation, recovery token",
+              "cue": "recovery"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fix",
+      "say": "Fix: company devices pe inbound remote access block, release tag sirf automation banayega, aur har change ko pull request approval chahiye.",
+      "speak": "Fix: company devices पे inbound remote access block, release tag सिर्फ automation बनाएगा, और हर change को pull request approval चाहिए.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Inbound remote access",
+            "cue": "inbound",
+            "icon": "lock",
+            "tags": [
+              "Blocked"
+            ]
+          },
+          {
+            "text": "Release tags",
+            "cue": "automation",
+            "icon": "gear",
+            "tags": [
+              "Automation"
+            ]
+          },
+          {
+            "text": "Har change",
+            "cue": "approval",
+            "icon": "person",
+            "tags": [
+              "Pull request",
+              "Approval"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lesson",
+      "say": "Aapke liye lesson: take-home test ka code alag VM ya container mein chalao, jahan office ke tokens na hon.",
+      "speak": "आपके लिए lesson: take-home test का code अलग VM या container में चलाओ, जहाँ office के tokens ना हों.",
+      "show": {
+        "kind": "big",
+        "icon": "warning",
+        "label": "Test code: alag VM ya container",
+        "cue": "container"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Jald hi aa raha hai: p99 latency simple mein samjho. Follow kar lo, miss mat karna. Tab tak, free interview lessons hamari website par hain.",
+      "speak": "जल्द ही आ रहा है: p99 latency simple में समझो. Follow कर लो, miss मत करना. तब तक, free interview lessons हमारी website पर हैं."
+    }
+  ],
+  "next": {
+    "title": "What p99 latency means, and why it matters",
+    "short": "p99 latency simple mein samjho",
+    "short_speak": "p99 latency simple में समझो",
+    "label": "Coming soon",
+    "art": [
+      "clock",
+      "server",
+      "bulb"
+    ]
+  },
+  "caption": "1Password ki root-cause report ke mutabik ek fake live coding challenge se attacker production tak pahuncha. Aap unknown repo pehle kahan run karte ho: VM, container ya seedha laptop?\n\n▶️ Jald hi: What p99 latency means, and why it matters. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#cybersecurity #1password #fakejobscam #devsecops #supplychainsecurity"
+}
