@@ -1,0 +1,168 @@
+{
+  "title": "Vibe coding: real apps ka roadmap",
+  "cover": {
+    "title": "Vibe coding se ==real app== tak kaise?",
+    "theme": "purple",
+    "art": [
+      "robot",
+      "laptop",
+      "cloud"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "say": "AI se app banana hai, par start kahan se karein?",
+      "speak": "AI से app बनाना है, पर start कहाँ से करें?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Pehla app?",
+            "cue": "app"
+          },
+          {
+            "text": "Start kahan?",
+            "cue": "start"
+          },
+          {
+            "text": "Kaunsa AI?",
+            "cue": "AI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "say": "Vibe coding matlab AI ka code bina samjhe accept kar lena. Kabhi AI bug fix nahi kar paata.",
+      "speak": "Vibe coding मतलब AI का code बिना समझे accept कर लेना। कभी AI bug fix नहीं कर पाता।",
+      "show": {
+        "kind": "big",
+        "icon": "robot",
+        "label": "Vibe coding ki limits",
+        "cue": "Vibe"
+      }
+    },
+    {
+      "id": "s3",
+      "say": "Uske baad: basics, AI tool ke saath kaam, AI ka code check karna, data, logins, going live, aur app zinda rakhna.",
+      "speak": "उसके बाद: basics, AI tool के साथ काम, AI का code check करना, data, logins, going live, और app ज़िंदा रखना।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Basics jo skip nahi hote",
+            "icon": "page",
+            "cue": "basics"
+          },
+          {
+            "text": "AI tool ke saath kaam, code check",
+            "icon": "search",
+            "cue": "tool"
+          },
+          {
+            "text": "Data, logins, going live",
+            "icon": "database",
+            "cue": "data"
+          },
+          {
+            "text": "App zinda rakhna",
+            "icon": "gear",
+            "cue": "zinda"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "say": "AI page, component ya function ka pehla version likh sakta hai. Par app ko kya karna hai, woh prompt se pehle tum likho. Prompt mein passwords, keys mat daalo.",
+      "speak": "AI page, component या function का पहला version लिख सकता है। पर app को क्या करना है, वो prompt से पहले तुम लिखो। Prompt में passwords, keys मत डालो।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "AI ka kaam",
+          "icon": "robot",
+          "cue": "AI",
+          "points": [
+            {
+              "text": "Page ka pehla version",
+              "cue": "page"
+            },
+            {
+              "text": "Component ya function",
+              "cue": "component"
+            }
+          ]
+        },
+        "b": {
+          "title": "Tumhara kaam",
+          "icon": "person",
+          "cue": "tum",
+          "points": [
+            {
+              "text": "App kya karega, likho",
+              "cue": "app"
+            },
+            {
+              "text": "Prompt se pehle",
+              "cue": "prompt"
+            },
+            {
+              "text": "Passwords prompt mein nahi",
+              "cue": "passwords"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "say": "Reel save karo. Poora roadmap, free resources aur tick karne wale steps hamari website pe hain.",
+      "speak": "Reel save करो। पूरा roadmap, free resources और tick करने वाले steps हमारी website पे हैं।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Reel save karo",
+            "icon": "pin",
+            "cue": "save",
+            "tags": []
+          },
+          {
+            "text": "Free resources",
+            "icon": "folder",
+            "cue": "resources",
+            "tags": [
+              "Free"
+            ]
+          },
+          {
+            "text": "Tick karne wale steps",
+            "icon": "page",
+            "cue": "tick",
+            "tags": [
+              "Website"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Temporal API: Date ka replacement. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Temporal API: Date का replacement. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "JavaScript Temporal API: goodbye Date bugs",
+    "short": "Temporal API: Date ka replacement",
+    "short_speak": "Temporal API: Date का replacement",
+    "label": "Coming soon",
+    "art": [
+      "clock",
+      "laptop",
+      "gear"
+    ]
+  },
+  "caption": "vibe coding roadmap for beginners | how to build real apps with AI coding tools\n\nAI code likh deta hai, par app ko kya karna hai, woh tumhe tay karna hai. Tum abhi roadmap ke kis stage pe atke ho?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: JavaScript Temporal API: goodbye Date bugs. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#vibecoding #aicoding #developerroadmap #programming #techinhindi"
+}
