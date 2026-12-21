@@ -1,0 +1,129 @@
+{
+  "title": "Temporal API: Date bugs ka fix",
+  "cover": {
+    "title": "JavaScript Date ka ==month bug== khatam?",
+    "theme": "yellow",
+    "art": [
+      "clock",
+      "warning",
+      "laptop"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "JavaScript mein Date banaya, month diya 1, aur aaya February?",
+      "speak": "JavaScript में Date बनाया, month दिया one, और आया February?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "new Date()",
+            "cue": "Date"
+          },
+          {
+            "text": "month 1",
+            "cue": "month"
+          },
+          {
+            "text": "February?",
+            "cue": "February"
+          }
+        ]
+      }
+    },
+    {
+      "id": "problems",
+      "say": "MDN ke hisaab se Date mein month zero se shuru hota hai. Setters same object ko badal dete hain.",
+      "speak": "MDN के हिसाब से Date में month zero से शुरू होता है. Setters same object को बदल देते हैं.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Month zero se",
+            "icon": "clock",
+            "tags": [
+              "getMonth",
+              "0 to 11"
+            ],
+            "cue": "month"
+          },
+          {
+            "text": "Mutating setters",
+            "icon": "gear",
+            "tags": [
+              "same object"
+            ],
+            "cue": "Setters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temporal",
+      "say": "Iska fix hai Temporal. March 2026 mein ise Stage 4 mila, yaani ye ab JavaScript standard ka hissa ban raha hai.",
+      "speak": "इसका fix है Temporal. March 2026 में इसे Stage चार मिला, यानी ये अब JavaScript standard का हिस्सा बन रहा है.",
+      "show": {
+        "kind": "big",
+        "icon": "clock",
+        "label": "Temporal: Stage 4",
+        "cue": "Temporal"
+      }
+    },
+    {
+      "id": "support",
+      "say": "Igalia ke mutabik Firefox aur Chrome mein Temporal ship ho chuka hai. Baaki browsers mein pehle support check karo.",
+      "speak": "Igalia के मुताबिक Firefox और Chrome में Temporal ship हो चुका है. बाकी browsers में पहले support check करो.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "139",
+            "text": "Firefox version shipping Temporal (Igalia)",
+            "cue": "Firefox"
+          },
+          {
+            "value": "144",
+            "text": "Chrome version shipping Temporal (Igalia)",
+            "cue": "Chrome"
+          }
+        ]
+      }
+    },
+    {
+      "id": "code",
+      "say": "Ab month 1 se shuru hota hai. Aur add ek naya object return karta hai, original date same rehti hai.",
+      "speak": "अब month one से शुरू होता है. और add एक नया object return करता है, original date same रहती है.",
+      "show": {
+        "kind": "code",
+        "label": "PlainDate: month 1 se, immutable",
+        "cue": "add",
+        "lines": [
+          "const d = Temporal.PlainDate",
+          "  .from(\"2026-03-15\");",
+          "d.month; // 3",
+          "const n = d.add({ months: 1 });",
+          "n.toString(); // \"2026-04-15\"",
+          "d.toString(); // \"2026-03-15\""
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Terraform vs OpenTofu, kaunsa seekhein?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Terraform vs OpenTofu, कौनसा सीखें?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Terraform vs OpenTofu: which should you learn?",
+    "short": "Terraform vs OpenTofu, kaunsa seekhein?",
+    "short_speak": "Terraform vs OpenTofu, कौनसा सीखें?",
+    "label": "Coming soon",
+    "art": [
+      "cloud",
+      "server",
+      "gear"
+    ]
+  },
+  "caption": "JavaScript Temporal API explained in Hindi | Date month bug fix\n\nJavaScript Date mein month zero se shuru hota hai aur setters same object badal dete hain. Temporal yahi fix karta hai. Tumhe Date ka kaunsa bug sabse zyada pareshan karta hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Terraform vs OpenTofu: which should you learn?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#javascript #temporalapi #webdevelopment #programming #codinginhindi"
+}
