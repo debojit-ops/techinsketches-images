@@ -1,0 +1,141 @@
+{
+  "title": "p99 latency: average kyun dhokha",
+  "cover": {
+    "title": "Average fast, phir bhi app ==slow== kyun?",
+    "theme": "orange",
+    "art": [
+      "clock",
+      "server",
+      "warning"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "Dashboard pe average achha, phir bhi users bolte app slow hai?",
+      "speak": "Dashboard पे average अच्छा, फिर भी users बोलते app slow है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Average theek?",
+            "cue": "average"
+          },
+          {
+            "text": "Users naraz?",
+            "cue": "users"
+          },
+          {
+            "text": "App slow?",
+            "cue": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meaning",
+      "say": "p99 matlab: requests ko time se sort karo. Ninety-nine percent is time ke andar, sirf ek percent slow.",
+      "speak": "p-ninety-nine मतलब: requests को time से sort करो. Ninety-nine percent इस time के अंदर, सिर्फ एक percent slow.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Requests ko time se sort karo",
+            "icon": "clock",
+            "cue": "sort"
+          },
+          {
+            "text": "99% is time ke andar",
+            "icon": "server",
+            "cue": "Ninety-nine"
+          },
+          {
+            "text": "1% isse slow: yahi tail",
+            "icon": "warning",
+            "cue": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "say": "Google ke Tail at Scale paper mein: server aam taur pe ten ms mein reply karta hai, par p99 one second.",
+      "speak": "Google के Tail at Scale paper में: server आम तौर पे ten ms में reply करता है, पर p-ninety-nine one second.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Typical reply",
+          "icon": "clock",
+          "cue": "ten",
+          "points": [
+            {
+              "text": "Aam taur pe 10 ms",
+              "cue": "ms"
+            },
+            {
+              "text": "Paper ka example server",
+              "cue": "server"
+            }
+          ]
+        },
+        "b": {
+          "title": "p99 reply",
+          "icon": "warning",
+          "cue": "p99",
+          "points": [
+            {
+              "text": "1 second",
+              "cue": "second"
+            },
+            {
+              "text": "Sirf 1% requests",
+              "cue": "one"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fanout",
+      "say": "Ab ek user request ko sau servers se reply chahiye, har server sau mein ek baar slow. Paper ka hisaab: sixty-three percent requests ek second se zyada.",
+      "speak": "अब एक user request को सौ servers से reply चाहिए, हर server सौ में एक बार slow. Paper का हिसाब: sixty-three percent requests एक second से ज़्यादा.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "63%",
+            "text": "Requests >1s: paper's math, 100 servers",
+            "cue": "sixty-three"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fix",
+      "say": "Rare slow reply ab rare nahi raha. Sirf average mat dekho, p99 track karo.",
+      "speak": "Rare slow reply अब rare नहीं रहा. सिर्फ average मत देखो, p-ninety-nine track करो.",
+      "show": {
+        "kind": "quote",
+        "text": "Sirf average mat dekho, p99 track karo.",
+        "cue": "track"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Vibe coding roadmap. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Vibe coding roadmap. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Vibe coding: roadmap to real apps",
+    "short": "Vibe coding roadmap",
+    "short_speak": "Vibe coding roadmap",
+    "label": "Coming soon",
+    "art": [
+      "laptop",
+      "robot",
+      "warning"
+    ]
+  },
+  "caption": "p99 latency explained in Hindi | tail latency system design interview\n\nGoogle ke Tail at Scale paper mein: maan lo request ko sau servers se reply chahiye, har server sau mein ek baar slow. Tab bhi bada hissa ek second se zyada leta hai. Tumhare project mein p50, p95 ya p99 kya track hota hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Vibe coding: roadmap to real apps. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#p99latency #taillatency #systemdesign #softwareengineering #techinhindi"
+}
