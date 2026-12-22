@@ -1,0 +1,158 @@
+{
+  "title": "ATS 75% resumes reject karta hai?",
+  "cover": {
+    "title": "ATS 75% reject karta hai? ==Kisne gina?==",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "page",
+      "warning"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "ATS 75 percent resumes reject karta hai? RezScore ko iski published study nahi mili.",
+      "speak": "ATS seventy-five percent resumes reject करता है? RezScore को इसकी published study नहीं मिली।",
+      "show": {
+        "kind": "big",
+        "icon": "robot",
+        "label": "RezScore: study nahi mili",
+        "cue": "RezScore"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Phir bhi hum ATS score ke peeche raat nikaal dete hain. Auto-reject kab hota hai, kaise bachein?",
+      "speak": "फिर भी हम ATS score के पीछे रात निकाल देते हैं। Auto-reject कब होता है, कैसे बचें?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "ATS score?",
+            "cue": "score"
+          },
+          {
+            "text": "Auto-reject?",
+            "cue": "Auto-reject"
+          },
+          {
+            "text": "Kaise bachein?",
+            "cue": "kaise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Enhancv ke interviews mein 25 mein se 23 US recruiters bole: formatting ya content pe auto-reject nahi. Sample chhota.",
+      "speak": "Enhancv के interviews में twenty-five में से twenty-three US recruiters बोले: formatting या content पे auto-reject नहीं। Sample छोटा।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "23/25",
+            "text": "Format/content auto-reject nahi (Enhancv)",
+            "cue": "23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Baaki 2 ke system kam match ya experience pe reject karte the. Par resume ke saath aksar form bhi: location, experience, visa.",
+      "speak": "बाकी two के system कम match या experience पे reject करते थे। पर resume के साथ अक्सर form भी: location, experience, visa.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Resume",
+            "icon": "page",
+            "cue": "resume"
+          },
+          {
+            "text": "Aksar form bhi",
+            "icon": "browser",
+            "cue": "form"
+          }
+        ],
+        "seen": 0
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Greenhouse naam ke ATS ke kuch plans mein company chahe toh rule laga sakti hai: visa chahiye chuna, toh auto-reject. Ye hai knockout question.",
+      "speak": "Greenhouse नाम के ATS के कुछ plans में company चाहे तो rule लगा सकती है: visa चाहिए चुना, तो auto-reject. ये है knockout question.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Resume",
+            "icon": "page",
+            "cue": "ATS"
+          },
+          {
+            "text": "Aksar form bhi",
+            "icon": "browser",
+            "cue": "ATS"
+          },
+          {
+            "text": "Company ka rule",
+            "icon": "gear",
+            "cue": "rule"
+          },
+          {
+            "text": "Auto-reject",
+            "icon": "warning",
+            "cue": "auto-reject"
+          }
+        ],
+        "seen": 2
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Isliye form dhyan se, sach bharo, resume simple aur role se match rakho. Score se pehle dropdown check karo.",
+      "speak": "इसलिए form ध्यान से, सच भरो, resume simple और role से match रखो। Score से पहले dropdown check करो।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Form dhyan se, sach bharo",
+            "icon": "browser",
+            "cue": "form"
+          },
+          {
+            "text": "Resume simple, role se match",
+            "icon": "page",
+            "cue": "resume"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Pay button do baar dabaya?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Pay बटन दो बार दबाया?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Paid twice? The double-tap interview question",
+    "short": "Pay button do baar dabaya?",
+    "short_speak": "Pay बटन दो बार दबाया?",
+    "label": "Coming soon",
+    "art": [
+      "card",
+      "key",
+      "server"
+    ]
+  },
+  "caption": "Does ATS reject 75% of resumes? ATS resume myth for freshers | knockout questions in job forms\n\nRezScore ne research khangali, 75% ke peeche koi study nahi mili (ye company resume tools bechti hai). Tumne kabhi form ka koi sawaal bina padhe bhara hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Paid twice? The double-tap interview question. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#atsresume #resumetips #placementpreparation #freshers #jobsearch"
+}
