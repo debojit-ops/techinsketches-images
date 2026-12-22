@@ -1,0 +1,206 @@
+{
+  "title": "Terraform ya OpenTofu seekhein?",
+  "cover": {
+    "title": "Password state mein! ==Terraform ya Tofu?==",
+    "theme": "purple",
+    "art": [
+      "key",
+      "page",
+      "lock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Sensitive mark kiya password bhi Terraform aur OpenTofu state file mein save karte hain.",
+      "speak": "Sensitive mark किया password भी Terraform और OpenTofu state file में save करते हैं.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Password",
+            "icon": "key",
+            "cue": "password"
+          },
+          {
+            "text": "Terraform / Tofu",
+            "icon": "gear",
+            "cue": "Terraform"
+          },
+          {
+            "text": "State file",
+            "icon": "page",
+            "cue": "state"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "State file infra ka record hai. Pehle Terraform seekhein ya OpenTofu? Fark kya?",
+      "speak": "State file infra का record है. पहले Terraform सीखें या OpenTofu? फ़र्क क्या?",
+      "show": {
+        "kind": "chips",
+        "icon": "person",
+        "items": [
+          {
+            "text": "State file",
+            "icon": "page",
+            "cue": "State"
+          },
+          {
+            "text": "Terraform?",
+            "icon": "gear",
+            "cue": "Terraform"
+          },
+          {
+            "text": "OpenTofu?",
+            "icon": "gear",
+            "cue": "OpenTofu"
+          },
+          {
+            "text": "Fark kya?",
+            "icon": "chat",
+            "cue": "Fark"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Dono ke main commands same: init, plan, apply. OpenTofu, Terraform ke code se nikla fork hai. Kyun?",
+      "speak": "दोनों के main commands same: init, plan, apply. OpenTofu, Terraform के code से निकला fork है. क्यों?",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "init: folder ready karo",
+            "icon": "folder",
+            "cue": "init"
+          },
+          {
+            "text": "plan: changes pehle dekho",
+            "icon": "eye",
+            "cue": "plan"
+          },
+          {
+            "text": "apply: changes laagu karo",
+            "icon": "cloud",
+            "cue": "apply"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "2023 mein HashiCorp Terraform ke naye versions MPL se BSL licence pe laaya. Production use allowed, competing hosted ya embedded product nahi. OpenTofu MPL pe raha.",
+      "speak": "2023 में HashiCorp Terraform के नए versions MPL से BSL licence पे लाया. Production use allowed, competing hosted या embedded product नहीं. OpenTofu MPL पे रहा.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Terraform",
+          "icon": "gear",
+          "cue": "Terraform",
+          "points": [
+            {
+              "text": "MPL 2.0 se BSL 1.1",
+              "cue": "BSL"
+            },
+            {
+              "text": "Production use allowed",
+              "cue": "Production"
+            },
+            {
+              "text": "Rival hosted/embedded: no",
+              "cue": "hosted"
+            }
+          ]
+        },
+        "b": {
+          "title": "OpenTofu",
+          "icon": "users",
+          "cue": "OpenTofu",
+          "points": [
+            {
+              "text": "MPL 2.0 licence",
+              "cue": "raha"
+            },
+            {
+              "text": "Open source",
+              "cue": "raha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Ab state: Terraform mein encryption storage backend pe depend karti hai. OpenTofu mein built-in, par khud on karni hogi. Key khoyi, state padhi nahi jaayegi.",
+      "speak": "अब state: Terraform में encryption storage backend पे depend करती है. OpenTofu में built-in, पर खुद on करनी होगी. Key खोई, state पढ़ी नहीं जाएगी.",
+      "show": {
+        "kind": "code",
+        "label": "OpenTofu snippet (key setup alag)",
+        "cue": "OpenTofu",
+        "lines": [
+          "terraform {",
+          "  encryption {",
+          "    state {",
+          "      method = method.aes_gcm.main",
+          "    }",
+          "  }",
+          "}"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Exam ya job Terraform maange, toh wahi. Open source chahiye, toh OpenTofu. Main commands same, licence aur state encryption alag.",
+      "speak": "Exam या job Terraform माँगे, तो वही. Open source चाहिए, तो OpenTofu. Main commands same, licence और state encryption अलग.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Exam ya job: Terraform",
+            "icon": "page",
+            "cue": "Terraform",
+            "tags": [
+              "BSL 1.1"
+            ]
+          },
+          {
+            "text": "Open source: OpenTofu",
+            "icon": "users",
+            "cue": "OpenTofu",
+            "tags": [
+              "MPL 2.0"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: ATS 75% resumes reject karta hai?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: ATS 75% resumes रिजेक्ट करता है?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Does ATS really reject 75% of resumes?",
+    "short": "ATS 75% resumes reject karta hai?",
+    "short_speak": "ATS 75% resumes रिजेक्ट करता है?",
+    "label": "Coming soon",
+    "art": [
+      "page",
+      "robot",
+      "search"
+    ]
+  },
+  "caption": "Terraform vs OpenTofu which to learn first | BSL vs MPL licence, state encryption\n\nMain commands same, par licence aur state encryption alag. OpenTofu mein encryption on karne se pehle official docs padho: key khoyi toh state padhi nahi jaayegi. Tum kis se start karoge, Terraform ya OpenTofu?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Does ATS really reject 75% of resumes?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#terraform #opentofu #devops #codinginhindi #techinhindi"
+}
