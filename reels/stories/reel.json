@@ -1,0 +1,191 @@
+{
+  "title": "Double payment kaise rokoge?",
+  "cover": {
+    "title": "Payment timeout: ==paisa kata ya nahi?==",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "card",
+      "warning"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Timeout aaya. Payment fail hui, ya sirf reply kho gaya? App ko nahi pata.",
+      "speak": "Timeout आया. Payment fail हुई, या सिर्फ reply खो गया? App को नहीं पता.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Payment fail",
+          "icon": "card",
+          "cue": "fail",
+          "points": [
+            {
+              "text": "Charge nahi hua",
+              "cue": "fail"
+            },
+            {
+              "text": "App pe: timeout",
+              "cue": "App"
+            }
+          ]
+        },
+        "b": {
+          "title": "Reply kho gaya",
+          "icon": "envelope",
+          "cue": "reply",
+          "points": [
+            {
+              "text": "Charge ho chuka",
+              "cue": "kho"
+            },
+            {
+              "text": "App pe: timeout",
+              "cue": "pata"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "User dobara Pay dabata hai, aur double charge ho sakta hai. Ise rokoge kaise?",
+      "speak": "User दोबारा Pay दबाता है, और double charge हो सकता है. इसे रोकोगे कैसे?",
+      "show": {
+        "kind": "chips",
+        "icon": "person",
+        "items": [
+          {
+            "text": "Dobara Pay",
+            "cue": "dobara",
+            "icon": "phone"
+          },
+          {
+            "text": "Double charge?",
+            "cue": "double",
+            "icon": "card"
+          },
+          {
+            "text": "Kaise rokoge?",
+            "cue": "rokoge",
+            "icon": "shield"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "App har payment ke liye ek unique key banati hai. Request ke saath key server tak jaati hai.",
+      "speak": "App हर payment के लिए एक unique key बनाती है. Request के साथ key server तक जाती है.",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "App",
+            "cue": "App",
+            "icon": "phone"
+          },
+          {
+            "text": "Unique key",
+            "cue": "unique",
+            "icon": "key"
+          },
+          {
+            "text": "Server",
+            "cue": "server",
+            "icon": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Pehli request poori hui. Server ne result key ke saath save kiya. Par reply raaste mein kho gaya.",
+      "speak": "पहली request पूरी हुई. Server ने result key के साथ save किया. पर reply रास्ते में खो गया.",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "App",
+            "cue": "Server",
+            "icon": "phone"
+          },
+          {
+            "text": "Unique key",
+            "cue": "Server",
+            "icon": "key"
+          },
+          {
+            "text": "Server",
+            "cue": "Server",
+            "icon": "server"
+          },
+          {
+            "text": "Key + result",
+            "cue": "result",
+            "icon": "database"
+          },
+          {
+            "text": "Reply kho gaya",
+            "cue": "reply",
+            "icon": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Ab app retry karti hai, same key ke saath. Server key pehchanta hai: naya charge nahi, saved result wapas. Stripe docs mein yahi idempotency key hai.",
+      "speak": "अब app retry करती है, same key के साथ. Server key पहचानता है: नया charge नहीं, saved result वापस. Stripe docs में यही idempotency key है.",
+      "show": {
+        "kind": "code",
+        "label": "Stripe API v1 (backend): same key",
+        "cue": "retry",
+        "lines": [
+          "# Pehli request",
+          "Idempotency-Key: KG5LxwFBepaKHyUD",
+          "# Retry: same key, same data",
+          "Idempotency-Key: KG5LxwFBepaKHyUD",
+          "# Saved result wapas"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Timeout aaye? Key expire hone se pehle wahi request dobara bhejo. Interview mein bolo: key har payment ki hoti hai, har tap ki nahi.",
+      "speak": "Timeout आए? Key expire होने से पहले वही request दोबारा भेजो. Interview में बोलो: key हर payment की होती है, हर tap की नहीं.",
+      "show": {
+        "kind": "quote",
+        "text": "Key har payment ki hoti hai, har tap ki nahi.",
+        "cue": "bolo"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Instagram agli Reel kaise chunta hai?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Instagram अगली Reel कैसे चुनता है?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "How Instagram picks your next Reel",
+    "short": "Instagram agli Reel kaise chunta hai?",
+    "short_speak": "Instagram अगली Reel कैसे चुनता है?",
+    "label": "Coming soon",
+    "art": [
+      "phone",
+      "eye",
+      "chart"
+    ]
+  },
+  "caption": "How to prevent double payment | idempotency key explained for backend interview preparation\n\nRetry pe same idempotency key, naye payment pe nayi key. Tum key kahan banaoge: app mein ya backend pe, aur kyun?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: How Instagram picks your next Reel. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#backenddeveloper #interviewquestions #systemdesign #placementpreparation #techinhindi"
+}
