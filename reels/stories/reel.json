@@ -1,0 +1,174 @@
+{
+  "title": "Instagram Reel kaise chunta hai?",
+  "cover": {
+    "title": "Reel share ki, ==clue Instagram ko?==",
+    "theme": "purple",
+    "art": [
+      "phone",
+      "search",
+      "chart"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Tumne cricket Reel share ki. Clue Instagram ko mila?",
+      "speak": "तुमने cricket Reel share की। Clue Instagram को मिला?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Cricket Reel",
+            "cue": "Reel",
+            "icon": "phone"
+          },
+          {
+            "text": "Share",
+            "cue": "share",
+            "icon": "swap"
+          },
+          {
+            "text": "Instagram?",
+            "cue": "Instagram",
+            "icon": "eye"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Par Instagram agli Reel chunta kaise hai? Mote taur pe do steps: feed badalne mein bhi kaam ke.",
+      "speak": "पर Instagram अगली Reel चुनता कैसे है? मोटे तौर पे दो steps: feed बदलने में भी काम के।",
+      "show": {
+        "kind": "big",
+        "icon": "search",
+        "text": "Agli Reel: 2 main steps",
+        "label": "Agli Reel: 2 main steps",
+        "cue": "steps"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Pehle Instagram woh Reels dhoondhta hai jo tumhe shayad pasand aayein. Ban gayi shortlist.",
+      "speak": "पहले Instagram वो Reels ढूँढता है जो तुम्हें शायद पसंद आएँ। बन गई shortlist।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Instagram",
+            "cue": "Instagram",
+            "icon": "phone"
+          },
+          {
+            "text": "Shayad pasand",
+            "cue": "shayad",
+            "icon": "search"
+          },
+          {
+            "text": "Shortlist",
+            "cue": "shortlist",
+            "icon": "folder"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Par upar kaunsi aaye? Shortlist ki har Reel pe Instagram ka guess: tum reshare karoge? Poori dekhoge? Like karoge? Clue? Tumhare likes, saves, shares.",
+      "speak": "पर ऊपर कौनसी आए? Shortlist की हर Reel पे Instagram का guess: तुम reshare करोगे? पूरी देखोगे? Like करोगे? Clue? तुम्हारे likes, saves, shares।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Shortlist pe guess",
+          "cue": "guess"
+        },
+        "items": [
+          {
+            "text": "Reshare karoge?",
+            "cue": "reshare",
+            "icon": "swap"
+          },
+          {
+            "text": "Poori dekhoge?",
+            "cue": "Poori",
+            "icon": "clock"
+          },
+          {
+            "text": "Like karoge?",
+            "cue": "Like",
+            "icon": "bulb"
+          },
+          {
+            "text": "Clue: activity",
+            "cue": "Clue",
+            "icon": "person"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Order isi andaaze se: Reel tumhe kitni interesting lagegi. Instagram Reels ka basic idea: pehle candidates gather karo, phir predicted actions se rank karo.",
+      "speak": "Order इसी अंदाज़े से: Reel तुम्हें कितनी interesting लगेगी। Instagram Reels का basic idea: पहले candidates gather करो, फिर predicted actions से rank करो।",
+      "show": {
+        "kind": "quote",
+        "text": "Reels: pehle candidates gather, phir predicted actions se rank.",
+        "cue": "candidates"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Reel share ki, clue Instagram ko mila. Aur clue do: Pasand pe like, save, share. Jo pasand nahi, uspe Not Interested.",
+      "speak": "Reel share की, clue Instagram को मिला। और clue दो: पसंद पे like, save, share। जो पसंद नहीं, उसपे Not Interested।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Share ek clue",
+            "cue": "clue",
+            "icon": "swap"
+          },
+          {
+            "text": "Jo pasand hai",
+            "cue": "Pasand",
+            "icon": "bulb",
+            "tags": [
+              "Like",
+              "Save",
+              "Share"
+            ]
+          },
+          {
+            "text": "Jo nahi: Not Interested",
+            "cue": "Not",
+            "icon": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Job bond sign kiya? Quit possible?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Job bond साइन किया? Quit possible?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Signed a job bond? Can you still quit?",
+    "short": "Job bond sign kiya? Quit possible?",
+    "short_speak": "Job bond साइन किया? Quit possible?",
+    "label": "Coming soon",
+    "art": [
+      "page",
+      "lock",
+      "coin"
+    ]
+  },
+  "caption": "How Instagram Reels algorithm works | how Instagram picks your next Reel\n\nMote taur pe pehle shortlist, phir ranking: Instagram ne apni \"Instagram Ranking Explained\" post mein Reels ke liye yahi bataya hai. Tumhari feed abhi kis topic se bhari hai, aur kya woh tumne khud chuna tha?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Signed a job bond? Can you still quit?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#instagramalgorithm #instagramreels #machinelearning #btech #techinhindi"
+}
