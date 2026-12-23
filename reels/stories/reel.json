@@ -1,0 +1,181 @@
+{
+  "title": "Context vs Prompt Engineering",
+  "cover": {
+    "title": "AI ko project ==kitna batana== chahiye?",
+    "theme": "purple",
+    "art": [
+      "robot",
+      "database",
+      "battery-low"
+    ]
+  },
+  "series": "AI Without the Hype",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "AI ko poora project bata diya? Phir bhi jawab bigad sakta hai.",
+      "speak": "AI को पूरा project बता दिया? फिर भी जवाब बिगड़ सकता है।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "AI",
+            "cue": "AI",
+            "icon": "robot"
+          },
+          {
+            "text": "Poora project",
+            "cue": "project",
+            "icon": "folder"
+          },
+          {
+            "text": "Jawab?",
+            "cue": "jawab",
+            "icon": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stay",
+      "beat": "stay",
+      "say": "Problem sirf prompt nahi, context bhi ho sakta hai. Par kitna context sahi hai?",
+      "speak": "Problem सिर्फ़ prompt नहीं, context भी हो सकता है। पर कितना context सही है?",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Problem kahan?",
+          "cue": "Problem"
+        },
+        "items": [
+          {
+            "text": "Prompt?",
+            "cue": "prompt",
+            "icon": "chat"
+          },
+          {
+            "text": "Context?",
+            "cue": "context",
+            "icon": "database"
+          }
+        ]
+      }
+    },
+    {
+      "id": "versus",
+      "beat": "build",
+      "say": "Prompt engineering matlab instructions likhna aur organize karna. Context engineering usse aage hai: model ke saamne ke saare tokens curate karna.",
+      "speak": "Prompt engineering मतलब instructions लिखना और organize करना। Context engineering उससे आगे है: model के सामने के सारे tokens curate करना।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Prompt Eng.",
+          "icon": "chat",
+          "cue": "Prompt",
+          "points": [
+            {
+              "text": "Instructions likhna",
+              "cue": "likhna"
+            },
+            {
+              "text": "Organize karna",
+              "cue": "organize"
+            }
+          ]
+        },
+        "b": {
+          "title": "Context Eng.",
+          "icon": "database",
+          "cue": "Context",
+          "points": [
+            {
+              "text": "Prompt se aage",
+              "cue": "aage"
+            },
+            {
+              "text": "Saare tokens curate",
+              "cue": "curate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rot",
+      "beat": "build",
+      "say": "Problem hai context rot. Context badhne ke saath model ka recall aksar kamzor hota hai, alag models mein alag had tak.",
+      "speak": "Problem है context rot। Context बढ़ने के साथ model का recall अक्सर कमज़ोर होता है, अलग models में अलग हद तक।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Context badhta hai",
+            "cue": "badhne",
+            "icon": "database"
+          },
+          {
+            "text": "Recall aksar kamzor hota hai",
+            "cue": "kamzor",
+            "icon": "battery-low"
+          }
+        ]
+      }
+    },
+    {
+      "id": "budget",
+      "beat": "reveal",
+      "say": "Anthropic ke mutabik LLMs ka ek attention budget hota hai. Har naya token budget se kharch karta hai. Goal: sabse chhota set of high-signal tokens.",
+      "speak": "Anthropic के मुताबिक LLMs का एक attention budget होता है। हर नया token budget से खर्च करता है। Goal: सबसे छोटा set of high-signal tokens।",
+      "show": {
+        "kind": "big",
+        "icon": "battery-low",
+        "label": "Smallest set of high-signal tokens",
+        "cue": "budget"
+      }
+    },
+    {
+      "id": "practice",
+      "beat": "payoff",
+      "say": "Toh bada repo poora paste karna zaroori nahi. Tool access wale agent ko file paths do. Zaroorat pe woh data load kare.",
+      "speak": "तो बड़ा repo पूरा paste करना ज़रूरी नहीं। Tool access वाले agent को file paths दो। ज़रूरत पे वो data load करे।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Tool access wala agent",
+            "cue": "Tool",
+            "icon": "robot"
+          },
+          {
+            "text": "File paths do",
+            "cue": "paths",
+            "icon": "folder"
+          },
+          {
+            "text": "Zaroorat pe tool se load",
+            "cue": "load",
+            "icon": "gear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Terraform vs OpenTofu, kaunsa seekhein?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Terraform vs OpenTofu, कौनसा सीखें?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Terraform vs OpenTofu: which should you learn?",
+    "short": "Terraform vs OpenTofu, kaunsa seekhein?",
+    "short_speak": "Terraform vs OpenTofu, कौनसा सीखें?",
+    "label": "Coming soon",
+    "art": [
+      "cloud",
+      "server",
+      "gear"
+    ]
+  },
+  "caption": "Context engineering vs prompt engineering explained in Hindi | AI agents, context rot\n\nSirf prompt achha likhna kaafi nahi hai. Model ke saamne kaunse tokens hain, yeh bhi matter karta hai. Tum apne AI agent ko project ka context kaise dete ho: poora repo paste karke ya sirf zaroori files?\n\n🎬 AI Without the Hype\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Terraform vs OpenTofu: which should you learn?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#contextengineering #promptengineering #aiagents #softwareengineering #techinhindi"
+}
