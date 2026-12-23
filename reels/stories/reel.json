@@ -1,0 +1,186 @@
+{
+  "title": "Replicas vs Shards: Kab Kaunsa?",
+  "cover": {
+    "title": "Replicas ya shards: ==kab kaunsa==?",
+    "theme": "blue",
+    "art": [
+      "database",
+      "server",
+      "search"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Users badhe, search slow ho gayi. Replicas ya shards: kaunsa madad kar sakta hai?",
+      "speak": "Users बढ़े, search slow हो गई. Replicas या shards: कौनसा मदद कर सकता है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Users badhe",
+            "cue": "Users"
+          },
+          {
+            "text": "Slow search",
+            "cue": "slow"
+          },
+          {
+            "text": "Replicas?",
+            "cue": "Replicas"
+          },
+          {
+            "text": "Shards?",
+            "cue": "shards"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Dono scaling ke tareeke hain, par kaam alag. Tum kaunsa chunoge, aur kyun?",
+      "speak": "दोनों scaling के तरीके हैं, पर काम अलग. तुम कौनसा चुनोगे, और क्यों?",
+      "show": {
+        "kind": "big",
+        "icon": "balancer",
+        "label": "Kaunsa chunoge, aur kyun?",
+        "cue": "kaunsa"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Shard matlab data ka tukda. Har shard mein alag data. Replica matlab usi shard ki poori copy, kisi doosre node par.",
+      "speak": "Shard मतलब data का टुकड़ा. हर shard में अलग data. Replica मतलब उसी shard की पूरी copy, किसी दूसरे node पर.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Shard",
+          "icon": "database",
+          "cue": "Shard",
+          "points": [
+            {
+              "text": "Data ka ek tukda",
+              "cue": "tukda"
+            },
+            {
+              "text": "Har shard mein alag data",
+              "cue": "alag"
+            }
+          ]
+        },
+        "b": {
+          "title": "Replica",
+          "icon": "folder",
+          "cue": "Replica",
+          "points": [
+            {
+              "text": "Shard ki poori copy",
+              "cue": "copy"
+            },
+            {
+              "text": "Doosre node par",
+              "cue": "node"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Qdrant docs kehte hain: node query ko relevant shards tak bhejta hai, yaani fan out, phir partial results merge karta hai.",
+      "speak": "Qdrant docs कहते हैं: node query को relevant shards तक भेजता है, यानी fan out, फिर partial results merge करता है.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Query ek node par aati hai",
+            "icon": "search",
+            "cue": "query"
+          },
+          {
+            "text": "Relevant shards tak fan out",
+            "icon": "database",
+            "cue": "shards"
+          },
+          {
+            "text": "Partial results merge",
+            "icon": "gear",
+            "cue": "merge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Elastic ke hisaab se search shard ki koi bhi active copy serve kar sakti hai. Par har write replicas par bhi jaata hai.",
+      "speak": "Elastic के हिसाब से search shard की कोई भी active copy serve कर सकती है. पर हर write replicas पर भी जाता है.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Search (read)",
+          "icon": "search",
+          "cue": "search",
+          "points": [
+            {
+              "text": "Koi bhi active copy",
+              "cue": "active"
+            },
+            {
+              "text": "Load bant sakta hai",
+              "cue": "serve"
+            }
+          ]
+        },
+        "b": {
+          "title": "Write",
+          "icon": "page",
+          "cue": "write",
+          "points": [
+            {
+              "text": "Replicas par bhi jaata hai",
+              "cue": "replicas"
+            },
+            {
+              "text": "Sirf ek copy par nahi",
+              "cue": "jaata"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Reads ka load zyada hai, toh replicas. Data ek node mein nahi samata, toh shards. Par pehle bottleneck naapo.",
+      "speak": "Reads का load ज़्यादा है, तो replicas. Data एक node में नहीं समाता, तो shards. पर पहले bottleneck नापो.",
+      "show": {
+        "kind": "quote",
+        "text": "Reads ka load zyada: replicas. Data ek node se bada: shards.",
+        "cue": "load"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: p99 latency simple mein samjho. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: p99 latency simple में समझो. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "What p99 latency means, and why it matters",
+    "short": "p99 latency simple mein samjho",
+    "short_speak": "p99 latency simple में समझो",
+    "label": "Coming soon",
+    "art": [
+      "clock",
+      "server",
+      "bulb"
+    ]
+  },
+  "caption": "Replicas vs shards difference | system design database scaling explained in Hinglish\n\nShards data ko todte hain, replicas reads ko baant sakte hain. Dhyan rahe: write chal raha ho, tab copies thodi der alag ho sakti hain. Aapke project mein bottleneck kya tha: data size ya read load?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: What p99 latency means, and why it matters. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#systemdesign #database #sharding #btech #techinhindi"
+}
