@@ -1,0 +1,185 @@
+{
+  "title": "Internship fee maange? Pehle ruko",
+  "cover": {
+    "title": "Internship ke liye ==₹1,594 fee==? Ruko",
+    "theme": "orange",
+    "art": [
+      "envelope",
+      "coin",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Internship mil gayi. Stipend 23 hazaar. Bas pehle 1,594 rupaye bharo. Pay karoge?",
+      "speak": "Internship मिल गयी। Stipend तेईस हज़ार। बस पहले पंद्रह-सौ-चौरानवे रुपये भरो। Pay करोगे?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "₹23K",
+            "text": "Offer mein likha monthly stipend",
+            "cue": "Stipend"
+          },
+          {
+            "value": "₹1,594",
+            "text": "Pehle maangi gayi internship fee",
+            "cue": "1,594"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Business Today ne May 2026 mein aisa hi offer report kiya. Pay se pehle teen checks karo.",
+      "speak": "Business Today ने May 2026 में ऐसा ही offer report किया। Pay से पहले तीन checks करो।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Fee kyun?",
+            "icon": "coin",
+            "cue": "Pay"
+          },
+          {
+            "text": "Sender kaun?",
+            "icon": "envelope",
+            "cue": "teen"
+          },
+          {
+            "text": "Offer asli?",
+            "icon": "search",
+            "cue": "checks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Pehla check: fee. AICTE portal par organisations student se applying, selection ya placement ki fee nahi le sakte.",
+      "speak": "पहला check: fee। AICTE portal पर organisations student से applying, selection या placement की fee नहीं ले सकते।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "AICTE portal",
+          "cue": "AICTE"
+        },
+        "items": [
+          {
+            "text": "Applying: ₹0",
+            "icon": "page",
+            "cue": "applying"
+          },
+          {
+            "text": "Selection: ₹0",
+            "icon": "person",
+            "cue": "selection"
+          },
+          {
+            "text": "Placement: ₹0",
+            "icon": "users",
+            "cue": "placement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Doosra check: sender. Gmail ID red flag hai. Par company domain bhi fake dikh sakta hai, Infosys khud batati hai.",
+      "speak": "दूसरा check: sender। Gmail ID red flag है। पर company domain भी fake दिख सकता है, Infosys खुद बताती है।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Gmail ID",
+          "icon": "warning",
+          "cue": "Gmail",
+          "points": [
+            {
+              "text": "Company ka domain nahi",
+              "cue": "ID"
+            },
+            {
+              "text": "Red flag",
+              "cue": "flag"
+            }
+          ]
+        },
+        "b": {
+          "title": "Company domain",
+          "icon": "envelope",
+          "cue": "domain",
+          "points": [
+            {
+              "text": "Ye bhi fake ho sakta hai",
+              "cue": "fake"
+            },
+            {
+              "text": "Infosys ki fraud alert",
+              "cue": "Infosys"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye teesra check: mail ka link chhodo. Official site khud kholo, wahan ke contact se poochho. Haan bole, tab bhi offer ya joining fee mat bharo.",
+      "speak": "इसलिए तीसरा check: mail का link छोड़ो। Official site खुद खोलो, वहाँ के contact से पूछो। हाँ बोले, तब भी offer या joining fee मत भरो।",
+      "show": {
+        "kind": "quote",
+        "text": "Kya ye internship offer aapki company ne bheja hai?",
+        "cue": "poochho"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Paisa chala gaya? Turant 1930 call karo, phir cybercrime.gov.in par complaint karo. Aur yaad rakho: fee maangi, matlab ruko.",
+      "speak": "पैसा चला गया? तुरंत one-nine-three-zero call करो, फिर cybercrime.gov.in पर complaint करो। और याद रखो: fee माँगी, मतलब रुको।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Paisa gaya: turant 1930 call",
+            "icon": "phone",
+            "cue": "1930"
+          },
+          {
+            "text": "cybercrime.gov.in par complaint",
+            "icon": "browser",
+            "cue": "cybercrime.gov.in"
+          },
+          {
+            "text": "Fee maangi? Ruko",
+            "icon": "shield",
+            "cue": "ruko"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Instagram agli Reel kaise chunta hai?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Instagram अगली Reel कैसे चुनता है?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "How Instagram picks your next Reel",
+    "short": "Instagram agli Reel kaise chunta hai?",
+    "short_speak": "Instagram अगली Reel कैसे चुनता है?",
+    "label": "Coming soon",
+    "art": [
+      "phone",
+      "eye",
+      "chart"
+    ]
+  },
+  "caption": "Internship asking for registration fee real or fake | how to check internship scam India\n\nOffer letter asli dikhna kaafi nahi hai. Pay karne se pehle fee, sender aur official site, teeno check karo. Kya tumse kabhi kisi internship ke liye fee maangi gayi hai? Kis naam se?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: How Instagram picks your next Reel. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#internship #internshipscam #btech #freshers #placementpreparation"
+}
