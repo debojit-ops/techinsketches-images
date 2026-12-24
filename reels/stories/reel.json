@@ -1,0 +1,182 @@
+{
+  "title": "WhatsApp ka SIM rule: 1 January",
+  "cover": {
+    "title": "WhatsApp chalu hai. ==SIM kahan hai?==",
+    "theme": "green",
+    "art": [
+      "phone",
+      "chat",
+      "search"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Tumhara WhatsApp chal raha hai. Par uska SIM kahan hai?",
+      "speak": "तुम्हारा WhatsApp चल रहा है। पर उसका SIM कहाँ है?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tumhara phone",
+            "icon": "phone",
+            "cue": "Tumhara"
+          },
+          {
+            "text": "WhatsApp chalu",
+            "icon": "chat",
+            "cue": "WhatsApp"
+          },
+          {
+            "text": "SIM kahan?",
+            "icon": "search",
+            "cue": "SIM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Ab tak SIM nikaalne ke baad bhi WhatsApp chal sakta tha. 1 January se niyam badlega. Toh kya WhatsApp band ho jayega?",
+      "speak": "अब तक SIM निकालने के बाद भी WhatsApp चल सकता था। एक January से नियम बदलेगा। तो क्या WhatsApp बंद हो जाएगा?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "1 Jan",
+            "text": "2027 se SIM check ka niyam (DoT)",
+            "cue": "January"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Us din achanak nahi. Telecom department DoT ke mutabik naye account turant niyam mein aayenge, purane dheere-dheere.",
+      "speak": "उस दिन अचानक नहीं। Telecom department DoT के मुताबिक नए account तुरंत नियम में आएंगे, पुराने धीरे-धीरे।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Naya account",
+          "icon": "person",
+          "cue": "naye",
+          "points": [
+            {
+              "text": "1 January 2027 se",
+              "cue": "account"
+            },
+            {
+              "text": "SIM check ke saath banega",
+              "cue": "turant"
+            }
+          ]
+        },
+        "b": {
+          "title": "Purana account",
+          "icon": "users",
+          "cue": "purane",
+          "points": [
+            {
+              "text": "Dheere-dheere judega",
+              "cue": "dheere-dheere"
+            },
+            {
+              "text": "1 Jan ko achanak band nahi",
+              "cue": "dheere-dheere"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "App dekhega ki registered SIM phone mein hai ya nahi. Nahi mila, toh pehle notification aa sakta hai. Baad mein logout bhi. Chat ka backup rakho.",
+      "speak": "App देखेगा कि registered SIM phone में है या नहीं। नहीं मिला, तो पहले notification आ सकता है। बाद में logout भी। Chat का backup रखो।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "WhatsApp",
+            "icon": "chat",
+            "cue": "App"
+          },
+          {
+            "text": "SIM check",
+            "icon": "search",
+            "cue": "SIM"
+          },
+          {
+            "text": "Notification",
+            "icon": "envelope",
+            "cue": "notification"
+          },
+          {
+            "text": "Baad mein logout",
+            "icon": "lock",
+            "cue": "logout"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye WhatsApp Settings mein apni profile kholo, number dekho. Us number ka SIM isi phone mein hai? Drawer mein pada hai? Check mein nahi milega.",
+      "speak": "इसलिए WhatsApp Settings में अपनी profile खोलो, number देखो। उस number का SIM इसी phone में है? Drawer में पड़ा है? Check में नहीं मिलेगा।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Settings, profile: number dekho",
+            "icon": "gear",
+            "cue": "Settings"
+          },
+          {
+            "text": "Us number ka SIM isi phone mein?",
+            "icon": "phone",
+            "cue": "isi"
+          },
+          {
+            "text": "Drawer mein? Check mein nahi",
+            "icon": "warning",
+            "cue": "Drawer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "WhatsApp chalna SIM ka saboot nahi. Ghar mein bhi poochho: SIM kahan hai?",
+      "speak": "WhatsApp चलना SIM का सबूत नहीं। घर में भी पूछो: SIM कहाँ है?",
+      "show": {
+        "kind": "quote",
+        "text": "WhatsApp chalna SIM ka saboot nahi.",
+        "cue": "WhatsApp"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "WhatsApp SIM binding rule 1 January 2027 | will WhatsApp stop working without SIM\n\nDoT ke mutabik purane users 1 January ko achanak band nahi honge. Tumhare ghar mein kiska WhatsApp number purane SIM pe hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#whatsapp #whatsappupdate #simbinding #simcard #technews"
+}
