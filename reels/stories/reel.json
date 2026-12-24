@@ -1,0 +1,171 @@
+{
+  "title": "Fraud hua? 2 report, 5 din",
+  "cover": {
+    "title": "OTP share hua? ==Kuch paisa== wapas?",
+    "theme": "green",
+    "art": [
+      "phone",
+      "coin",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "OTP galti se share hua? Phir bhi kuch paisa wapas mil sakta hai.",
+      "speak": "OTP गलती से share हुआ? फिर भी कुछ पैसा वापस मिल सकता है।",
+      "show": {
+        "kind": "chips",
+        "icon": "person",
+        "items": [
+          {
+            "text": "OTP share hua",
+            "icon": "phone",
+            "cue": "OTP"
+          },
+          {
+            "text": "Kuch paisa",
+            "icon": "coin",
+            "cue": "paisa"
+          },
+          {
+            "text": "Wapas?",
+            "icon": "swap",
+            "cue": "wapas"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rule",
+      "beat": "stay",
+      "say": "1 January 2027 se hue fraud par RBI ka naya rule lagega. Par sirf bank ko batana kaafi nahi. Aur kahan?",
+      "speak": "one January 2027 से हुए fraud पर RBI का नया rule लगेगा। पर सिर्फ bank को बताना काफ़ी नहीं। और कहाँ?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Fraud hua",
+            "icon": "warning",
+            "cue": "fraud"
+          },
+          {
+            "text": "Bank ko batao",
+            "icon": "house",
+            "cue": "bank"
+          }
+        ]
+      }
+    },
+    {
+      "id": "report",
+      "beat": "build",
+      "say": "Bank ko turant batao. Saath hi 1930 par call, ya cybercrime.gov.in par report. Dono paanch din ke andar.",
+      "speak": "Bank को तुरंत बताओ। साथ ही nineteen-thirty पर call, या cybercrime.gov.in पर report। दोनों पाँच दिन के अंदर।",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Fraud hua",
+            "icon": "warning",
+            "cue": "Bank"
+          },
+          {
+            "text": "Bank ko batao",
+            "icon": "house",
+            "cue": "Bank"
+          },
+          {
+            "text": "1930 ya portal",
+            "icon": "phone",
+            "cue": "1930"
+          },
+          {
+            "text": "5 din ke andar",
+            "icon": "clock",
+            "cue": "paanch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "amount",
+      "beat": "reveal",
+      "say": "Maan lo 20,000 gaye, wapas kuch nahi aaya. Bank claim sahi maane, toh RBI rule se 85 percent, yaani 17,000 mil sakte hain.",
+      "speak": "मान लो twenty-thousand गए, वापस कुछ नहीं आया। Bank claim सही माने, तो RBI rule से eighty-five percent, यानी seventeen-thousand मिल सकते हैं।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "85%",
+            "text": "bache hue nuksaan ka hissa, RBI rule",
+            "cue": "85"
+          },
+          {
+            "value": "17,000",
+            "text": "rupaye, 20,000 ke nuksaan par (RBI rule)",
+            "cue": "17,000"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limit",
+      "beat": "reveal",
+      "say": "Par RBI ki limit hai. Nuksaan 50,000 tak, wapsi zyada se zyada 25,000, zindagi mein sirf ek baar.",
+      "speak": "पर RBI की limit है। नुकसान fifty-thousand तक, वापसी ज़्यादा से ज़्यादा twenty-five-thousand, ज़िंदगी में सिर्फ एक बार।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Nuksaan 50,000 tak",
+            "icon": "warning",
+            "cue": "50,000"
+          },
+          {
+            "text": "Wapsi max 25,000",
+            "icon": "coin",
+            "cue": "25,000"
+          },
+          {
+            "text": "Zindagi mein 1 baar",
+            "icon": "person",
+            "cue": "zindagi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "payoff",
+      "say": "Isliye sharam mein chup mat raho. Do report, paanch din: ek bank ko, ek 1930 ya portal par.",
+      "speak": "इसलिए शर्म में चुप मत रहो। दो report, पाँच दिन: एक bank को, एक nineteen-thirty या portal पर।",
+      "show": {
+        "kind": "quote",
+        "text": "Fraud hua? 5 din mein 2 report: bank ko, aur 1930 ya portal par.",
+        "cue": "report"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Online fraud money refund RBI new rule 2027 | 1930 cyber crime complaint kaise kare\n\nRBI ka yeh rule 1 January 2027 se ek saal tak hue fraud ke liye hai. Paisa tabhi milega jab bank claim ko sahi maane aur dono report paanch din mein hon. Aapke ghar mein 1930 number kis kis ko pata hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cybercrime #onlinefraud #rbi #upifraud #cybersafety"
+}
