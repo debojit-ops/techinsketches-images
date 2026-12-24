@@ -1,0 +1,206 @@
+{
+  "title": "Tumhare naam pe kitne SIM hain?",
+  "cover": {
+    "title": "Tumhare naam pe ==kitne SIM== hain?",
+    "theme": "yellow",
+    "art": [
+      "phone",
+      "person",
+      "search"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Mummy ka SIM tumhare naam pe liya tha. Aur kitne hain, pata hai?",
+      "speak": "मम्मी का SIM तुम्हारे नाम पे लिया था. और कितने हैं, पता है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Mummy ka SIM",
+            "cue": "Mummy",
+            "icon": "phone"
+          },
+          {
+            "text": "Tumhara naam",
+            "cue": "naam",
+            "icon": "person"
+          },
+          {
+            "text": "Aur kitne?",
+            "cue": "kitne",
+            "icon": "search"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Ek naam pe 9 SIM tak ho sakte hain, Jammu-Kashmir, Assam aur North-East mein 6. Poori list nikaalte hain.",
+      "speak": "एक नाम पे नौ SIM तक हो सकते हैं, जम्मू-कश्मीर, असम और North-East में छह. पूरी list निकालते हैं.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "9",
+            "text": "SIM tak ek naam pe (Telecom Department)",
+            "cue": "9"
+          },
+          {
+            "value": "6",
+            "text": "J&K, Assam, North-East (Telecom Dept)",
+            "cue": "6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Sarkar ki Sanchar Saathi website kholo. Know Mobile Connections in Your Name chuno. Number, captcha, phir OTP daalo. OTP kisi ko mat batana.",
+      "speak": "सरकार की संचार साथी website खोलो. Know Mobile Connections in Your Name चुनो. Number, captcha, फिर OTP डालो. OTP किसी को मत बताना.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "sancharsaathi.gov.in",
+            "cue": "Sanchar",
+            "icon": "globe"
+          },
+          {
+            "text": "Know Mobile Connections",
+            "cue": "Know",
+            "icon": "search"
+          },
+          {
+            "text": "Apna number aur captcha",
+            "cue": "captcha",
+            "icon": "phone"
+          },
+          {
+            "text": "Phone ka OTP, kisi ko mat batana",
+            "cue": "OTP",
+            "icon": "key"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Ab tumhare naam ke number dikhenge. Par anjaan number family ka bhi ho sakta hai. Pehle ghar pe poochho.",
+      "speak": "अब तुम्हारे नाम के number दिखेंगे. पर अनजान number family का भी हो सकता है. पहले घर पे पूछो.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Tumhara naam",
+          "cue": "naam"
+        },
+        "items": [
+          {
+            "text": "Tumhara number",
+            "cue": "dikhenge",
+            "icon": "phone"
+          },
+          {
+            "text": "Anjaan number",
+            "cue": "anjaan",
+            "icon": "warning"
+          },
+          {
+            "text": "Family ka SIM?",
+            "cue": "family",
+            "icon": "users"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "This is not my number matlab SIM liya hi nahi. Not required matlab liya tha, ab nahi chahiye. Phir report karo.",
+      "speak": "This is not my number मतलब SIM लिया ही नहीं. Not required मतलब लिया था, अब नहीं चाहिए. फिर report करो.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Not my number",
+          "icon": "warning",
+          "cue": "This",
+          "points": [
+            {
+              "text": "SIM liya hi nahi",
+              "cue": "hi"
+            },
+            {
+              "text": "Phir report karo",
+              "cue": "report"
+            }
+          ]
+        },
+        "b": {
+          "title": "Not required",
+          "icon": "phone",
+          "cue": "required",
+          "points": [
+            {
+              "text": "Liya tha, ab nahi chahiye",
+              "cue": "chahiye"
+            },
+            {
+              "text": "Phir report karo",
+              "cue": "report"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Report ke baad company dobara jaanch karegi, fail toh SIM band. Mummy wala SIM yaad tha. Baaki list dikha degi.",
+      "speak": "Report के बाद company दोबारा जाँच करेगी, fail तो SIM बंद. मम्मी वाला SIM याद था. बाकी list दिखा देगी.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tumhari report",
+            "cue": "Report",
+            "icon": "person"
+          },
+          {
+            "text": "Dobara jaanch",
+            "cue": "company",
+            "icon": "search"
+          },
+          {
+            "text": "Fail? SIM band",
+            "cue": "band",
+            "icon": "lock"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "How to check how many SIM cards are in my name | Sanchar Saathi mobile number check\n\nSanchar Saathi pe apne naam ke saare mobile number dekho. Anjaan number mile toh pehle ghar pe poochho, phir report karo. Tumhari list mein kitne number nikle, aur kya koi anjaan tha? Sirf ginti likhna, number nahi.\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#sancharsaathi #simcard #cybersafety #mobiletips #techinhindi"
+}
