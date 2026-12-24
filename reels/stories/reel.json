@@ -1,0 +1,223 @@
+{
+  "title": "Coding test kya record karta hai",
+  "cover": {
+    "title": "Apna hi code, phir bhi ==suspicious==?",
+    "theme": "orange",
+    "art": [
+      "laptop",
+      "eye",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Dono ne code khud likha. Phir suspicious sirf ek ka kyun lag sakta hai?",
+      "speak": "दोनों ने code खुद लिखा। फिर suspicious सिर्फ एक का क्यों लग सकता है?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Student A",
+          "icon": "person",
+          "cue": "Dono",
+          "points": [
+            {
+              "text": "Code khud likha",
+              "cue": "khud"
+            },
+            {
+              "text": "Sab normal",
+              "cue": "Phir"
+            }
+          ]
+        },
+        "b": {
+          "title": "Student B",
+          "icon": "person",
+          "cue": "Dono",
+          "points": [
+            {
+              "text": "Code khud likha",
+              "cue": "khud"
+            },
+            {
+              "text": "Suspicious lag sakta hai",
+              "cue": "suspicious"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "HackerRank ki report sirf score nahi, tumhari harkatein bhi dikha sakti hai. Kaunsi innocent aadat galat lag sakti hai?",
+      "speak": "HackerRank की report सिर्फ score नहीं, तुम्हारी हरकतें भी दिखा सकती है। कौनसी innocent आदत गलत लग सकती है?",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "HackerRank report",
+          "cue": "report"
+        },
+        "items": [
+          {
+            "text": "Score",
+            "icon": "chart",
+            "cue": "score"
+          },
+          {
+            "text": "Harkatein",
+            "icon": "eye",
+            "cue": "harkatein"
+          },
+          {
+            "text": "Kaunsi aadat?",
+            "icon": "search",
+            "cue": "aadat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Docs dekhne doosre tab par gaye. Tab Proctoring on hai, toh report batayegi: kitni baar gaye, kitni der bahar rahe.",
+      "speak": "Docs देखने दूसरे tab पर गए। Tab Proctoring on है, तो report बताएगी: कितनी बार गए, कितनी देर बाहर रहे।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Test tab",
+            "icon": "laptop",
+            "cue": "Docs"
+          },
+          {
+            "text": "Doosra tab",
+            "icon": "browser",
+            "cue": "doosre"
+          },
+          {
+            "text": "Exits aur time",
+            "icon": "clock",
+            "cue": "baar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Ab VS Code se apna code paste kiya. HackerRank ise bhi record karta hai, pasted code ke saath.",
+      "speak": "अब VS Code से अपना code paste किया। HackerRank इसे भी record करता है, pasted code के साथ।",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Test tab",
+            "icon": "laptop",
+            "cue": "Ab"
+          },
+          {
+            "text": "Doosra tab",
+            "icon": "browser",
+            "cue": "Ab"
+          },
+          {
+            "text": "Exits aur time",
+            "icon": "clock",
+            "cue": "Ab"
+          },
+          {
+            "text": "Code paste",
+            "icon": "swap",
+            "cue": "paste"
+          },
+          {
+            "text": "Report",
+            "icon": "page",
+            "cue": "record"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "HackerRank ke mutabik standard question bahar ke IDE mein solve karke paste kiya, toh system ise suspicious flag kar sakta hai. Faisla hiring team ka.",
+      "speak": "HackerRank के मुताबिक standard question बाहर के IDE में solve करके paste किया, तो system इसे suspicious flag कर सकता है। फैसला hiring team का।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Bahar ke IDE mein solve",
+            "icon": "laptop",
+            "cue": "solve"
+          },
+          {
+            "text": "Test editor mein paste",
+            "icon": "swap",
+            "cue": "paste"
+          },
+          {
+            "text": "Suspicious flag ho sakta hai",
+            "icon": "warning",
+            "cue": "flag"
+          },
+          {
+            "text": "Faisla hiring team ka",
+            "icon": "users",
+            "cue": "Faisla"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Code dono ka apna tha, farak raaste ka tha. Test ke editor mein likho, tab mat badlo.",
+      "speak": "Code दोनों का अपना था, फर्क रास्ते का था। Test के editor में लिखो, tab मत बदलो।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Test editor mein likho",
+            "icon": "laptop",
+            "cue": "editor",
+            "tags": [
+              "No paste"
+            ]
+          },
+          {
+            "text": "Test tab par raho",
+            "icon": "browser",
+            "cue": "tab",
+            "tags": [
+              "No switch"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: CTC bada, in-hand kam kyun?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: CTC बड़ा, in-hand कम क्यों?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "CTC vs in-hand: read your offer letter",
+    "short": "CTC bada, in-hand kam kyun?",
+    "short_speak": "CTC बड़ा, in-hand कम क्यों?",
+    "label": "Coming soon",
+    "art": [
+      "coin",
+      "page",
+      "card"
+    ]
+  },
+  "caption": "HackerRank online assessment tab switch and copy paste detection | coding test tips for freshers\n\nHackerRank ki help pages ke mutabik report mein tab exits aur pasted code dikh sakte hain. Settings har test mein alag ho sakti hain, isliye instructions pehle padho. Tum test mein code kahan likhte ho: test editor ya VS Code?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: CTC vs in-hand: read your offer letter. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#hackerrank #placementpreparation #codinginterview #freshers #btech"
+}
