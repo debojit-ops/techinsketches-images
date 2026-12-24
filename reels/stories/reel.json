@@ -1,0 +1,195 @@
+{
+  "title": "MCP Apps: Chat ke andar UI",
+  "cover": {
+    "title": "AI chat ke andar ==poora app==?",
+    "theme": "purple",
+    "art": [
+      "chat",
+      "laptop",
+      "gear"
+    ]
+  },
+  "series": "AI Without the Hype",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "AI se data maanga, lamba text mila. Tumhe chahiye tha chart, form ya map.",
+      "speak": "AI से data माँगा, लंबा text मिला. तुम्हें चाहिए था chart, form या map.",
+      "show": {
+        "kind": "chips",
+        "cue": "text",
+        "items": [
+          {
+            "text": "Chart?",
+            "cue": "chart",
+            "icon": "chart"
+          },
+          {
+            "text": "Form?",
+            "cue": "form",
+            "icon": "page"
+          },
+          {
+            "text": "Map?",
+            "cue": "map",
+            "icon": "pin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "what",
+      "beat": "stay",
+      "say": "Isi ka jawab hai MCP Apps. Ab tool interactive UI bhi bhej sakta hai, seedha chat ke andar.",
+      "speak": "इसी का जवाब है MCP Apps. अब tool interactive UI भी भेज सकता है, सीधा chat के अंदर.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Normal MCP tool",
+          "icon": "page",
+          "cue": "jawab",
+          "points": [
+            {
+              "text": "Text, images, data",
+              "cue": "jawab"
+            },
+            {
+              "text": "Interactive UI nahi",
+              "cue": "MCP"
+            }
+          ]
+        },
+        "b": {
+          "title": "MCP Apps",
+          "icon": "laptop",
+          "cue": "Apps",
+          "points": [
+            {
+              "text": "Interactive UI",
+              "cue": "interactive"
+            },
+            {
+              "text": "Seedha chat ke andar",
+              "cue": "chat"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "how",
+      "beat": "build",
+      "say": "Kaise? Tool ki definition mein ek resourceUri hota hai. Ye ui scheme wale resource ko point karta hai, jisme HTML aur JavaScript bundled hai.",
+      "speak": "कैसे? Tool की definition में एक resourceUri होता है. ये ui scheme वाले resource को point करता है, जिसमें HTML और JavaScript bundled है.",
+      "show": {
+        "kind": "code",
+        "cue": "resourceUri",
+        "label": "Tool definition mein UI link",
+        "lines": [
+          "{",
+          "  \"name\": \"show_map\",",
+          "  \"_meta\": { \"ui\": {",
+          "    \"resourceUri\": \"ui://map/view\"",
+          "  } }",
+          "}"
+        ]
+      }
+    },
+    {
+      "id": "render",
+      "beat": "reveal",
+      "say": "Host is resource ko fetch karta hai, aur sandboxed iframe mein render karta hai. Phir UI aur host postMessage pe JSON-RPC se baat karte hain.",
+      "speak": "Host इस resource को fetch करता है, और sandboxed iframe में render करता है. फिर UI और host postMessage पे JSON-RPC से बात करते हैं.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Host ui:// resource fetch karta",
+            "cue": "fetch",
+            "icon": "server"
+          },
+          {
+            "text": "Sandboxed iframe mein render",
+            "cue": "render",
+            "icon": "laptop"
+          },
+          {
+            "text": "postMessage pe JSON-RPC",
+            "cue": "postMessage",
+            "icon": "chat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "beat": "reveal",
+      "say": "Security ka kya? Iframe ki permissions restricted hoti hain, aur UI ke tool calls pe user approval liya ja sakta hai.",
+      "speak": "Security का क्या? Iframe की permissions restricted होती हैं, और UI के tool calls पे user approval लिया जा सकता है.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Restricted iframe",
+            "cue": "restricted",
+            "icon": "lock",
+            "tags": [
+              "Sandbox"
+            ]
+          },
+          {
+            "text": "User approval",
+            "cue": "approval",
+            "icon": "person",
+            "tags": [
+              "Tool calls"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "support",
+      "beat": "payoff",
+      "say": "Chart chat mein khul sakta hai, sirf Claude, Goose jaise supported hosts mein.",
+      "speak": "Chart chat में खुल सकता है, सिर्फ़ Claude, Goose जैसे supported hosts में.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Supported hosts",
+          "cue": "sirf"
+        },
+        "items": [
+          {
+            "text": "Claude",
+            "cue": "Claude",
+            "icon": "chat"
+          },
+          {
+            "text": "Goose",
+            "cue": "Goose",
+            "icon": "robot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: p99 latency simple mein samjho. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: p99 latency simple में समझो. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "What p99 latency means, and why it matters",
+    "short": "p99 latency simple mein samjho",
+    "short_speak": "p99 latency simple में समझो",
+    "label": "Coming soon",
+    "art": [
+      "clock",
+      "server",
+      "bulb"
+    ]
+  },
+  "caption": "What are MCP Apps? Interactive UI inside AI chats explained | Model Context Protocol in Hinglish\n\nMCP Apps ki wajah se AI tool ab text ke saath chat ke andar hi interactive UI bhi bhej sakte hain, supported hosts mein. Aapke hisaab se kaunsa tool sabse pehle chat ke andar UI ke saath aana chahiye?\n\n🎬 AI Without the Hype\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: What p99 latency means, and why it matters. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#mcp #mcpapps #modelcontextprotocol #aiagents #webdevelopment"
+}
