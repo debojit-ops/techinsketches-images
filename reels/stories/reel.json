@@ -1,0 +1,208 @@
+{
+  "title": "₹500 tak ka SMS zaroori nahi?",
+  "cover": {
+    "title": "₹500 tak kate, ==SMS zaroori nahi?==",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "chat",
+      "coin"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Paise kate toh SMS aayega hi? January se 500 rupaye tak zaroori nahi.",
+      "speak": "पैसे कटे तो SMS आएगा ही? January से पाँच-सौ रुपये तक ज़रूरी नहीं.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Paise kate",
+            "icon": "coin",
+            "cue": "kate"
+          },
+          {
+            "text": "SMS aayega?",
+            "icon": "chat",
+            "cue": "SMS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "HDFC, ICICI aur Axis Bank January mein 500 rupaye tak ke UPI payments ka SMS band karenge. Toh chhota debit pata kaise chalega?",
+      "speak": "HDFC, ICICI और Axis Bank January में पाँच-सौ रुपये तक के UPI payments का SMS बंद करेंगे. तो छोटा debit पता कैसे चलेगा?",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "HDFC Bank",
+            "icon": "card",
+            "cue": "HDFC",
+            "tags": [
+              "1 January",
+              "₹500 tak"
+            ]
+          },
+          {
+            "text": "ICICI Bank",
+            "icon": "card",
+            "cue": "ICICI",
+            "tags": [
+              "7 January",
+              "₹500 tak"
+            ]
+          },
+          {
+            "text": "Axis Bank",
+            "icon": "card",
+            "cue": "Axis",
+            "tags": [
+              "15 January",
+              "₹500 tak"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "RBI ke naye rule mein 500 rupaye se upar SMS zaroori hai. 500 tak, bank khud decide karega.",
+      "speak": "RBI के नए rule में पाँच-सौ रुपये से ऊपर SMS ज़रूरी है. पाँच-सौ तक, bank खुद decide करेगा.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "₹500 se upar",
+          "icon": "chat",
+          "cue": "upar",
+          "points": [
+            {
+              "text": "SMS bhejna zaroori",
+              "cue": "SMS"
+            },
+            {
+              "text": "Bank mana nahi kar sakta",
+              "cue": "zaroori"
+            }
+          ]
+        },
+        "b": {
+          "title": "₹500 tak",
+          "icon": "coin",
+          "cue": "tak",
+          "points": [
+            {
+              "text": "SMS bank ki marzi",
+              "cue": "khud"
+            },
+            {
+              "text": "Bheje, toh charge nahi",
+              "cue": "decide"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Par email ka rule alag hai. UPI se 80 ki sabzi li, tab bhi bank ko email bhejna hoga. Bas email bank mein registered ho.",
+      "speak": "पर email का rule अलग है. UPI से अस्सी की सब्ज़ी ली, तब भी bank को email भेजना होगा. बस email bank में registered हो.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "₹80 ka UPI",
+            "icon": "phone",
+            "cue": "UPI"
+          },
+          {
+            "text": "Tumhara bank",
+            "icon": "house",
+            "cue": "bank"
+          },
+          {
+            "text": "Email alert",
+            "icon": "envelope",
+            "cue": "bhejna"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye bank mein apna email check ya register karo. Phir bank aur UPI app ke notifications on karo.",
+      "speak": "इसलिए bank में अपना email check या register करो. फिर bank और UPI app के notifications on करो.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Email register karo",
+            "icon": "envelope",
+            "cue": "email"
+          },
+          {
+            "text": "Notifications on karo",
+            "icon": "phone",
+            "cue": "notifications",
+            "tags": [
+              "Bank app",
+              "UPI app"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "SMS ki khamoshi, paise safe hone ka saboot nahi. Chhota anjaan debit dikhe, toh bank ko turant batao.",
+      "speak": "SMS की ख़ामोशी, पैसे safe होने का सबूत नहीं. छोटा अनजान debit दिखे, तो bank को तुरंत बताओ.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "SMS nahi? Email aur app dekho",
+            "icon": "eye",
+            "cue": "khamoshi"
+          },
+          {
+            "text": "Anjaan debit dikha",
+            "icon": "warning",
+            "cue": "debit"
+          },
+          {
+            "text": "Bank ko turant batao",
+            "icon": "shield",
+            "cue": "batao"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Bank SMS alert optional up to ₹500 from January 2027 | RBI new rule, UPI payment SMS\n\n1 January 2027 se 500 rupaye tak ke payment ka SMS bank ki marzi hai, par registered email pe alert zaroori hai (RBI directions, June 2026). Bank ki dates: Business Today. Tumhara email bank mein registered hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#upi #rbi #upipayment #digitalpayments #bankingnews"
+}
