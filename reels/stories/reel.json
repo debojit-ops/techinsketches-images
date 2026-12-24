@@ -1,0 +1,178 @@
+{
+  "title": "Job bond sign kiya? Yeh dekho",
+  "cover": {
+    "title": "Bond sign kiya. Ab job ==chhod sakte ho?==",
+    "theme": "orange",
+    "art": [
+      "page",
+      "lock",
+      "coin"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Bond sign kiya, matlab 3 saal job chhod hi nahi sakte? Galat.",
+      "speak": "Bond sign किया, मतलब तीन साल job छोड़ ही नहीं सकते? गलत.",
+      "show": {
+        "kind": "big",
+        "icon": "lock",
+        "label": "3 saal ke liye locked?",
+        "cue": "Bond"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Par exit hamesha free nahi. Sarkari bank ke senior manager ka case dekho, phir apna bond.",
+      "speak": "पर exit हमेशा free नहीं. सरकारी bank के senior manager का case देखो, फिर अपना bond.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Senior manager",
+            "icon": "person",
+            "cue": "manager"
+          },
+          {
+            "text": "3 saal ka bond",
+            "icon": "page",
+            "cue": "bond"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Vijaya Bank ke bond mein likha tha: 3 saal se pehle gaye, toh 2 lakh. Usne resign kiya, paise bhare, phir court gaya.",
+      "speak": "Vijaya Bank के bond में लिखा था: तीन साल से पहले गए, तो दो लाख. उसने resign किया, पैसे भरे, फिर court गया.",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Senior manager",
+            "icon": "person",
+            "cue": "Bank"
+          },
+          {
+            "text": "3 saal ka bond",
+            "icon": "page",
+            "cue": "bond"
+          },
+          {
+            "text": "Resign",
+            "icon": "envelope",
+            "cue": "resign"
+          },
+          {
+            "text": "Rs 2 lakh bhare",
+            "icon": "coin",
+            "cue": "paise"
+          },
+          {
+            "text": "Court",
+            "icon": "shield",
+            "cue": "court"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "May 2025 mein Supreme Court ne bank ka bond sahi maana. Par likhi hui poori raqam har baar nahi milti, law reasonable compensation dekhta hai.",
+      "speak": "May 2025 में Supreme Court ने bank का bond सही माना. पर लिखी हुई पूरी रकम हर बार नहीं मिलती, law reasonable compensation देखता है.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Vijaya Bank case",
+          "icon": "shield",
+          "cue": "Supreme",
+          "points": [
+            {
+              "text": "3 saal ya Rs 2 lakh",
+              "cue": "bond"
+            },
+            {
+              "text": "Supreme Court: valid",
+              "cue": "sahi"
+            }
+          ]
+        },
+        "b": {
+          "title": "Har bond",
+          "icon": "page",
+          "cue": "Par",
+          "points": [
+            {
+              "text": "Poori raqam pakki nahi",
+              "cue": "raqam"
+            },
+            {
+              "text": "Reasonable compensation",
+              "cue": "reasonable"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Fresher ka case alag ho sakta hai, isliye HR se poocho: yeh raqam kis kharche ki hai? Time ke saath ghategi?",
+      "speak": "Fresher का case अलग हो सकता है, इसलिए HR से पूछो: यह रकम किस खर्चे की है? Time के साथ घटेगी?",
+      "show": {
+        "kind": "quote",
+        "text": "Yeh raqam kis kharche ki hai? Time ke saath ghategi?",
+        "cue": "yeh"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Bond taala nahi, par exit ka kharcha ho sakta hai. Saal, raqam, wajah: sign se pehle teeno dekho.",
+      "speak": "Bond ताला नहीं, पर exit का खर्चा हो सकता है. साल, रकम, वजह: sign से पहले तीनों देखो.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Kitne saal?",
+            "icon": "clock",
+            "cue": "Saal"
+          },
+          {
+            "text": "Kitni raqam?",
+            "icon": "coin",
+            "cue": "raqam"
+          },
+          {
+            "text": "Raqam kis kharche ki?",
+            "icon": "search",
+            "cue": "wajah"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Coding test sees more than code. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Coding test sees more than code. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "What your online coding test really records",
+    "short": "Coding test sees more than code",
+    "short_speak": "Coding test sees more than code",
+    "label": "Coming soon",
+    "art": [
+      "laptop",
+      "eye",
+      "warning"
+    ]
+  },
+  "caption": "Job bond in India: can you resign before it ends? | employment bond explained\n\nVijaya Bank v. Prashant Narnaware (Supreme Court, May 2025) sarkari bank ke senior manager ka case tha; fresher ya private company ke bond mein faisla alag ho sakta hai. Legal advice nahi: bond todne se pehle vakil se milo. Tumhara bond kitne saal ka hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: What your online coding test really records. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#jobbond #employmentbond #offerletter #freshers #placementpreparation"
+}
