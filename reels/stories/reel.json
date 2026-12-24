@@ -1,0 +1,184 @@
+{
+  "title": "Photo mein Google AI ka nishaan?",
+  "cover": {
+    "title": "AI ka nishaan nahi. Toh ==photo asli?==",
+    "theme": "yellow",
+    "art": [
+      "chat",
+      "search",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Family group ki photo mein Gemini ko AI ka nishaan nahi mila. Toh asli?",
+      "speak": "Family group की photo में Gemini को AI का निशान नहीं मिला। तो असली?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Family photo",
+            "icon": "chat",
+            "cue": "photo"
+          },
+          {
+            "text": "Gemini",
+            "icon": "search",
+            "cue": "Gemini"
+          },
+          {
+            "text": "Asli?",
+            "icon": "warning",
+            "cue": "asli"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "AI photo asli samajhkar forward ho sakti hai. Check karo, phir jawab sahi padho.",
+      "speak": "AI photo असली समझकर forward हो सकती है। Check करो, फिर जवाब सही पढ़ो।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "AI ki hai?",
+            "cue": "AI"
+          },
+          {
+            "text": "Asli hai?",
+            "cue": "asli"
+          },
+          {
+            "text": "Forward karun?",
+            "cue": "forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Gemini mein sign in karo. Add files se photo daalo, par niji photo nahi. Poochho: kya yeh Google AI se bani ya edit hui?",
+      "speak": "Gemini में sign in करो। Add files से photo डालो, पर निजी photo नहीं। पूछो: क्या यह Google AI से बनी या edit हुई?",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Gemini mein sign in",
+            "icon": "phone",
+            "cue": "sign"
+          },
+          {
+            "text": "Add files se photo daalo",
+            "icon": "folder",
+            "cue": "files"
+          },
+          {
+            "text": "Google AI se bani ya edit hui?",
+            "icon": "chat",
+            "cue": "Poochho"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Gemini photo mein SynthID dhoondhta hai: Google ka chhupa nishaan. Par isse woh abhi sirf Google AI ka content pehchaanta hai.",
+      "speak": "Gemini photo में SynthID ढूंढता है: Google का छुपा निशान। पर इससे वो अभी सिर्फ Google AI का content पहचानता है।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Photo",
+            "icon": "page",
+            "cue": "photo"
+          },
+          {
+            "text": "Chhupa nishaan",
+            "icon": "search",
+            "cue": "SynthID"
+          },
+          {
+            "text": "Sirf Google AI",
+            "icon": "robot",
+            "cue": "sirf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Nishaan mila, toh Google AI ne photo banayi ya edit ki. Nahi mila, toh bhi photo AI ki ho sakti hai.",
+      "speak": "निशान मिला, तो Google AI ने photo बनाई या edit की। नहीं मिला, तो भी photo AI की हो सकती है।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Nishaan mila",
+          "icon": "robot",
+          "cue": "Nishaan",
+          "points": [
+            {
+              "text": "Google AI ne banayi",
+              "cue": "banayi"
+            },
+            {
+              "text": "Ya Google AI ne edit ki",
+              "cue": "edit"
+            }
+          ]
+        },
+        "b": {
+          "title": "Nahi mila",
+          "icon": "warning",
+          "cue": "Nahi",
+          "points": [
+            {
+              "text": "Phir bhi AI ho sakti hai",
+              "cue": "bhi"
+            },
+            {
+              "text": "Asli hona pakka nahi",
+              "cue": "sakti"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Toh family group mein asli hai mat likho. Likho: Google AI ka nishaan nahi mila, par asli hona pakka nahi.",
+      "speak": "तो family group में असली है मत लिखो। लिखो: Google AI का निशान नहीं मिला, पर असली होना पक्का नहीं।",
+      "show": {
+        "kind": "quote",
+        "text": "Google AI ka nishaan nahi mila, par asli hona pakka nahi.",
+        "cue": "Google"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "How to check if a photo was made with Google AI in Gemini | WhatsApp forward check Hindi\n\nGemini ki SynthID jaanch abhi sirf Google AI ka content pehchaanti hai. Nishaan na mile, toh photo asli saabit nahi hoti. Google ke mutabik 24 ghante mein lagbhag 10 image checks milte hain. Pichhli baar kaunse forward pe shak hua tha?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#geminiai #aiphoto #fakenews #whatsapp #techtips"
+}
