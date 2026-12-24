@@ -1,0 +1,181 @@
+{
+  "title": "Incognito: kaun dekh sakta hai?",
+  "cover": {
+    "title": "Incognito khola. ==Kaun dekh sakta hai?==",
+    "theme": "purple",
+    "art": [
+      "ghost",
+      "eye",
+      "wifi"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Hostel WiFi pe Incognito khola. Batao, ab tumhe kaun dekh sakta hai?",
+      "speak": "Hostel WiFi पे Incognito खोला। बताओ, अब तुम्हें कौन देख सकता है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "WiFi admin?",
+            "cue": "WiFi"
+          },
+          {
+            "text": "Roommate?",
+            "cue": "Incognito"
+          },
+          {
+            "text": "Website?",
+            "cue": "kaun"
+          },
+          {
+            "text": "Provider?",
+            "cue": "dekh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Naam se lagta hai sab chhup gaya. Par Incognito kya mitata hai, aur kya nahi?",
+      "speak": "नाम से लगता है सब छुप गया। पर Incognito क्या मिटाता है, और क्या नहीं?",
+      "show": {
+        "kind": "big",
+        "icon": "ghost",
+        "label": "Kya mitta hai, kya nahi?",
+        "cue": "Incognito"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Saare Incognito tabs band kiye, toh Chrome history aur cookies nahi rakhta. Par downloads aur bookmarks phone mein rehte hain.",
+      "speak": "सारे Incognito tabs बंद किए, तो Chrome history और cookies नहीं रखता। पर downloads और bookmarks phone में रहते हैं।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Nahi rakhta",
+          "icon": "ghost",
+          "cue": "Chrome",
+          "points": [
+            {
+              "text": "Browsing history",
+              "cue": "history"
+            },
+            {
+              "text": "Cookies, site data",
+              "cue": "cookies"
+            }
+          ]
+        },
+        "b": {
+          "title": "Phone mein raha",
+          "icon": "folder",
+          "cue": "Par",
+          "points": [
+            {
+              "text": "Downloads",
+              "cue": "downloads"
+            },
+            {
+              "text": "Bookmarks",
+              "cue": "bookmarks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Ab request dekho. Phone se hostel WiFi, phir internet provider, phir website. Incognito yeh rasta nahi badalta.",
+      "speak": "अब request देखो। Phone से hostel WiFi, फिर internet provider, फिर website। Incognito यह रास्ता नहीं बदलता।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Phone",
+            "icon": "phone",
+            "cue": "Phone"
+          },
+          {
+            "text": "Hostel WiFi",
+            "icon": "wifi",
+            "cue": "WiFi"
+          },
+          {
+            "text": "Provider",
+            "icon": "tower",
+            "cue": "provider"
+          },
+          {
+            "text": "Website",
+            "icon": "globe",
+            "cue": "website"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye Chrome Help kehta hai, network aur websites activity dekh sakte hain. HTTPS pe bhi network ko aksar site ka naam dikhta hai, jaise wikipedia.org.",
+      "speak": "इसलिए Chrome Help कहता है, network और websites activity देख सकते हैं। HTTPS पे भी network को अक्सर site का नाम दिखता है, जैसे wikipedia.org।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Website khud",
+            "icon": "globe",
+            "tags": [
+              "Visit"
+            ],
+            "cue": "websites"
+          },
+          {
+            "text": "wikipedia.org",
+            "icon": "eye",
+            "tags": [
+              "Network",
+              "Aksar dikhe"
+            ],
+            "cue": "naam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Saare Incognito tabs band, toh us session ki history roommate ko Chrome mein nahi milegi. Par raste pe Incognito tumhe nahi chhupata.",
+      "speak": "सारे Incognito tabs बंद, तो उस session की history roommate को Chrome में नहीं मिलेगी। पर रास्ते पे Incognito तुम्हें नहीं छुपाता।",
+      "show": {
+        "kind": "quote",
+        "text": "Raste pe Incognito tumhe nahi chhupata.",
+        "cue": "raste"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: CTC bada, in-hand kam kyun?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: CTC बड़ा, in-hand कम क्यों?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "CTC vs in-hand: read your offer letter",
+    "short": "CTC bada, in-hand kam kyun?",
+    "short_speak": "CTC बड़ा, in-hand कम क्यों?",
+    "label": "Coming soon",
+    "art": [
+      "coin",
+      "page",
+      "card"
+    ]
+  },
+  "caption": "Is Incognito mode really private? Who can see your browsing on hostel, college or office WiFi\n\nIncognito tumhare device pe history nahi rakhta, par network aur websites phir bhi activity dekh sakte hain. Source: Chrome Help, EFF. Tum Incognito ko ab tak kitna private samajhte the?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: CTC vs in-hand: read your offer letter. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#incognitomode #cybersecurity #techinhindi #btech #techfacts"
+}
