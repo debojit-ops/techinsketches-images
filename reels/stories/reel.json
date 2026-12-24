@@ -1,0 +1,198 @@
+{
+  "title": "Shaadi ka card ya bank ka jaal?",
+  "cover": {
+    "title": "Shaadi ka card ==install== kyun hoga?",
+    "theme": "orange",
+    "art": [
+      "envelope",
+      "phone",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Shaadi ka card WhatsApp pe aaya. Par phone pooch raha hai: Install karein?",
+      "speak": "शादी का card WhatsApp पे आया। पर phone पूछ रहा है: Install करें?",
+      "show": {
+        "kind": "big",
+        "icon": "envelope",
+        "label": "Shaadi ka card: Install karein?",
+        "cue": "card"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Rajkot zile mein ek retired afsar ne aisi file kholi. Saadhe 6 lakh se zyada gaye. Install se pehle kaise pehchanein?",
+      "speak": "राजकोट ज़िले में एक retired अफ़सर ने ऐसी file खोली। साढ़े छह लाख से ज़्यादा गए। Install से पहले कैसे पहचानें?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "₹6.57L",
+            "text": "gaye, DeshGujarat ki report ke mutabik",
+            "cue": "lakh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Police ke mutabik card aksar photo ya PDF hota hai. Par yeh file phone mein app daalna chahti hai.",
+      "speak": "Police के मुताबिक card अक्सर photo या PDF होता है। पर यह file phone में app डालना चाहती है।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Card wali file",
+            "icon": "envelope",
+            "cue": "file"
+          },
+          {
+            "text": "Tumhara phone",
+            "icon": "phone",
+            "cue": "phone"
+          },
+          {
+            "text": "Nakli app",
+            "icon": "warning",
+            "cue": "app"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Aise kai nakli app SMS ki permission maangte hain. Haan kiya, toh bank ka OTP chura sakte hain.",
+      "speak": "ऐसे कई नकली app SMS की permission माँगते हैं। हाँ किया, तो bank का OTP चुरा सकते हैं।",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Card wali file",
+            "icon": "envelope",
+            "cue": "app"
+          },
+          {
+            "text": "Tumhara phone",
+            "icon": "phone",
+            "cue": "app"
+          },
+          {
+            "text": "Nakli app",
+            "icon": "warning",
+            "cue": "app"
+          },
+          {
+            "text": "Tumhare SMS",
+            "icon": "chat",
+            "cue": "SMS"
+          },
+          {
+            "text": "Bank ka OTP",
+            "icon": "key",
+            "cue": "OTP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Badi pehchaan naam ke aakhir mein: dot APK. Matlab Android app, card nahi. Install mat karo. Bhejne wale ko call karo.",
+      "speak": "बड़ी पहचान नाम के आख़िर में: dot APK. मतलब Android app, card नहीं। Install मत करो। भेजने वाले को call करो।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Nakli card",
+          "icon": "warning",
+          "cue": "pehchaan",
+          "points": [
+            {
+              "text": "Jaise: shaadi-card.apk",
+              "cue": "APK"
+            },
+            {
+              "text": "Yeh Android app hai",
+              "cue": "Android"
+            }
+          ]
+        },
+        "b": {
+          "title": "Shaadi ka card",
+          "icon": "envelope",
+          "cue": "card",
+          "points": [
+            {
+              "text": "Aksar photo ya PDF",
+              "cue": "nahi"
+            },
+            {
+              "text": "Anjaan link se bhi bacho",
+              "cue": "Install"
+            },
+            {
+              "text": "Shak ho? Call karke poocho",
+              "cue": "call"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Install ho gaya? Internet band karo. Turant bank aur 1930 ko call karo. App uninstall karo. Shaadi ka card install nahi hota.",
+      "speak": "Install हो गया? Internet बंद करो। तुरंत bank और उन्नीस-सौ-तीस को call करो। App uninstall करो। शादी का card install नहीं होता।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Internet band karo",
+            "icon": "wifi",
+            "cue": "Internet"
+          },
+          {
+            "text": "Bank ko call karo",
+            "icon": "card",
+            "cue": "bank"
+          },
+          {
+            "text": "1930 ya cybercrime.gov.in",
+            "icon": "shield",
+            "cue": "1930"
+          },
+          {
+            "text": "App hatao. Na hate? Safe Mode",
+            "icon": "gear",
+            "cue": "uninstall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "WhatsApp wedding invitation APK scam | shaadi card fraud, how to identify and what to do\n\nNaam ke aakhir mein .apk ho, toh install mat karo. .apk na ho, tab bhi anjaan link se bacho. App na hate, toh phone Safe Mode mein chalu karke hatao. Paisa gaya? 1930 ya cybercrime.gov.in. Tumhare family group mein aisi file kabhi aayi hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#whatsappscam #cyberfraud #scamalert #onlinefraud #cybersafety"
+}
