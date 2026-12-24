@@ -1,0 +1,183 @@
+{
+  "title": "Google AI Plus: free saal ke baad",
+  "cover": {
+    "title": "Google AI Plus: saal free, ==bill kab?==",
+    "theme": "yellow",
+    "art": [
+      "card",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Google AI Plus eligible college students ko ek saal free. Par payment method lagega.",
+      "speak": "Google AI Plus eligible college students को एक साल free. पर payment method लगेगा.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Google AI Plus",
+            "cue": "Plus",
+            "icon": "robot"
+          },
+          {
+            "text": "1 saal free",
+            "cue": "free",
+            "icon": "clock"
+          },
+          {
+            "text": "Payment method",
+            "cue": "payment",
+            "icon": "card"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "31 December tak claim karna hai. Par free saal khatam hone par kya hoga? Dono sambhaal lete hain.",
+      "speak": "इकतीस December तक claim करना है. पर free साल खत्म होने पर क्या होगा? दोनों संभाल लेते हैं.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "31 Dec",
+            "text": "Claim ki aakhiri date: Google India blog",
+            "cue": "December"
+          },
+          {
+            "value": "?",
+            "text": "Free saal khatam hone par kya hoga?",
+            "cue": "khatam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Google One ke student page pe jao. Personal account, umar 18 plus. SheerID student status check karegi, phir payment method.",
+      "speak": "Google One के student page पे जाओ. Personal account, उम्र अठारह plus. SheerID student status check करेगी, फिर payment method.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "one.google.com/ai-student",
+            "icon": "globe",
+            "cue": "page"
+          },
+          {
+            "text": "Personal account, umar 18+",
+            "icon": "person",
+            "cue": "Personal"
+          },
+          {
+            "text": "SheerID: student status check",
+            "icon": "search",
+            "cue": "SheerID"
+          },
+          {
+            "text": "Payment method jodo",
+            "icon": "card",
+            "cue": "payment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Saal poora, cancel nahi kiya? Plan khud paid ho jaata hai. Phir charge har mahine lagta hai.",
+      "speak": "साल पूरा, cancel नहीं किया? Plan खुद paid हो जाता है. फिर charge हर महीने लगता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "1 saal poora",
+            "icon": "clock",
+            "cue": "Saal"
+          },
+          {
+            "text": "Cancel nahi kiya",
+            "icon": "warning",
+            "cue": "cancel"
+          },
+          {
+            "text": "Plan khud paid",
+            "icon": "swap",
+            "cue": "paid"
+          },
+          {
+            "text": "Monthly charge",
+            "icon": "coin",
+            "cue": "mahine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye claim karte hi reminder lagao, trial khatam hone se hafta pehle.",
+      "speak": "इसलिए claim करते ही reminder लगाओ, trial खत्म होने से हफ्ता पहले.",
+      "show": {
+        "kind": "quote",
+        "text": "Google AI trial khatam hone wala hai. Rakhna hai ya cancel?",
+        "cue": "reminder"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Android pe Google One app kholo: Menu, Settings, phir Cancel membership. Free saal abhi. Cancel nahi kiya, to bill baad mein.",
+      "speak": "Android पे Google One app खोलो: Menu, Settings, फिर Cancel membership. Free साल अभी. Cancel नहीं किया, तो bill बाद में.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Android: Google One app",
+            "icon": "phone",
+            "cue": "app"
+          },
+          {
+            "text": "Menu",
+            "icon": "page",
+            "cue": "Menu"
+          },
+          {
+            "text": "Settings",
+            "icon": "gear",
+            "cue": "Settings"
+          },
+          {
+            "text": "Cancel membership",
+            "icon": "card",
+            "cue": "membership"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Google AI Plus free for students India | how to claim and cancel before you are charged\n\nGoogle AI Plus ka free saal 18 ya usse upar ke eligible college students 31 December 2026 tak claim kar sakte hain. Claim karte hi cancel ka reminder bhi laga lo. Tumhare ghar mein yeh kis student ke kaam aayega?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#googleai #gemini #students #freetrial #techinhindi"
+}
