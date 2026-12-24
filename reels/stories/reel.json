@@ -1,0 +1,202 @@
+{
+  "title": "ChatGPT aur tumhari private chat",
+  "cover": {
+    "title": "Ek thumbs up, ==poori chat== training?",
+    "theme": "orange",
+    "art": [
+      "chat",
+      "robot"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "ChatGPT pe ek thumbs up, aur poori chat uski training mein ja sakti hai.",
+      "speak": "ChatGPT पे एक thumbs up, और पूरी chat उसकी training में जा सकती है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Thumbs up",
+            "icon": "phone",
+            "cue": "thumbs"
+          },
+          {
+            "text": "Poori chat",
+            "icon": "chat",
+            "cue": "poori"
+          },
+          {
+            "text": "AI ki training",
+            "icon": "robot",
+            "cue": "training"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Usmein private baat ho toh? Training matlab chats se AI ko behtar banana. Rokein kaise?",
+      "speak": "उसमें private बात हो तो? Training मतलब chats से AI को बेहतर बनाना. रोकें कैसे?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Private baat",
+            "icon": "house",
+            "cue": "private"
+          },
+          {
+            "text": "AI training",
+            "icon": "robot",
+            "cue": "Training"
+          },
+          {
+            "text": "Rokein kaise?",
+            "icon": "shield",
+            "cue": "Rokein"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Free account mein training pehle se on hai. Settings mein Data controls kholo. \"Improve the model for everyone\" off karo. Asar sirf nayi chats par.",
+      "speak": "Free account में training पहले से on है. Settings में Data controls खोलो. \"Improve the model for everyone\" off करो. असर सिर्फ नयी chats पर.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Settings",
+            "icon": "gear",
+            "cue": "Settings"
+          },
+          {
+            "text": "Data controls",
+            "icon": "database",
+            "cue": "Data"
+          },
+          {
+            "text": "Improve the model for everyone OFF",
+            "icon": "shield",
+            "cue": "Improve"
+          },
+          {
+            "text": "Asar: sirf nayi chats par",
+            "icon": "chat",
+            "cue": "nayi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Par OpenAI likhta hai: off hone par bhi, thumbs up ya down doge, poori chat training mein ja sakti hai.",
+      "speak": "पर OpenAI लिखता है: off होने पर भी, thumbs up या down दोगे, पूरी chat training में जा सकती है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Setting off",
+            "icon": "shield",
+            "cue": "off"
+          },
+          {
+            "text": "Thumbs up / down",
+            "icon": "phone",
+            "cue": "thumbs"
+          },
+          {
+            "text": "Poori chat",
+            "icon": "chat",
+            "cue": "poori"
+          },
+          {
+            "text": "AI ki training",
+            "icon": "robot",
+            "cue": "training"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Private sawaal? Nayi chat mein Temporary chuno. Save na karo toh training nahi. Par copy 30 din tak reh sakti hai.",
+      "speak": "Private सवाल? नयी chat में Temporary चुनो. Save न करो तो training नहीं. पर copy तीस दिन तक रह सकती है.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Nayi chat: Temporary",
+            "icon": "chat",
+            "cue": "Temporary"
+          },
+          {
+            "text": "Save nahi, training nahi",
+            "icon": "shield",
+            "cue": "Save"
+          },
+          {
+            "text": "Copy: 30 din tak",
+            "icon": "clock",
+            "cue": "30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Button chhota hai, par poori chat le ja sakta hai. Isliye password, OTP, ID number kisi chat mein mat likho.",
+      "speak": "Button छोटा है, पर पूरी chat ले जा सकता है. इसलिए password, OTP, ID number किसी chat में मत लिखो.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Chat mein nahi",
+          "cue": "Isliye"
+        },
+        "items": [
+          {
+            "text": "Password",
+            "icon": "key",
+            "cue": "password"
+          },
+          {
+            "text": "OTP",
+            "icon": "envelope",
+            "cue": "OTP"
+          },
+          {
+            "text": "ID number",
+            "icon": "card",
+            "cue": "ID"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Is ChatGPT learning from your chats? How to turn off ChatGPT training | privacy settings in Hindi\n\nSettings, Data controls, phir \"Improve the model for everyone\" off: asar sirf nayi chats par. Private sawaal ke liye Temporary Chat. OpenAI ke help pages, December 2026 ke mutabik. Tumhare phone mein ye setting abhi on hai ya off?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#chatgpt #chatgpttips #privacy #onlinesafety #techinhindi"
+}
