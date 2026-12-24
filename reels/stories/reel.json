@@ -1,0 +1,172 @@
+{
+  "title": "Google pilot round mein AI: test?",
+  "cover": {
+    "title": "Google pilot round mein AI: ==test kya==?",
+    "theme": "purple",
+    "art": [
+      "robot",
+      "search"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Google ke pilot ke ek round mein AI allowed. Phir test kya?",
+      "speak": "Google के pilot के एक round में AI allowed. फिर test क्या?",
+      "show": {
+        "kind": "big",
+        "icon": "robot",
+        "label": "Google pilot: ek round mein AI",
+        "text": "Google pilot: ek round mein AI",
+        "cue": "AI"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Code comprehension round mein Gemini allowed. Pilot US ki kuch teams se shuru hua, India ke liye confirm nahi. Par check kya?",
+      "speak": "Code comprehension round में Gemini allowed. Pilot US की कुछ teams से शुरू हुआ, India के लिए confirm नहीं. पर check क्या?",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Google ka pilot",
+          "cue": "Code"
+        },
+        "items": [
+          {
+            "text": "Code samajhna",
+            "icon": "page",
+            "cue": "comprehension"
+          },
+          {
+            "text": "Is round: Gemini",
+            "icon": "robot",
+            "cue": "Gemini"
+          },
+          {
+            "text": "US se shuru",
+            "icon": "globe",
+            "cue": "US"
+          },
+          {
+            "text": "India? Pata nahi",
+            "icon": "search",
+            "cue": "India"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Yahoo Finance ke mutabik, wahan likha hua code milta hai. Isliye khud padho: input, output, kahan tootega?",
+      "speak": "Yahoo Finance के मुताबिक, वहाँ लिखा हुआ code मिलता है. इसलिए खुद पढ़ो: input, output, कहाँ टूटेगा?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Likha hua code",
+            "icon": "page",
+            "cue": "code"
+          },
+          {
+            "text": "Input kya?",
+            "icon": "folder",
+            "cue": "input"
+          },
+          {
+            "text": "Output kya?",
+            "icon": "browser",
+            "cue": "output"
+          },
+          {
+            "text": "Kahan tootega?",
+            "icon": "warning",
+            "cue": "tootega"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Is pilot mein prompt bhi check hota hai. Likho: Empty list pe crash hota hai. Sirf wahi fix karo, wajah batao.",
+      "speak": "इस pilot में prompt भी check होता है. लिखो: Empty list पे crash होता है. सिर्फ़ वही fix करो, वजह बताओ.",
+      "show": {
+        "kind": "quote",
+        "text": "Empty list pe crash hota hai. Sirf wahi fix karo, wajah batao.",
+        "cue": "Empty"
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Maan lo AI ka fix sirf None pakadta hai. Empty list? Phir crash! AI ka output jaancho: test chalao.",
+      "speak": "मान लो AI का fix सिर्फ़ None पकड़ता है. Empty list? फिर crash! AI का output जाँचो: test चलाओ.",
+      "show": {
+        "kind": "code",
+        "label": "AI ka fix, phir bhi crash",
+        "cue": "fix",
+        "lines": [
+          "def average(marks):",
+          "    if marks is None:",
+          "        return 0",
+          "    return sum(marks) / len(marks)",
+          "",
+          "average([])",
+          "# ZeroDivisionError"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Is pilot round mein code padhna, prompt likhna, output jaanchna, debug karna dekhte hain. Recruiter se poochho: kis round mein kaunsa AI allowed?",
+      "speak": "इस pilot round में code पढ़ना, prompt लिखना, output जाँचना, debug करना देखते हैं. Recruiter से पूछो: किस round में कौनसा AI allowed?",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Code khud padho",
+            "icon": "search",
+            "cue": "padhna"
+          },
+          {
+            "text": "Saaf prompt likho",
+            "icon": "chat",
+            "cue": "prompt"
+          },
+          {
+            "text": "AI ka output jaancho, debug karo",
+            "icon": "shield",
+            "cue": "jaanchna"
+          },
+          {
+            "text": "Poochho: kis round mein kaunsa AI?",
+            "icon": "person",
+            "cue": "Recruiter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Gmail free hai, toh kamai kaise?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Gmail free है, तो कमाई कैसे?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Gmail is free. So how does Google earn?",
+    "short": "Gmail free hai, toh kamai kaise?",
+    "short_speak": "Gmail free है, तो कमाई कैसे?",
+    "label": "Coming soon",
+    "art": [
+      "envelope",
+      "coin",
+      "eye"
+    ]
+  },
+  "caption": "Google AI coding interview | what the Gemini code comprehension pilot round tests\n\nGoogle ke pilot ke code comprehension round mein Gemini allowed hai. Pilot US ki kuch teams se shuru hua, India ke liye confirm nahi. AI ne tumhare code mein last galti kaunsi ki thi?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Gmail is free. So how does Google earn?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#codinginterview #interviewtips #googleinterview #softwareengineer #codinginhindi"
+}
