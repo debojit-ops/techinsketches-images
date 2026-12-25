@@ -1,0 +1,159 @@
+{
+  "title": "Letter of intent ≠ joining date",
+  "cover": {
+    "title": "Letter mila. ==Joining pakki?==",
+    "theme": "orange",
+    "art": [
+      "page",
+      "search",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Letter of intent mila, matlab joining pakki? Zaroori nahi.",
+      "speak": "Letter of intent मिला, मतलब joining पक्की? ज़रूरी नहीं।",
+      "show": {
+        "kind": "big",
+        "icon": "page",
+        "label": "Joining pakki?",
+        "cue": "joining"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "January 2026 mein union NITES ka aarop: 250 se zyada freshers ko letter of intent mila, par tab tak joining nahi. Yeh letter kehta kya hai?",
+      "speak": "January 2026 में union NITES का आरोप: ढाई-सौ से ज़्यादा freshers को letter of intent मिला, पर तब तक joining नहीं। यह letter कहता क्या है?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "250+",
+            "text": "joining baaki (Jan 2026): NITES ka aarop",
+            "cue": "250"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Letter of intent aksar irada hai. Naam mein hi likha hai: intent, matlab irada.",
+      "speak": "Letter of intent अक्सर इरादा है। नाम में ही लिखा है: intent, मतलब इरादा।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Letter of intent",
+            "icon": "page",
+            "tags": [
+              "aksar irada"
+            ],
+            "cue": "Letter"
+          },
+          {
+            "text": "Intent = irada",
+            "icon": "bulb",
+            "cue": "matlab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Isliye do cheezein dekho: joining date, aur agar letter mein subject to likha hai, to uske aage ki shartein.",
+      "speak": "इसलिए दो चीज़ें देखो: joining date, और अगर letter में subject to लिखा है, तो उसके आगे की शर्तें।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Apna letter",
+          "cue": "dekho"
+        },
+        "items": [
+          {
+            "text": "Joining date?",
+            "icon": "clock",
+            "cue": "joining"
+          },
+          {
+            "text": "Subject to...?",
+            "icon": "warning",
+            "cue": "subject"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Date nahi hai? HR ko likho: Could you please confirm my expected joining timeline in writing? Par join karne tak apply karna mat roko.",
+      "speak": "Date नहीं है? HR को लिखो: Could you please confirm my expected joining timeline in writing? पर join करने तक apply करना मत रोको।",
+      "show": {
+        "kind": "quote",
+        "text": "Could you please confirm my expected joining timeline in writing?",
+        "cue": "Could"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Letter of intent aksar irada hai. Joining date matlab diya hua din, jo badal bhi sakta hai.",
+      "speak": "Letter of intent अक्सर इरादा है। Joining date मतलब दिया हुआ दिन, जो बदल भी सकता है।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Letter of intent",
+          "icon": "bulb",
+          "cue": "intent",
+          "points": [
+            {
+              "text": "Aksar aage ka irada",
+              "cue": "irada"
+            },
+            {
+              "text": "Joining ki guarantee nahi",
+              "cue": "irada"
+            }
+          ]
+        },
+        "b": {
+          "title": "Joining date",
+          "icon": "clock",
+          "cue": "Joining",
+          "points": [
+            {
+              "text": "Diya hua din",
+              "cue": "din"
+            },
+            {
+              "text": "Badal bhi sakta hai",
+              "cue": "badal"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Interview mein AI allowed? Phir test kya?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Interview में AI allowed? फिर test क्या?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "AI allowed in the interview? What they now test",
+    "short": "Interview mein AI allowed? Phir test kya?",
+    "short_speak": "Interview में AI allowed? फिर test क्या?",
+    "label": "Coming soon",
+    "art": [
+      "robot",
+      "laptop",
+      "search"
+    ]
+  },
+  "caption": "Letter of intent vs offer letter for freshers | joining date delay email to HR\n\nLetter of intent aksar irada hota hai. Apne letter mein joining date aur shartein dekho, phir HR se likhit timeline maango. NITES ki baat union ka aarop hai, faisla nahi. Tumhare letter mein joining date likhi thi?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: AI allowed in the interview? What they now test. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#offerletter #freshers #placementpreparation #btech #careertips"
+}
