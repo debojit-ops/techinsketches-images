@@ -1,0 +1,185 @@
+{
+  "title": "UPI free, PhonePe kamata kaise?",
+  "cover": {
+    "title": "UPI free hai. ==PhonePe kamata kaise?==",
+    "theme": "purple",
+    "art": [
+      "phone",
+      "coin",
+      "search"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Chai ke paise PhonePe se diye. Fee zero. Toh PhonePe kamata kaise hai?",
+      "speak": "चाय के पैसे PhonePe से दिए। Fee zero. तो PhonePe कमाता कैसे है?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "Chai"
+          },
+          {
+            "text": "PhonePe",
+            "icon": "phone",
+            "cue": "PhonePe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Chaiwale se bhi fee nahi li. Chalo, paisa follow karte hain.",
+      "speak": "चायवाले से भी fee नहीं ली। चलो, पैसा follow करते हैं।",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "Chaiwale"
+          },
+          {
+            "text": "PhonePe",
+            "icon": "phone",
+            "cue": "Chaiwale"
+          },
+          {
+            "text": "Chaiwala",
+            "icon": "house",
+            "cue": "Chaiwale"
+          },
+          {
+            "text": "Kamai kahan?",
+            "icon": "search",
+            "cue": "paisa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Recharge pe platform fee lag sakti hai. Dukaan ka speaker monthly fee laata hai. Loan partner deta hai, PhonePe commission kamata hai.",
+      "speak": "Recharge पे platform fee लग सकती है। दुकान का speaker monthly fee लाता है। Loan partner देता है, PhonePe commission कमाता है।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "PhonePe ki kamai",
+          "cue": "Recharge"
+        },
+        "items": [
+          {
+            "text": "Platform fee",
+            "icon": "phone",
+            "cue": "platform"
+          },
+          {
+            "text": "Speaker fee",
+            "icon": "headphones",
+            "cue": "speaker"
+          },
+          {
+            "text": "Loan commission",
+            "icon": "coin",
+            "cue": "commission"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Payment free, aas-paas ki kai services nahi. IPO filing ke mutabik, April-September 2025 mein 42 percent revenue merchant services jaise devices, aur financial services se aayi.",
+      "speak": "Payment free, आस-पास की कई services नहीं। IPO filing के मुताबिक, April-September 2025 में बयालीस percent revenue merchant services जैसे devices, और financial services से आई।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "42%",
+            "text": "Merchant + financial services, IPO filing",
+            "cue": "42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Par NPCI ka MDR December 2026 mein on hold hai. Laagu hua toh 2 hazaar se upar kuch merchant payments pe fee dukaan degi, customer nahi.",
+      "speak": "पर NPCI का MDR December 2026 में on hold है। लागू हुआ तो दो हज़ार से ऊपर कुछ merchant payments पे fee दुकान देगी, customer नहीं।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Dukaan",
+          "icon": "house",
+          "cue": "MDR",
+          "points": [
+            {
+              "text": "Oct 2026 start taala gaya",
+              "cue": "hold"
+            },
+            {
+              "text": "Kuch payments > ₹2,000",
+              "cue": "hazaar"
+            },
+            {
+              "text": "Standard rate: 0.4%",
+              "cue": "fee"
+            }
+          ]
+        },
+        "b": {
+          "title": "Customer",
+          "icon": "person",
+          "cue": "customer",
+          "points": [
+            {
+              "text": "MDR vasoolna mana",
+              "cue": "customer"
+            },
+            {
+              "text": "UPI free rahega",
+              "cue": "nahi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Toh chai pe fee zero. UPI tumhare liye free hai, PhonePe paid services se bhi kamata hai.",
+      "speak": "तो चाय पे fee zero. UPI तुम्हारे लिए free है, PhonePe paid services से भी कमाता है।",
+      "show": {
+        "kind": "quote",
+        "text": "UPI tumhare liye free hai, PhonePe paid services se bhi kamata hai.",
+        "cue": "UPI"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Instagram agli Reel kaise chunta hai?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Instagram अगली Reel कैसे चुनता है?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "How Instagram picks your next Reel",
+    "short": "Instagram agli Reel kaise chunta hai?",
+    "short_speak": "Instagram अगली Reel कैसे चुनता है?",
+    "label": "Coming soon",
+    "art": [
+      "phone",
+      "eye",
+      "chart"
+    ]
+  },
+  "caption": "How does PhonePe earn money if UPI is free | PhonePe business model and UPI MDR explained\n\nUPI tumhare liye free, phir PhonePe ki kamai? Kuch raaste: platform fee, speaker aur loan commission. Tumne recharge pe platform fee kabhi notice ki?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: How Instagram picks your next Reel. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#upi #phonepe #fintech #businessmodel #techinhindi"
+}
