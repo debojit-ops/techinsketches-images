@@ -1,0 +1,201 @@
+{
+  "title": "Git 3.0: main, SHA-256, reftable",
+  "cover": {
+    "title": "Git 3.0 mein master ki jagah ==main==?",
+    "theme": "orange",
+    "art": [
+      "gear",
+      "lock",
+      "database"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "git init chalaya, aur branch ka naam master aaya? Git 3 mein ye badlega.",
+      "speak": "git init चलाया, और branch का नाम master आया? Git three में ये बदलेगा.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "git init",
+            "cue": "init"
+          },
+          {
+            "text": "master kyun?",
+            "cue": "master"
+          },
+          {
+            "text": "Git 3 mein?",
+            "cue": "badlega"
+          }
+        ]
+      }
+    },
+    {
+      "id": "three-defaults",
+      "beat": "stay",
+      "say": "Git ke BreakingChanges doc mein naye repos ke liye teen defaults planned hain: main branch, SHA 256 hash, aur reftable refs. Par kyun?",
+      "speak": "Git के BreakingChanges doc में नए repos के लिए तीन defaults planned हैं: main branch, SHA two-fifty-six hash, और reftable refs. पर क्यों?",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "main branch",
+            "icon": "page",
+            "tags": [
+              "naye repos"
+            ],
+            "cue": "main"
+          },
+          {
+            "text": "SHA-256 hash",
+            "icon": "lock",
+            "tags": [
+              "naye repos"
+            ],
+            "cue": "SHA"
+          },
+          {
+            "text": "reftable refs",
+            "icon": "database",
+            "tags": [
+              "naye repos"
+            ],
+            "cue": "reftable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "main-branch",
+      "beat": "build",
+      "say": "Pehla, default branch main hoga. Kai bade Git forges naye repos mein pehle se main use karte hain.",
+      "speak": "पहला, default branch main होगा. कई बड़े Git forges नए repos में पहले से main use करते हैं.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Ab tak: master",
+          "icon": "page",
+          "cue": "default",
+          "points": [
+            {
+              "text": "Purana default: master",
+              "cue": "default"
+            },
+            {
+              "text": "2020 se warning aati hai",
+              "cue": "branch"
+            }
+          ]
+        },
+        "b": {
+          "title": "Git 3: main",
+          "icon": "page",
+          "cue": "main",
+          "points": [
+            {
+              "text": "Kai forges pehle se main",
+              "cue": "forges"
+            },
+            {
+              "text": "Naye repos mein main",
+              "cue": "repos"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sha256",
+      "beat": "build",
+      "say": "Doosra, hash SHA 1 se SHA 256 hoga. NIST ne 2011 mein naye digital signatures ke liye SHA 1 ko deprecate kiya.",
+      "speak": "दूसरा, hash SHA one से SHA two-fifty-six होगा. NIST ने 2011 में नए digital signatures के लिए SHA one को deprecate किया.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Git 3: SHA-256",
+            "icon": "lock",
+            "tags": [
+              "naye repos"
+            ],
+            "cue": "hash"
+          },
+          {
+            "text": "NIST: SHA-1 deprecated",
+            "icon": "clock",
+            "tags": [
+              "2011",
+              "signatures"
+            ],
+            "cue": "signatures"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reftable",
+      "beat": "reveal",
+      "say": "Teesra, naye repos mein refs, jaise branch aur tag names, default se reftable mein honge. Isse Windows aur macOS par refs mein case clash nahi hoga.",
+      "speak": "तीसरा, नए repos में refs, जैसे branch और tag names, default से reftable में होंगे. इससे Windows और macOS पर refs में case clash नहीं होगा.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "reftable",
+          "cue": "reftable"
+        },
+        "items": [
+          {
+            "text": "Windows",
+            "icon": "laptop",
+            "cue": "Windows"
+          },
+          {
+            "text": "macOS",
+            "icon": "laptop",
+            "cue": "macOS"
+          },
+          {
+            "text": "Ref clash fix",
+            "icon": "gear",
+            "cue": "clash"
+          }
+        ]
+      }
+    },
+    {
+      "id": "try-now",
+      "beat": "payoff",
+      "say": "Is command se test repo banao: branch main aayega, master nahi.",
+      "speak": "इस command से test repo बनाओ: branch main आएगा, master नहीं.",
+      "show": {
+        "kind": "code",
+        "label": "Naya test repo: main",
+        "cue": "command",
+        "lines": [
+          "git init -b main test-repo"
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: p99 latency simple mein samjho. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: p99 latency simple में समझो. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "What p99 latency means, and why it matters",
+    "short": "p99 latency simple mein samjho",
+    "short_speak": "p99 latency simple में समझो",
+    "label": "Coming soon",
+    "art": [
+      "clock",
+      "server",
+      "bulb"
+    ]
+  },
+  "caption": "Git 3.0 changes explained in Hinglish | master vs main branch, SHA-256, reftable\n\nGit ke BreakingChanges doc mein Git 3.0 ke naye repos ke liye main, SHA-256 aur reftable defaults planned hain. Tum abhi main use karte ho ya master?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: What p99 latency means, and why it matters. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#git #github #versioncontrol #techinhindi #btech"
+}
