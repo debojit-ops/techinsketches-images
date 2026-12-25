@@ -1,0 +1,211 @@
+{
+  "title": "Delivery caller ka *21* code",
+  "cover": {
+    "title": "Parcel ke liye code? ==Calls kisi aur ko==",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Parcel wale ne code dial karwaya? Calls kisi aur ko ja sakti hain.",
+      "speak": "Parcel वाले ने code dial करवाया? Calls किसी और को जा सकती हैं।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Code dial karwaya",
+            "icon": "phone",
+            "cue": "code",
+            "tags": [
+              "Parcel call"
+            ]
+          },
+          {
+            "text": "Calls kisi aur ko",
+            "icon": "warning",
+            "cue": "Calls"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Call aati hai: parcel confirm karna hai, ek code dial kijiye. Khatra kahan hai, aur bachein kaise?",
+      "speak": "Call आती है: parcel confirm करना है, एक code dial कीजिए। खतरा कहाँ है, और बचें कैसे?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Parcel",
+            "cue": "parcel"
+          },
+          {
+            "text": "Code dial karo",
+            "cue": "code"
+          },
+          {
+            "text": "Khatra kahan?",
+            "cue": "Khatra"
+          },
+          {
+            "text": "Bachein kaise?",
+            "cue": "bachein"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Bank ki call aapke phone pe aati hai. Par 21 ke baad thag ka number ho, toh rasta badal jaata hai.",
+      "speak": "Bank की call आपके phone पे आती है। पर इक्कीस के बाद ठग का number हो, तो रास्ता बदल जाता है।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Bank ki call",
+            "icon": "card",
+            "cue": "Bank"
+          },
+          {
+            "text": "Aapka phone",
+            "icon": "phone",
+            "cue": "phone"
+          },
+          {
+            "text": "*21* + number",
+            "icon": "warning",
+            "cue": "21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Ab bank ki verification call thag ko ja sakti hai: yeh call forwarding hai. Sarkari cybercrime centre ne yahi warning di.",
+      "speak": "अब bank की verification call ठग को जा सकती है: यह call forwarding है। सरकारी cybercrime centre ने यही warning दी।",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Bank ki call",
+            "icon": "card",
+            "cue": "bank"
+          },
+          {
+            "text": "Aapka phone",
+            "icon": "phone",
+            "cue": "bank"
+          },
+          {
+            "text": "*21* + number",
+            "icon": "warning",
+            "cue": "bank"
+          },
+          {
+            "text": "Thag ka phone",
+            "icon": "ghost",
+            "cue": "thag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "wipe",
+      "say": "Anjaan caller ka code mat dial kijiye. Dial ho gaya? Hash hash zero zero two hash se saari call forwarding band. Ya phone ki settings dekhiye.",
+      "speak": "अनजान caller का code मत dial कीजिए। Dial हो गया? Hash hash zero zero two hash से सारी call forwarding बंद। या phone की settings देखिए।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Dial mat kijiye",
+          "icon": "warning",
+          "cue": "Anjaan",
+          "points": [
+            {
+              "text": "Anjaan caller ka code",
+              "cue": "caller"
+            },
+            {
+              "text": "Jaise *21* se shuru",
+              "cue": "code"
+            }
+          ]
+        },
+        "b": {
+          "title": "Dial ho gaya?",
+          "icon": "shield",
+          "cue": "gaya",
+          "points": [
+            {
+              "text": "##002#: sarkari advisory",
+              "cue": "two"
+            },
+            {
+              "text": "Ya phone ki call settings",
+              "cue": "settings"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "OTP ki tarah, anjaan code se bhi bachiye. Fraud hua? 1930 pe call kijiye.",
+      "speak": "OTP की तरह, अनजान code से भी बचिए। Fraud हुआ? उन्नीस-तीस पे call कीजिए।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "OTP mat dijiye",
+            "icon": "key",
+            "cue": "OTP"
+          },
+          {
+            "text": "Anjaan code mat dial kijiye",
+            "icon": "warning",
+            "cue": "code"
+          },
+          {
+            "text": "Fraud hua: 1930 pe call",
+            "icon": "phone",
+            "cue": "1930"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Delivery call code scam | call forwarding kaise band kare\n\nAnjaan caller ke kehne pe code dial mat kijiye. Dial ho gaya? Sarkari advisory ##002# batati hai; isse aapki khud lagayi forwarding bhi band hogi. Fraud ho jaye toh turant 1930 ya cybercrime.gov.in. Kya aapko kabhi aisi parcel call aayi hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cybercrime #scamalert #callforwarding #onlinefraud #cybersafety"
+}
