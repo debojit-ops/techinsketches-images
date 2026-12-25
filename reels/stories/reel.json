@@ -1,0 +1,146 @@
+{
+  "title": "Cricket ka slow-mo kaise banta hai",
+  "cover": {
+    "title": "Slow-mo camera ==slow nahi== hota?",
+    "theme": "green",
+    "art": [
+      "bolt",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Cricket ka slow-motion camera slow nahi hota. Woh bahut tez hota hai.",
+      "speak": "Cricket का slow-motion camera slow नहीं होता. वो बहुत तेज़ होता है.",
+      "show": {
+        "kind": "big",
+        "icon": "bolt",
+        "label": "Slow-mo camera = tez camera",
+        "cue": "camera"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Ek second ka wicket, 40 second ka replay ban sakta hai. Baaki 39 second aaye kahan se?",
+      "speak": "एक second का wicket, चालीस second का replay बन सकता है. बाक़ी उनतालीस second आए कहाँ से?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Wicket: 1 sec",
+            "icon": "clock",
+            "cue": "wicket"
+          },
+          {
+            "text": "Replay: 40 sec",
+            "icon": "browser",
+            "cue": "replay"
+          },
+          {
+            "text": "39 sec kahan se?",
+            "icon": "search",
+            "cue": "39"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Video photos ki line hai. TV ek second mein lagbhag 25 dikhata hai. High-speed camera utni der mein 1000 kheench sakta hai.",
+      "speak": "Video photos की line है. TV एक second में लगभग पच्चीस दिखाता है. High-speed camera उतनी देर में हज़ार खींच सकता है.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "TV",
+          "icon": "browser",
+          "cue": "TV",
+          "points": [
+            {
+              "text": "1 second: lagbhag 25",
+              "cue": "25"
+            },
+            {
+              "text": "Photos dikhata hai",
+              "cue": "dikhata"
+            }
+          ]
+        },
+        "b": {
+          "title": "High-speed cam",
+          "icon": "bolt",
+          "cue": "High-speed",
+          "points": [
+            {
+              "text": "1 second: 1000",
+              "cue": "1000"
+            },
+            {
+              "text": "Photos kheenchta hai",
+              "cue": "kheench"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Maan lo wicket ki 1000 photos hain. TV normal speed se dikhaye, toh 1000 divide 25: 40 second.",
+      "speak": "मान लो wicket की हज़ार photos हैं. TV normal speed से दिखाए, तो हज़ार divide पच्चीस: चालीस second.",
+      "show": {
+        "kind": "count",
+        "label": "Maan lo: 1000 photos ka wicket",
+        "items": [
+          {
+            "value": "1 sec",
+            "text": "Asli khel: 1000 photos",
+            "cue": "wicket"
+          },
+          {
+            "value": "40 sec",
+            "text": "Replay: 1000 ÷ 25",
+            "cue": "40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Baaki 39 second usi ek second mein chhupe the. TV ki speed same rahe, toh camera jitna tez, replay utna slow.",
+      "speak": "बाक़ी उनतालीस second उसी एक second में छुपे थे. TV की speed same रहे, तो camera जितना तेज़, replay उतना slow.",
+      "show": {
+        "kind": "quote",
+        "text": "TV ki speed same rahe, toh camera jitna tez, replay utna slow.",
+        "cue": "TV"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "How slow motion replay works in cricket | super slow motion camera\n\n1000 photos per second par 1 second ka shot replay mein 40 second leta hai (Broadcast magazine, UK, 2009). Har replay itna lamba nahi hota. Kaunsa wicket tum super slow-mo mein baar baar dekh sakte ho?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cricket #slowmotion #cricketlovers #videography #techinhindi"
+}
