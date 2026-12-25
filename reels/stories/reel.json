@@ -1,0 +1,208 @@
+{
+  "title": "Chip roshni se kaise chhapti hai?",
+  "cover": {
+    "title": "Phone ki chip ==roshni se== chhapi hai?",
+    "theme": "yellow",
+    "art": [
+      "phone",
+      "bulb",
+      "chip"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Tumhare phone ki chip roshni se chhapi hai.",
+      "speak": "तुम्हारे phone की chip रोशनी से छपी है।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Tumhara phone",
+            "icon": "phone",
+            "cue": "phone"
+          },
+          {
+            "text": "Andar ki chip",
+            "icon": "chip",
+            "cue": "chip"
+          },
+          {
+            "text": "Roshni se chhapi",
+            "icon": "bulb",
+            "cue": "roshni"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Har chip mein nahi, par advanced AI chips mein sabse baareek design wali roshni pighle tin se nikalti hai. Kya chip tin ki hai?",
+      "speak": "हर chip में नहीं, पर advanced AI chips में सबसे बारीक design वाली रोशनी पिघले tin से निकलती है। क्या chip tin की है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "AI ki chips",
+            "cue": "chips"
+          },
+          {
+            "text": "Khaas roshni",
+            "cue": "roshni"
+          },
+          {
+            "text": "Pighla tin",
+            "cue": "tin"
+          },
+          {
+            "text": "Chip tin ki?",
+            "cue": "Kya"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Machine tin ki boond chhodti hai. Laser ka pehla vaar use chapta karta hai. Doosra use behad garam gas banata hai, aur khaas roshni nikalti hai.",
+      "speak": "Machine tin की बूंद छोड़ती है। Laser का पहला वार उसे चपटा करता है। दूसरा उसे बेहद गरम gas बनाता है, और ख़ास रोशनी निकलती है।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tin ki boond",
+            "icon": "pin",
+            "cue": "boond"
+          },
+          {
+            "text": "Pehla vaar",
+            "icon": "bolt",
+            "cue": "pehla"
+          },
+          {
+            "text": "Doosra vaar",
+            "icon": "bolt",
+            "cue": "Doosra"
+          },
+          {
+            "text": "Khaas roshni",
+            "icon": "bulb",
+            "cue": "roshni"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "cut",
+      "say": "ASML ke mutabik, yeh har second 50 hazaar baar hota hai.",
+      "speak": "ASML के मुताबिक, यह हर second पचास हज़ार बार होता है।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "50,000",
+            "text": "baar har second, ASML ke mutabik",
+            "cue": "50"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Projector tasveer badi karta hai. Yahan ulta: roshni design uthati hai, aaine use chhota karke silicon ki plate pe daalte hain. Yahi hai EUV lithography.",
+      "speak": "Projector तस्वीर बड़ी करता है। यहाँ उल्टा: रोशनी design उठाती है, आईने उसे छोटा करके silicon की plate पे डालते हैं। यही है EUV lithography.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Khaas roshni",
+            "icon": "bulb",
+            "cue": "roshni"
+          },
+          {
+            "text": "Chip ka design",
+            "icon": "page",
+            "cue": "design"
+          },
+          {
+            "text": "Aaine: chhota",
+            "icon": "swap",
+            "cue": "aaine"
+          },
+          {
+            "text": "Silicon ki plate",
+            "icon": "chip",
+            "cue": "silicon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "wipe",
+      "say": "Toh chip tin se nahi, silicon pe banti hai. Tin bas woh bulb hai, jiski roshni se design chhapta hai.",
+      "speak": "तो chip tin से नहीं, silicon पे बनती है। Tin बस वो bulb है, जिसकी रोशनी से design छपता है।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Silicon",
+          "icon": "chip",
+          "cue": "silicon",
+          "points": [
+            {
+              "text": "Chip isi pe banti hai",
+              "cue": "banti"
+            },
+            {
+              "text": "Design yahan chhapta hai",
+              "cue": "chhapta"
+            }
+          ]
+        },
+        "b": {
+          "title": "Tin",
+          "icon": "bulb",
+          "cue": "bulb",
+          "points": [
+            {
+              "text": "Bulb jaisa kaam",
+              "cue": "bulb"
+            },
+            {
+              "text": "Sirf roshni deta hai",
+              "cue": "roshni"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "How are AI chips made | how a mobile phone chip is made with light, explained in Hindi\n\nPighle tin ki boond, laser ke do vaar aur ek khaas roshni: advanced chips ke sabse baareek design aise chhapte hain. Tin roshni deta hai, chip silicon pe banti hai. Tumhe kya laga tha, chip kis cheez se banti hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#technology #ai #science #techinhindi #semiconductor"
+}
