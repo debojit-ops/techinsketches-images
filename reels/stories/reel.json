@@ -1,0 +1,190 @@
+{
+  "title": "Kya phone tumhari baat sunta hai?",
+  "cover": {
+    "title": "Phone sunta hai? ==Test mein kya mila?==",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "eye",
+      "search"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "17,000 apps ki jaanch hui. Chupke se mic on karne ka saboot? Nahi mila.",
+      "speak": "सत्रह-हज़ार apps की जाँच हुई। चुपके से mic on करने का सबूत? नहीं मिला।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "17,000",
+            "text": "Android apps, Northeastern University 2018",
+            "cue": "apps"
+          },
+          {
+            "value": "0",
+            "text": "mic chupke se on hone ke saboot (test mein)",
+            "cue": "Nahi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Northeastern University ka 2018 Android test tha, guarantee nahi. Par mixer ki baat karte hi uska ad kaise? Control kahan?",
+      "speak": "Northeastern University का 2018 Android test था, guarantee नहीं। पर mixer की बात करते ही उसका ad कैसे? Control कहाँ?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Mixer ki baat",
+            "cue": "baat"
+          },
+          {
+            "text": "Mixer ka ad",
+            "cue": "ad"
+          },
+          {
+            "text": "Kaise?",
+            "cue": "kaise"
+          },
+          {
+            "text": "Control kahan?",
+            "cue": "Control"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Pakka nahi pata. Shayad tumne chutney ki recipe search ki. Google aisi search, YouTube history aur ilaake se ad chun sakta hai.",
+      "speak": "पक्का नहीं पता। शायद तुमने chutney की recipe search की। Google ऐसी search, YouTube history और इलाके से ad चुन सकता है।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Tumhari activity",
+          "cue": "tumne"
+        },
+        "items": [
+          {
+            "text": "Recipe search",
+            "icon": "search",
+            "cue": "recipe"
+          },
+          {
+            "text": "YouTube history",
+            "icon": "browser",
+            "cue": "YouTube"
+          },
+          {
+            "text": "Tumhara ilaaka",
+            "icon": "pin",
+            "cue": "ilaake"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Phir dukaan ki website dekhi. Businesses aksar aisi activity Meta ko bhejte hain. Isse bante hain personalized ads. Meta kehta hai, mic se nahi.",
+      "speak": "फिर दुकान की website देखी। Businesses अक्सर ऐसी activity Meta को भेजते हैं। इससे बनते हैं personalized ads. Meta कहता है, mic से नहीं।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tumhara phone",
+            "icon": "phone",
+            "cue": "Phir"
+          },
+          {
+            "text": "Dukaan ki site",
+            "icon": "globe",
+            "cue": "website"
+          },
+          {
+            "text": "Meta",
+            "icon": "server",
+            "cue": "Meta"
+          },
+          {
+            "text": "Personalized ad",
+            "icon": "page",
+            "cue": "personalized"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "push-up",
+      "say": "Android Settings, Security & Privacy, Privacy, Permission manager, Microphone kholo. Faaltu app: Don't allow. Google mein sign-in karke My Ad Center: Personalized ads Off.",
+      "speak": "Android Settings, Security and Privacy, Privacy, Permission manager, Microphone खोलो। फ़ालतू app: Don't allow. Google में sign-in करके My Ad Center: Personalized ads Off.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Settings > Security & Privacy",
+            "icon": "gear",
+            "cue": "Settings"
+          },
+          {
+            "text": "Privacy > Permission manager > Mic",
+            "icon": "lock",
+            "cue": "Permission"
+          },
+          {
+            "text": "Faaltu app: Don't allow",
+            "icon": "shield",
+            "cue": "Faaltu"
+          },
+          {
+            "text": "My Ad Center: Personalized ads Off",
+            "icon": "page",
+            "cue": "Center"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Mixer ka ad dikhe? Wajah shayad search, history ya ilaaka ho.",
+      "speak": "Mixer का ad दिखे? वजह शायद search, history या इलाका हो।",
+      "show": {
+        "kind": "big",
+        "icon": "search",
+        "label": "Shayad search, history, ilaaka",
+        "cue": "search"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Is my phone listening to me for ads? | mic permission and personalized ads off in Hindi\n\nAds band nahi honge, bas Google ke ads personalized nahi rahenge. Google account mein sign-in karke My Ad Center kholo. Meta ki setting alag hai. Permission manager na mile toh Settings mein search karo. Tumhe sabse ajeeb ad kis cheez ka mila?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#techinhindi #androidtips #mobiletips #privacy #techtips"
+}
