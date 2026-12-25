@@ -1,0 +1,206 @@
+{
+  "title": "Plan se pehle deewar dekho",
+  "cover": {
+    "title": "WiFi slow? Plan se pehle ==deewar== dekho",
+    "theme": "orange",
+    "art": [
+      "wifi",
+      "house",
+      "phone"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Bedroom mein video atka, toh bada plan lo? Galat ilaaj ho sakta hai.",
+      "speak": "Bedroom में video अटका, तो बड़ा plan लो? गलत इलाज हो सकता है.",
+      "show": {
+        "kind": "big",
+        "icon": "phone",
+        "label": "Bedroom mein video atka",
+        "cue": "video"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Bada plan lene se pehle pakdo: dikkat plan mein hai, ya router aur phone ke beech?",
+      "speak": "बड़ा plan लेने से पहले पकड़ो: दिक्कत plan में है, या router और phone के बीच?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Plan slow?",
+            "cue": "dikkat"
+          },
+          {
+            "text": "Router door?",
+            "cue": "router"
+          },
+          {
+            "text": "Beech mein?",
+            "cue": "beech"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Internet router tak aata hai. Aage signal hawa mein chalta hai. Par deewar aayi, toh phone tak kamzor pahunchta hai.",
+      "speak": "Internet router तक आता है. आगे signal हवा में चलता है. पर दीवार आई, तो phone तक कमज़ोर पहुँचता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Internet",
+            "icon": "globe",
+            "cue": "Internet"
+          },
+          {
+            "text": "Router",
+            "icon": "wifi",
+            "cue": "router"
+          },
+          {
+            "text": "Deewar",
+            "icon": "house",
+            "cue": "deewar"
+          },
+          {
+            "text": "Phone",
+            "icon": "phone",
+            "cue": "phone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Kai routers do signal dete hain. 5 GHz tez, par deewar pe zyada atakta hai. 2.4 GHz dheema, par door tak jaata hai.",
+      "speak": "कई routers दो signal देते हैं. पाँच GHz तेज़, पर दीवार पे ज़्यादा अटकता है. टू-पॉइंट-फ़ोर GHz धीमा, पर दूर तक जाता है.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "5 GHz",
+          "icon": "bolt",
+          "cue": "5",
+          "points": [
+            {
+              "text": "Tez speed",
+              "cue": "tez"
+            },
+            {
+              "text": "Deewar pe zyada atakta",
+              "cue": "deewar"
+            }
+          ]
+        },
+        "b": {
+          "title": "2.4 GHz",
+          "icon": "tower",
+          "cue": "2.4",
+          "points": [
+            {
+              "text": "Speed kam",
+              "cue": "dheema"
+            },
+            {
+              "text": "Door tak pahunch",
+              "cue": "door"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Ab router ke paas speed test chalao, phir bedroom mein. Sirf bedroom mein slow? Toh pehla shak plan pe nahi, WiFi pe.",
+      "speak": "अब router के पास speed test चलाओ, फिर bedroom में. सिर्फ़ bedroom में slow? तो पहला शक plan पे नहीं, WiFi पे.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Router ke paas speed test",
+            "icon": "wifi",
+            "cue": "speed"
+          },
+          {
+            "text": "Bedroom mein wahi test",
+            "icon": "house",
+            "cue": "bedroom"
+          },
+          {
+            "text": "Sirf bedroom slow? Shak WiFi pe",
+            "icon": "search",
+            "cue": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Paas ho, toh 5 GHz. Deewar ke peeche, 2.4 GHz try karo. Plan badalne se pehle, kamra badal ke dekho.",
+      "speak": "पास हो, तो पाँच GHz. दीवार के पीछे, टू-पॉइंट-फ़ोर GHz try करो. Plan बदलने से पहले, कमरा बदल के देखो.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Router ke paas",
+            "icon": "wifi",
+            "tags": [
+              "5 GHz",
+              "Tez"
+            ],
+            "cue": "Paas"
+          },
+          {
+            "text": "Deewar ke peeche",
+            "icon": "house",
+            "tags": [
+              "2.4 GHz",
+              "Door tak"
+            ],
+            "cue": "Deewar"
+          },
+          {
+            "text": "Plan se pehle test",
+            "icon": "search",
+            "tags": [
+              "Dono jagah"
+            ],
+            "cue": "Plan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "WiFi slow in bedroom how to fix | 2.4 GHz vs 5 GHz WiFi which is better at home\n\nPhone ki WiFi list mein 5 GHz aur 2.4 GHz alag dikhen, toh khud chuno. Ek hi naam dikhe, toh kai routers khud chunte hain. Dono jagah speed test karke dekho. Tumhare ghar mein WiFi sabse slow kis kamre mein hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#wifi #internet #techtips #wifirouter #techinhindi"
+}
