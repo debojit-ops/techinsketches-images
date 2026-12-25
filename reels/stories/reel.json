@@ -1,0 +1,207 @@
+{
+  "title": "1000 laddoo, 10 chuhe, 1 raat",
+  "cover": {
+    "title": "1000 laddoo, ==1 zehreela==. Pakad loge?",
+    "theme": "orange",
+    "art": [
+      "warning",
+      "search",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "1000 laddoo, ek mein zeher. 10 chuhe, ek raat. Zehreela laddoo pakad loge?",
+      "speak": "हज़ार लड्डू, एक में ज़हर। दस चूहे, एक रात। ज़हरीला लड्डू पकड़ लोगे?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "1000 laddoo",
+            "cue": "laddoo"
+          },
+          {
+            "text": "1 zehreela",
+            "cue": "zeher"
+          },
+          {
+            "text": "10 chuhe",
+            "cue": "chuhe"
+          },
+          {
+            "text": "1 raat",
+            "cue": "raat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Sirf paheli hai, asli mein mat karna. Zeher subah tak asar karega, toh test ek hi baar. Exact laddoo kaunsa?",
+      "speak": "सिर्फ़ पहेली है, असली में मत करना। ज़हर सुबह तक असर करेगा, तो test एक ही बार। Exact लड्डू कौनसा?",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Sirf paheli, asli nahi",
+            "icon": "warning",
+            "cue": "paheli"
+          },
+          {
+            "text": "Asar subah tak",
+            "icon": "clock",
+            "cue": "subah"
+          },
+          {
+            "text": "Test ek hi baar",
+            "icon": "search",
+            "cue": "test"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Ab har chuhe ko number do: 1, 2, 4, 8, har agla double.",
+      "speak": "अब हर चूहे को number दो: एक, दो, चार, आठ, हर अगला double.",
+      "show": {
+        "kind": "ladder",
+        "items": [
+          {
+            "text": "Chuha 1",
+            "cue": "1"
+          },
+          {
+            "text": "Chuha 2",
+            "cue": "2"
+          },
+          {
+            "text": "Chuha 4",
+            "cue": "4"
+          },
+          {
+            "text": "Chuha 8, aage bhi double",
+            "cue": "8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Laddoo 5 yaani 4 plus 1. Uska tukda sirf chuha 4 aur 1 ko. Baaki laddoo bhi aise hi, usi raat.",
+      "speak": "लड्डू पाँच यानी चार plus एक। उसका टुकड़ा सिर्फ़ चूहा चार और एक को। बाकी लड्डू भी ऐसे ही, उसी रात।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Laddoo 5",
+            "icon": "pin",
+            "cue": "5"
+          },
+          {
+            "text": "4 + 1",
+            "icon": "gear",
+            "cue": "plus"
+          },
+          {
+            "text": "Chuha 4 aur 1",
+            "icon": "users",
+            "cue": "tukda"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Subah sirf 4 aur 1 mare? Zehreela laddoo 5. Mara matlab 1, zinda matlab 0. Yahi binary hai: 5 yaani 1 0 1.",
+      "speak": "सुबह सिर्फ़ चार और एक मरे? ज़हरीला लड्डू पाँच। मरा मतलब one, ज़िंदा मतलब zero. यही binary है: पाँच यानी one zero one.",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Laddoo 5",
+            "icon": "pin",
+            "cue": "5"
+          },
+          {
+            "text": "4 + 1",
+            "icon": "gear",
+            "cue": "4"
+          },
+          {
+            "text": "Chuha 4 aur 1",
+            "icon": "users",
+            "cue": "1"
+          },
+          {
+            "text": "Sirf dono mare",
+            "icon": "ghost",
+            "cue": "mare"
+          },
+          {
+            "text": "Zeher: laddoo 5",
+            "icon": "warning",
+            "cue": "Zehreela"
+          },
+          {
+            "text": "5 = 101 binary",
+            "icon": "chip",
+            "cue": "binary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "zoom-through",
+      "say": "10 chuhe, mara ya zinda: hazaar se zyada patterns. Har laddoo ka apna. Chuhe asal mein bits the: 10 yes-no answers.",
+      "speak": "दस चूहे, मरा या ज़िंदा: हज़ार से ज़्यादा patterns. हर लड्डू का अपना। चूहे असल में bits थे: दस yes-no answers.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "1024",
+            "text": "patterns, 10 chuhon se (Univ. of Seville)",
+            "cue": "patterns"
+          },
+          {
+            "value": "1000",
+            "text": "laddoo, har ek ka apna pattern",
+            "cue": "laddoo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "1000 bottles 10 rats poison puzzle solution in Hindi | logic puzzle with binary numbers\n\nWine bottles wala classic logic puzzle, laddoo ke saath. Trick: har laddoo ka number hi batata hai ki kaunse chuhe usse chakhenge. Ab tum batao: laddoo number 13 kaunse chuhon ko khilaoge?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#puzzle #logicalreasoning #btech #codinginhindi #computerscience"
+}
