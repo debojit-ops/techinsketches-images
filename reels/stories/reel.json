@@ -1,0 +1,230 @@
+{
+  "title": "Gmail free hai, paisa kahan se?",
+  "cover": {
+    "title": "Gmail free hai. Toh ==bill kaun== bharta?",
+    "theme": "yellow",
+    "art": [
+      "envelope",
+      "coin"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Tumhare Gmail inbox mein ads, paid company inbox mein zero. Kyun?",
+      "speak": "तुम्हारे Gmail inbox में ads, paid company inbox में zero. क्यों?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Tumhara Gmail",
+          "icon": "person",
+          "cue": "Tumhare",
+          "points": [
+            {
+              "text": "Gmail inbox",
+              "cue": "inbox"
+            },
+            {
+              "text": "Ads dikhte hain",
+              "cue": "ads"
+            }
+          ]
+        },
+        "b": {
+          "title": "Paid company",
+          "icon": "users",
+          "cue": "paid",
+          "points": [
+            {
+              "text": "Gmail inbox",
+              "cue": "company"
+            },
+            {
+              "text": "Zero ads",
+              "cue": "zero"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Bill kaun bharta hai? Kya ads ke liye mails padhe jaate hain? Aur control kahan hai?",
+      "speak": "Bill कौन भरता है? क्या ads के लिए mails पढ़े जाते हैं? और control कहाँ है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Bill kaun?",
+            "cue": "Bill",
+            "icon": "coin"
+          },
+          {
+            "text": "Mails padhe?",
+            "cue": "mails",
+            "icon": "eye"
+          },
+          {
+            "text": "Control kahan?",
+            "cue": "control",
+            "icon": "gear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Signed in hoke tumne laptop search kiya. Google isi activity se Gmail mein laptop ka ad dikha sakta hai.",
+      "speak": "Signed in होके तुमने laptop search किया. Google इसी activity से Gmail में laptop का ad दिखा सकता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Laptop search",
+            "cue": "search",
+            "icon": "search"
+          },
+          {
+            "text": "Google activity",
+            "cue": "activity",
+            "icon": "server"
+          },
+          {
+            "text": "Gmail ad",
+            "cue": "ad",
+            "icon": "envelope"
+          }
+        ],
+        "seen": 0
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Paise advertiser Google ko deta hai. Par mails? Google kehta hai, ads mein Gmail content use nahi hota, jab tak tum sharing allow na karo.",
+      "speak": "पैसे advertiser Google को देता है. पर mails? Google कहता है, ads में Gmail content use नहीं होता, जब तक तुम sharing allow ना करो.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Laptop search",
+            "cue": "Paise",
+            "icon": "search"
+          },
+          {
+            "text": "Google activity",
+            "cue": "Paise",
+            "icon": "server"
+          },
+          {
+            "text": "Gmail ad",
+            "cue": "Paise",
+            "icon": "envelope"
+          },
+          {
+            "text": "Advertiser pays",
+            "cue": "advertiser",
+            "icon": "card"
+          },
+          {
+            "text": "Google earns",
+            "cue": "Google",
+            "icon": "coin"
+          }
+        ],
+        "seen": 3
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Setting? My Ad Center mein Personalised ads Off karke confirm karo. Ads phir bhi dikh sakte hain, bas personal data pe based nahi.",
+      "speak": "Setting? My Ad Center में Personalised ads Off करके confirm करो. Ads फिर भी दिख सकते हैं, बस personal data पे based नहीं.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Google My Ad Center kholo",
+            "cue": "Center",
+            "icon": "browser"
+          },
+          {
+            "text": "Personalised ads: Off",
+            "cue": "Off",
+            "icon": "gear"
+          },
+          {
+            "text": "Confirm karo",
+            "cue": "confirm",
+            "icon": "shield"
+          },
+          {
+            "text": "Ads dikh sakte hain",
+            "cue": "dikh",
+            "icon": "envelope"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Free Gmail mein bill advertiser bharta hai. Google Workspace mein company per user deti hai, inbox ad-free.",
+      "speak": "Free Gmail में bill advertiser भरता है. Google Workspace में company per user देती है, inbox ad-free.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Free Gmail",
+          "icon": "person",
+          "cue": "Free",
+          "points": [
+            {
+              "text": "Advertiser pays",
+              "cue": "advertiser"
+            },
+            {
+              "text": "Ads dikhte hain",
+              "cue": "bharta"
+            }
+          ]
+        },
+        "b": {
+          "title": "Google Workspace",
+          "icon": "users",
+          "cue": "Workspace",
+          "points": [
+            {
+              "text": "Company pays per user",
+              "cue": "company"
+            },
+            {
+              "text": "Ad-free inbox",
+              "cue": "ad-free"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: 500 LeetCode, phir bhi reject?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: 500 LeetCode, फिर भी reject?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "500 LeetCode questions, still rejected?",
+    "short": "500 LeetCode, phir bhi reject?",
+    "short_speak": "500 LeetCode, फिर भी reject?",
+    "label": "Coming soon",
+    "art": [
+      "laptop",
+      "chat",
+      "warning"
+    ]
+  },
+  "caption": "How does Gmail make money if it is free | Gmail ads explained, turn off personalised ads\n\nFree Gmail mein advertiser paisa deta hai, Google Workspace mein company. Personalised ads ka switch My Ad Center mein hai. Off karne pe bhi ads dikh sakte hain, bas personalised nahi. Tumhara switch abhi On hai ya Off?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: 500 LeetCode questions, still rejected?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#gmail #google #techinhindi #btech #privacy"
+}
