@@ -1,0 +1,152 @@
+{
+  "title": "Booking site pe bots kaise kam ho?",
+  "cover": {
+    "title": "Booking site pe ==bots== kaise kam ho?",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "phone",
+      "shield"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "IRCTC pe aayi aadhi se zyada requests insaanon ne bheji hi nahi.",
+      "speak": "IRCTC पे आई आधी से ज़्यादा requests इंसानों ने भेजी ही नहीं।",
+      "show": {
+        "kind": "big",
+        "icon": "robot",
+        "label": "Aadhi se zyada requests: bots",
+        "cue": "requests"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Railways ka data: e-ticketing system pe kareeb 58 percent requests bots ki, January se June 2026. Aisi booking site tum banao, bots kaise kam karoge?",
+      "speak": "Railways का data: e-ticketing system पे करीब अट्ठावन percent requests bots की, January से June 2026। ऐसी booking site तुम बनाओ, bots कैसे कम करोगे?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "57.74%",
+            "text": "Bots, e-ticketing, Jan-Jun 2026 (Railways)",
+            "cue": "percent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Pehla, rate limit: fixed time mein ek IP se kitni requests? Limit paar, toh temporary block. Par ek IP pe kai users ho sakte hain.",
+      "speak": "पहला, rate limit: fixed time में एक IP से कितनी requests? Limit पार, तो temporary block। पर एक IP पे कई users हो सकते हैं।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Request",
+            "icon": "phone",
+            "cue": "Pehla"
+          },
+          {
+            "text": "Rate limit",
+            "icon": "clock",
+            "cue": "rate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Isliye doosra, traffic filtering. Cloudflare jaise tools browser signals aur request pattern se bot score dete hain. Par score andaaza hai.",
+      "speak": "इसलिए दूसरा, traffic filtering। Cloudflare जैसे tools browser signals और request pattern से bot score देते हैं। पर score अंदाज़ा है।",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Request",
+            "icon": "phone",
+            "cue": "Isliye"
+          },
+          {
+            "text": "Rate limit",
+            "icon": "clock",
+            "cue": "Isliye"
+          },
+          {
+            "text": "Bot filter",
+            "icon": "search",
+            "cue": "filtering"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Ab teesra, Aadhaar OTP: verified pehchaan chahiye. Railways ne ise kai trains ki online Tatkal mein lagaya.",
+      "speak": "अब तीसरा, Aadhaar OTP: verified पहचान चाहिए। Railways ने इसे कई trains की online Tatkal में लगाया।",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Request",
+            "icon": "phone",
+            "cue": "Ab"
+          },
+          {
+            "text": "Rate limit",
+            "icon": "clock",
+            "cue": "Ab"
+          },
+          {
+            "text": "Bot filter",
+            "icon": "search",
+            "cue": "Ab"
+          },
+          {
+            "text": "Booking pe OTP",
+            "icon": "key",
+            "cue": "Aadhaar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Interview mein bolo: rate limit ginta hai, filter andaaza lagata hai, OTP verify karta hai.",
+      "speak": "Interview में बोलो: rate limit गिनता है, filter अंदाज़ा लगाता है, OTP verify करता है।",
+      "show": {
+        "kind": "quote",
+        "text": "Rate limit ginta hai, filter andaaza lagata hai, OTP verify karta hai",
+        "cue": "rate"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: RAG ya fine-tuning? Interview ka jawab. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: RAG या fine-tuning? Interview का जवाब. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "RAG or fine-tuning? The interview answer",
+    "short": "RAG ya fine-tuning? Interview ka jawab",
+    "short_speak": "RAG या fine-tuning? Interview का जवाब",
+    "label": "Coming soon",
+    "art": [
+      "database",
+      "gear",
+      "chip"
+    ]
+  },
+  "caption": "How a Tatkal-like booking site can reduce bot traffic | rate limiting system design interview\n\nRate limit, traffic filtering aur Aadhaar OTP: teen checks, ek system design example. Ye simplified design hai, IRCTC ka andar ka architecture nahi. Tum chautha check kya lagaoge?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: RAG or fine-tuning? The interview answer. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#systemdesign #irctc #interviewtips #btech #techinhindi"
+}
