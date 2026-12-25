@@ -1,0 +1,231 @@
+{
+  "title": "Spidercam udta kaise hai?",
+  "cover": {
+    "title": "Spidercam ki ==motor== kahan hai?",
+    "theme": "green",
+    "art": [
+      "eye",
+      "gear"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Spidercam ko udaane wali motor camera mein hai hi nahi. Bata sakte ho, kahan?",
+      "speak": "Spidercam को उड़ाने वाली motor camera में है ही नहीं. बता सकते हो, कहाँ?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Motor?",
+            "cue": "motor"
+          },
+          {
+            "text": "Camera? Nahi",
+            "cue": "nahi"
+          },
+          {
+            "text": "Toh kahan?",
+            "cue": "kahan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "TV pe jaadu lagta hai. Ghar ki cheezon se samjho: ek botal, chaar dhaage, chaar konon pe chaar dost.",
+      "speak": "TV पे जादू लगता है. घर की चीज़ों से समझो: एक बोतल, चार धागे, चार कोनों पे चार दोस्त.",
+      "turn": "slide",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Botal",
+          "cue": "botal"
+        },
+        "items": [
+          {
+            "text": "Dost 1",
+            "icon": "person",
+            "cue": "chaar"
+          },
+          {
+            "text": "Dost 2",
+            "icon": "person",
+            "cue": "dhaage"
+          },
+          {
+            "text": "Dost 3",
+            "icon": "person",
+            "cue": "konon"
+          },
+          {
+            "text": "Dost 4",
+            "icon": "person",
+            "cue": "dost"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Ek dost kheenche, saamne wala dheel de: botal pehle dost ki taraf. Par sab saath kheenchein, toh botal upar.",
+      "speak": "एक दोस्त खींचे, सामने वाला ढील दे: बोतल पहले दोस्त की तरफ़. पर सब साथ खींचें, तो बोतल ऊपर.",
+      "turn": "cut",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Ek kheenche",
+          "icon": "person",
+          "cue": "kheenche",
+          "points": [
+            {
+              "text": "Saamne wala dheel de",
+              "cue": "dheel"
+            },
+            {
+              "text": "Botal pehle dost ki taraf",
+              "cue": "taraf"
+            }
+          ]
+        },
+        "b": {
+          "title": "Sab kheenchein",
+          "icon": "users",
+          "cue": "sab",
+          "points": [
+            {
+              "text": "Chaaron dhaage chhote",
+              "cue": "saath"
+            },
+            {
+              "text": "Botal upar",
+              "cue": "upar"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Stadium mein doston ki jagah chaar winch hain, yaani motor wali charkhi. Motor-control supplier Beckhoff ke mutabik speed 32 kilometre per hour tak.",
+      "speak": "Stadium में दोस्तों की जगह चार winch हैं, यानी motor वाली चरखी. Motor-control supplier Beckhoff के मुताबिक speed बत्तीस kilometre per hour तक.",
+      "turn": "wipe",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Spidercam",
+          "cue": "Stadium"
+        },
+        "items": [
+          {
+            "text": "Winch 1",
+            "icon": "gear",
+            "cue": "doston"
+          },
+          {
+            "text": "Winch 2",
+            "icon": "gear",
+            "cue": "chaar"
+          },
+          {
+            "text": "Winch 3",
+            "icon": "gear",
+            "cue": "winch"
+          },
+          {
+            "text": "Winch 4",
+            "icon": "gear",
+            "cue": "charkhi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Par udana aur shot lena alag kaam hain. Isliye teen log: pilot udata hai, doosra camera chalata hai, technician system dekhta hai.",
+      "speak": "पर उड़ाना और shot लेना अलग काम हैं. इसलिए तीन लोग: pilot उड़ाता है, दूसरा camera चलाता है, technician system देखता है.",
+      "turn": "cut",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Pilot udata hai",
+            "icon": "person",
+            "cue": "pilot",
+            "tags": [
+              "2 joystick"
+            ]
+          },
+          {
+            "text": "Camera chalata hai",
+            "icon": "eye",
+            "cue": "doosra",
+            "tags": [
+              "shot"
+            ]
+          },
+          {
+            "text": "Technician",
+            "icon": "chart",
+            "cue": "technician",
+            "tags": [
+              "system check"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Toh motor kahan? Taaron ke doosre sire pe. Spidercam khud udta nahi, chaar taar use udaate hain.",
+      "speak": "तो motor कहाँ? तारों के दूसरे सिरे पे. Spidercam ख़ुद उड़ता नहीं, चार तार उसे उड़ाते हैं.",
+      "turn": "cut",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Motor charkhi",
+            "icon": "gear",
+            "cue": "motor"
+          },
+          {
+            "text": "Chaar taar",
+            "icon": "swap",
+            "cue": "Taaron"
+          },
+          {
+            "text": "Spidercam",
+            "icon": "eye",
+            "cue": "Spidercam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Spidercam kaise kaam karta hai | how Spidercam works in a cricket match\n\nChaar taar, chaar motor wali charkhi aur teen log: Spidercam aise match ke upar ghoomta hai. Ab tum batao: batter ka shot Spidercam se takra jaye, toh run milne chahiye ya nahi?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cricket #spidercam #cricketlovers #indiancricket #technology"
+}
