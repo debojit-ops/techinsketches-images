@@ -1,0 +1,195 @@
+{
+  "title": "Lab mein 22.9 petabit: kitna tez?",
+  "cover": {
+    "title": "Lab fibre: 100 Mbps se ==23 crore guna==?",
+    "theme": "blue",
+    "art": [
+      "house",
+      "bolt",
+      "globe"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Ghar ka plan 100 Mbps? Lab ki ek fibre: lagbhag 23 crore guna.",
+      "speak": "घर का plan सौ Mbps? Lab की एक fibre: लगभग तेईस करोड़ गुना।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "100",
+            "text": "Mbps: ghar ka ek plan",
+            "cue": "Mbps"
+          },
+          {
+            "value": "23 Cr",
+            "text": "guna: ek fibre, lab record, 2023",
+            "cue": "crore"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Par yeh 2023 ka lab record hai, phone ki speed nahi. Toh itni speed chahiye kise?",
+      "speak": "पर यह 2023 का lab record है, phone की speed नहीं। तो इतनी speed चाहिए किसे?",
+      "turn": "cut",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Mera phone?",
+            "cue": "phone"
+          },
+          {
+            "text": "Ghar ka WiFi?",
+            "cue": "Toh"
+          },
+          {
+            "text": "Ya koi aur?",
+            "cue": "kise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Japan ke NICT institute aur partners ne 38 raaston wali ek fibre ka har raasta naapa. Sabka jod: lagbhag 23 petabit har second.",
+      "speak": "Japan के NICT institute और partners ने अड़तीस रास्तों वाली एक fibre का हर रास्ता नापा। सबका जोड़: लगभग तेईस petabit हर second।",
+      "turn": "zoom-through",
+      "show": {
+        "kind": "layers",
+        "label": "Lab ki ek fibre, 13 km",
+        "items": [
+          {
+            "text": "38 raaste (cores)",
+            "icon": "swap",
+            "cue": "raaston"
+          },
+          {
+            "text": "Har raasta naapa",
+            "icon": "search",
+            "cue": "naapa"
+          },
+          {
+            "text": "22.9 petabit/second",
+            "icon": "bolt",
+            "cue": "petabit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Ek petabit, yaani 100 crore megabit. Poori speed ko 100 Mbps mein baanto: sirf hisaab mein, lagbhag 23 crore gharon ke plan.",
+      "speak": "एक petabit, यानी सौ करोड़ megabit। पूरी speed को सौ Mbps में बाँटो: सिर्फ़ हिसाब में, लगभग तेईस करोड़ घरों के plan।",
+      "turn": "cut",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "22.9 petabit = 2290 crore megabit",
+            "icon": "bolt",
+            "cue": "megabit"
+          },
+          {
+            "text": "100 Mbps ke hisson mein baanto",
+            "icon": "wifi",
+            "cue": "baanto"
+          },
+          {
+            "text": "Sirf hisaab mein: 22.9 crore ghar",
+            "icon": "house",
+            "cue": "gharon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Phone se tower tak signal hawa mein jaata hai, fibre mein nahi. Yeh test future networks ke liye tha.",
+      "speak": "Phone से tower तक signal हवा में जाता है, fibre में नहीं। यह test future networks के लिए था।",
+      "turn": "cut",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tumhara phone",
+            "icon": "phone",
+            "cue": "Phone"
+          },
+          {
+            "text": "Mobile tower",
+            "icon": "tower",
+            "cue": "tower"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Yaani 100 Mbps tumhari gali jaisa hai, petabit future ke highway jaisa. Yeh lab test hai, tumhare ghar ka plan nahi.",
+      "speak": "यानी सौ Mbps तुम्हारी गली जैसा है, petabit future के highway जैसा। यह lab test है, तुम्हारे घर का plan नहीं।",
+      "turn": "wipe",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Tumhari gali",
+          "icon": "house",
+          "cue": "tumhari",
+          "points": [
+            {
+              "text": "100 Mbps",
+              "cue": "gali"
+            },
+            {
+              "text": "Ghar ka ek plan",
+              "cue": "ghar"
+            }
+          ]
+        },
+        "b": {
+          "title": "Future highway",
+          "icon": "globe",
+          "cue": "future",
+          "points": [
+            {
+              "text": "Future networks ke liye",
+              "cue": "highway"
+            },
+            {
+              "text": "2023 ka lab record",
+              "cue": "lab"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "22.9 petabit per second lab record vs 100 Mbps home internet plan | internet speed in Hindi\n\nJapan ke NICT aur uske partners ne 2023 mein lab mein 13 km ki ek fibre par kul 22.9 petabit per second naape. Yeh us waqt ka lab record tha, ghar ke internet ki speed nahi. Tumhare ghar ka plan kitne Mbps ka hai?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#internetspeed #wifi #broadband #technology #techinhindi"
+}
