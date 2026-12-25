@@ -1,0 +1,167 @@
+{
+  "title": "Uber fare ki invisible line",
+  "cover": {
+    "title": "Uber fare ki ==invisible line== kahan hai?",
+    "theme": "yellow",
+    "art": [
+      "pin",
+      "phone",
+      "coin"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "line",
+      "beat": "problem",
+      "say": "Sheher mein ek invisible line hai. Use paar karo, Uber fare badal sakta hai.",
+      "speak": "शहर में एक invisible line है। उसे पार करो, Uber fare बदल सकता है।",
+      "show": {
+        "kind": "big",
+        "icon": "pin",
+        "label": "Line paar, fare alag?",
+        "cue": "line"
+      }
+    },
+    {
+      "id": "two-riders",
+      "beat": "stay",
+      "turn": "wipe",
+      "say": "Same time, do riders, alag pickup: fare alag ho sakta hai. Toh surge dene se pehle kya check karein?",
+      "speak": "Same time, दो riders, अलग pickup: fare अलग हो सकता है। तो surge देने से पहले क्या check करें?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Rider A",
+          "icon": "person",
+          "cue": "riders",
+          "points": [
+            {
+              "text": "Pickup: is taraf",
+              "cue": "pickup"
+            },
+            {
+              "text": "Surge fare",
+              "cue": "surge"
+            }
+          ]
+        },
+        "b": {
+          "title": "Rider B",
+          "icon": "person",
+          "cue": "riders",
+          "points": [
+            {
+              "text": "Pickup: us taraf",
+              "cue": "pickup"
+            },
+            {
+              "text": "Fare alag ho sakta hai",
+              "cue": "fare"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "hexagons",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Uber sheher ko hexagons mein baantkar naapta hai: riders ki demand, drivers ki supply.",
+      "speak": "Uber शहर को hexagons में बाँटकर नापता है: riders की demand, drivers की supply।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Hexagon grid",
+          "cue": "hexagons"
+        },
+        "items": [
+          {
+            "text": "Riders: demand",
+            "icon": "users",
+            "cue": "demand"
+          },
+          {
+            "text": "Drivers: supply",
+            "icon": "pin",
+            "cue": "supply"
+          }
+        ]
+      }
+    },
+    {
+      "id": "check-again",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Area mein riders drivers se zyada? Surge on. Isliye kuch minute baad fare phir check karo.",
+      "speak": "Area में riders drivers से ज़्यादा? Surge on। इसलिए कुछ minute बाद fare फिर check करो।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Riders zyada, drivers kam: surge",
+            "icon": "bolt",
+            "cue": "Surge"
+          },
+          {
+            "text": "Kuch minute baad phir check",
+            "icon": "clock",
+            "cue": "minute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "2015 ki Northeastern study: Times Square mein 20 percent baar, paas ke surge area mein 50 percent ya zyada bachat possible thi.",
+      "speak": "2015 की Northeastern study: Times Square में twenty percent बार, पास के surge area में fifty percent या ज़्यादा बचत possible थी।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "20%",
+            "text": "baar, Times Square (Northeastern, 2015)",
+            "cue": "20"
+          },
+          {
+            "value": "50%+",
+            "text": "bachat possible, paas ke surge area mein",
+            "cue": "50"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pin-not-you",
+      "beat": "payoff",
+      "turn": "wipe",
+      "say": "Har baar sasta nahi milega. Par yaad rakhna: surge tumhara nahi, tumhare pickup area ka hota hai.",
+      "speak": "हर बार सस्ता नहीं मिलेगा। पर याद रखना: surge तुम्हारा नहीं, तुम्हारे pickup area का होता है।",
+      "show": {
+        "kind": "quote",
+        "text": "Surge tumhara nahi, tumhare pickup area ka hota hai.",
+        "cue": "surge"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Why Uber fare changes by location | how Uber surge pricing works\n\nUber ke mutabik surge area ke riders aur drivers pe chalta hai, rider ki personal information pe nahi. Fare har baar kam nahi hoga, par book karne se pehle dobara check kar sakte ho. Tumne kabhi surge fare kuch minute baad phir check kiya hai?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#uber #systemdesign #techinhindi #btech #softwareengineering"
+}
