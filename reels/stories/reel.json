@@ -1,0 +1,210 @@
+{
+  "title": "Not every AI works like ChatGPT",
+  "cover": {
+    "title": "AI sunta hai. ==Jawab kyun nahi deta?==",
+    "theme": "purple",
+    "art": [
+      "headphones",
+      "robot",
+      "chat"
+    ]
+  },
+  "series": "AI Without the Hype",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Ye AI 22 Indian languages sunkar likhta hai. Sawaal ka jawab? Nahi dega.",
+      "speak": "ये AI बाईस Indian languages सुनकर लिखता है. सवाल का जवाब? नहीं देगा.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Sunkar likhna",
+          "icon": "headphones",
+          "cue": "AI",
+          "points": [
+            {
+              "text": "22 Indian languages",
+              "cue": "languages"
+            },
+            {
+              "text": "Aawaaz se text",
+              "cue": "likhta"
+            }
+          ]
+        },
+        "b": {
+          "title": "Jawab dena",
+          "icon": "chat",
+          "cue": "Sawaal",
+          "points": [
+            {
+              "text": "Jawab chahiye?",
+              "cue": "jawab"
+            },
+            {
+              "text": "Nahi dega",
+              "cue": "Nahi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "ChatGPT app photo aur voice sambhalta hai. Par har single AI model aisa nahi. Kis kaam ke liye kis type ka AI? Do sawaal se shuruaat.",
+      "speak": "ChatGPT app photo और voice संभालता है. पर हर single AI model ऐसा नहीं. किस काम के लिए किस type का AI? दो सवाल से शुरुआत.",
+      "show": {
+        "kind": "chips",
+        "icon": "person",
+        "items": [
+          {
+            "text": "Photo?",
+            "cue": "photo",
+            "icon": "eye"
+          },
+          {
+            "text": "Voice?",
+            "cue": "voice",
+            "icon": "headphones"
+          },
+          {
+            "text": "Kaunsa type?",
+            "cue": "type",
+            "icon": "chip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Pehla: input, yaani model ke andar kya jaayega? Doosra: output, yaani bahar kya chahiye?",
+      "speak": "पहला: input, यानी model के अंदर क्या जाएगा? दूसरा: output, यानी बाहर क्या चाहिए?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Input: kya?",
+            "cue": "input",
+            "icon": "folder"
+          },
+          {
+            "text": "AI model",
+            "cue": "model",
+            "icon": "chip"
+          },
+          {
+            "text": "Output: kya?",
+            "cue": "output",
+            "icon": "search"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Essay likhna hai? Text andar, text bahar: text-only language model. Photo chahiye? Text andar, par image bahar: text-to-image model, jaise Stable Diffusion.",
+      "speak": "Essay लिखना है? Text अंदर, text बाहर: text-only language model. Photo चाहिए? Text अंदर, पर image बाहर: text-to-image model, जैसे Stable Diffusion.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Text-only model",
+          "icon": "page",
+          "cue": "Essay",
+          "points": [
+            {
+              "text": "Andar: text",
+              "cue": "andar"
+            },
+            {
+              "text": "Bahar: text",
+              "cue": "bahar"
+            }
+          ]
+        },
+        "b": {
+          "title": "Text-to-image",
+          "icon": "eye",
+          "cue": "Photo",
+          "points": [
+            {
+              "text": "Andar: text",
+              "cue": "chahiye"
+            },
+            {
+              "text": "Bahar: image",
+              "cue": "image"
+            },
+            {
+              "text": "Jaise Stable Diffusion",
+              "cue": "Stable"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Ab Tamil voice note. Audio andar, text bahar: speech recognition. Pehle wala AI yahi hai, IndicConformer.",
+      "speak": "अब Tamil voice note. Audio अंदर, text बाहर: speech recognition. पहले वाला AI यही है, IndicConformer.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Andar: Tamil voice note",
+            "cue": "Tamil",
+            "icon": "headphones"
+          },
+          {
+            "text": "Bahar: Tamil text",
+            "cue": "bahar",
+            "icon": "page"
+          },
+          {
+            "text": "AI4Bharat IndicConformer",
+            "cue": "IndicConformer",
+            "icon": "chip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Usne jawab isliye nahi diya: uska output sirf transcript hai. Pehle input-output dekho, phir AI ka naam.",
+      "speak": "उसने जवाब इसलिए नहीं दिया: उसका output सिर्फ़ transcript है. पहले input-output देखो, फिर AI का नाम.",
+      "show": {
+        "kind": "quote",
+        "text": "Pehle input-output dekho, phir AI ka naam.",
+        "cue": "Pehle"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Types of AI models explained in Hindi | language model, text to image, speech to text\n\nAI ka type samajhne ke do sawaal: andar kya jaayega, bahar kya chahiye? Model final karne se pehle quality, cost aur licence bhi dekho. Tumhe kis kaam ke liye AI chahiye: writing, photo ya voice?\n\n🎬 AI Without the Hype\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#chatgpt #artificialintelligence #aitools #btech #techinhindi"
+}
