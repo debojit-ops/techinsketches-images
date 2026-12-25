@@ -1,0 +1,27 @@
+# Draws one Reel. The private project puts this file, the script's data and the voice on a branch of their own; the finished video is saved on the same branch.
+name: Draw a Reel
+on: { push: { branches: ['reel-*'] } }
+permissions: { contents: write }
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4 # the drawings and the font
+        with: { repository: debojit-ops/techinsketches, path: learn }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy
+      - run: npm ci --prefer-offline --no-audit --no-fund
+        working-directory: learn
+      - run: node reels/tell.mjs reel voice final
+        env: { PYTHON: /usr/bin/python3 }
+      - name: Save the video
+        run: |
+          mv voice/reel.mp4 voice/cover.jpg voice/report.json .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reel.mp4 cover.jpg report.json
+          git commit -qm "The finished video"
+          git push -q

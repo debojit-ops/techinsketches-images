@@ -1,0 +1,164 @@
+{
+  "title": "Index hai, phir query slow kyun?",
+  "cover": {
+    "title": "Index hai, phir bhi ==query slow== kyun?",
+    "theme": "orange",
+    "art": [
+      "database",
+      "search",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Ek percent sign shuru mein, aur tumhara SQL index bekaar ho sakta hai.",
+      "speak": "एक percent sign शुरू में, और तुम्हारा SQL index बेकार हो सकता है.",
+      "show": {
+        "kind": "code",
+        "label": "Index hai. Phir bhi slow?",
+        "lines": [
+          "SELECT * FROM students",
+          "WHERE name LIKE '%kumar';"
+        ],
+        "cue": "percent"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Index laga hai, query phir bhi slow kyun? Ek wajah tum samjha bhi sakte ho, check bhi.",
+      "speak": "Index लगा है, query फिर भी slow क्यों? एक वजह तुम समझा भी सकते हो, check भी.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Index laga hai",
+            "cue": "Index"
+          },
+          {
+            "text": "Slow kyun?",
+            "cue": "slow"
+          },
+          {
+            "text": "Check kaise?",
+            "cue": "check"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "B-tree index naam sorted rakhta hai, contact list jaisa. Percent Kumar ke baad ho, toh database seedha Kumar wale hisse pe jaa sakta hai.",
+      "speak": "B-tree index नाम sorted रखता है, contact list जैसा. Percent कुमार के बाद हो, तो database सीधा कुमार वाले हिस्से पे जा सकता है.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "B-tree index: naam sorted",
+            "icon": "folder",
+            "cue": "sorted"
+          },
+          {
+            "text": "Search: LIKE 'kumar%'",
+            "icon": "search",
+            "cue": "Percent"
+          },
+          {
+            "text": "Seedha Kumar wala hissa",
+            "icon": "bolt",
+            "cue": "seedha"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Par percent pehle aaya, toh Amit Kumar bhi chahiye, Rahul Kumar bhi. Ek A mein, ek R mein. Yahi leading wildcard hai.",
+      "speak": "पर percent पहले आया, तो अमित कुमार भी चाहिए, राहुल कुमार भी. एक A में, एक R में. यही leading wildcard है.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "LIKE 'kumar%'",
+          "icon": "bolt",
+          "cue": "Par",
+          "points": [
+            {
+              "text": "Kumar se shuru",
+              "cue": "Par"
+            },
+            {
+              "text": "Naam ek saath milte hain",
+              "cue": "Par"
+            }
+          ]
+        },
+        "b": {
+          "title": "LIKE '%kumar'",
+          "icon": "warning",
+          "cue": "percent",
+          "points": [
+            {
+              "text": "Amit Kumar: A mein",
+              "cue": "Amit"
+            },
+            {
+              "text": "Rahul Kumar: R mein",
+              "cue": "Rahul"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "MySQL mein query ke aage EXPLAIN lagao. Type mein ALL dikhe, toh plan poori table padhne ka hai.",
+      "speak": "MySQL में query के आगे EXPLAIN लगाओ. Type में ALL दिखे, तो plan पूरी table पढ़ने का है.",
+      "show": {
+        "kind": "code",
+        "label": "type: ALL = full table scan",
+        "lines": [
+          "EXPLAIN SELECT * FROM students",
+          "WHERE name LIKE '%kumar';",
+          "",
+          "-- type: ALL",
+          "-- key: NULL"
+        ],
+        "cue": "EXPLAIN"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Bolo: B-tree index sorted hai. Percent aage ho, toh poori table padhni pad sakti hai. Par percent khiskaya, result bhi badlega.",
+      "speak": "बोलो: B-tree index sorted है. Percent आगे हो, तो पूरी table पढ़नी पड़ सकती है. पर percent खिसकाया, result भी बदलेगा.",
+      "show": {
+        "kind": "quote",
+        "text": "B-tree index sorted hai. % aage ho, poori table padhni pad sakti hai.",
+        "cue": "Bolo"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: CTC bada, in-hand kam kyun?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: CTC बड़ा, in-hand कम क्यों?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "CTC vs in-hand: read your offer letter",
+    "short": "CTC bada, in-hand kam kyun?",
+    "short_speak": "CTC बड़ा, in-hand कम क्यों?",
+    "label": "Coming soon",
+    "art": [
+      "coin",
+      "page",
+      "card"
+    ]
+  },
+  "caption": "Why is my SQL query slow even with an index | LIKE wildcard and EXPLAIN in MySQL\n\nDhyan rahe: '%kumar' aur 'kumar%' alag results dete hain, isliye % ko bas idhar se udhar mat karo. Yeh slow query ki ek wajah hai, akeli nahi. Tumne EXPLAIN mein type: ALL kabhi dekha hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: CTC vs in-hand: read your offer letter. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#sql #sqlqueries #placementpreparation #btech #codinginhindi"
+}
