@@ -1,0 +1,173 @@
+{
+  "title": "LeetCode: khud test ya Submit?",
+  "cover": {
+    "title": "LeetCode pe ==khud test== ya sirf Submit?",
+    "theme": "orange",
+    "art": [
+      "laptop",
+      "search"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "LeetCode pe code khud test karte ho, ya sirf Submit dabate ho?",
+      "speak": "LeetCode पे code खुद test करते हो, या सिर्फ Submit दबाते हो?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "LeetCode",
+            "icon": "laptop",
+            "cue": "LeetCode"
+          },
+          {
+            "text": "Khud test?",
+            "icon": "search",
+            "cue": "test"
+          },
+          {
+            "text": "Sirf Submit?",
+            "icon": "bolt",
+            "cue": "Submit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "LeetCode constraints deta hai. Par Tech Interview Handbook ke rubric mein sawaal poochhna aur testing bhi gine jaate hain.",
+      "speak": "LeetCode constraints देता है. पर Tech Interview Handbook के rubric में सवाल पूछना और testing भी गिने जाते हैं.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "LeetCode",
+            "icon": "laptop",
+            "cue": "LeetCode",
+            "tags": [
+              "Constraints"
+            ]
+          },
+          {
+            "text": "Handbook rubric",
+            "icon": "page",
+            "cue": "Handbook",
+            "tags": [
+              "Sawaal",
+              "Testing"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Sawaal: array ka sabse bada number. Step 1, poochho: empty array aayega? Nahi. Negative numbers? Haan.",
+      "speak": "सवाल: array का सबसे बड़ा number. Step one, पूछो: empty array आएगा? नहीं. Negative numbers? हाँ.",
+      "show": {
+        "kind": "quote",
+        "text": "Can the array be empty? Can it have negative numbers?",
+        "cue": "poochho"
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Step 2, approach bolo: pehle number ko max maanunga, baaki check karunga. Step 3, code likho.",
+      "speak": "Step two, approach बोलो: पहले number को max मानूँगा, बाकी check करूँगा. Step three, code लिखो.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Pehla number = max",
+            "icon": "pin",
+            "cue": "max"
+          },
+          {
+            "text": "Baaki numbers check karo",
+            "icon": "search",
+            "cue": "baaki"
+          },
+          {
+            "text": "Ab code likho",
+            "icon": "laptop",
+            "cue": "code"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Step 4, edge case: minus 5, minus 2. Galti se max zero se shuru kiya? Answer zero aayega, galat. Bug khud pakda.",
+      "speak": "Step four, edge case: minus five, minus two. गलती से max zero से शुरू किया? Answer zero आएगा, गलत. Bug खुद पकड़ा.",
+      "show": {
+        "kind": "code",
+        "label": "Edge case: sab numbers negative",
+        "cue": "edge",
+        "lines": [
+          "nums = [-5, -2]",
+          "best = 0  # bug",
+          "for n in nums:",
+          "    if n > best:",
+          "        best = n",
+          "print(best)  # 0, galat",
+          "# Fix: best = nums[0]"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Poochho, bolo, likho, test karo. Agli baar Submit dabane se pehle, apna bug khud pakdo.",
+      "speak": "पूछो, बोलो, लिखो, test करो. अगली बार Submit दबाने से पहले, अपना bug खुद पकड़ो.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Poochho",
+            "icon": "chat",
+            "cue": "Poochho"
+          },
+          {
+            "text": "Approach bolo",
+            "icon": "bulb",
+            "cue": "bolo"
+          },
+          {
+            "text": "Code likho",
+            "icon": "laptop",
+            "cue": "likho"
+          },
+          {
+            "text": "Edge case test",
+            "icon": "shield",
+            "cue": "test"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Tatkal mein tumhara muqabla bots se?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Tatkal में तुम्हारा मुक़ाबला bots से?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Tatkal rush: are you racing bots?",
+    "short": "Tatkal mein tumhara muqabla bots se?",
+    "short_speak": "Tatkal में तुम्हारा मुक़ाबला bots से?",
+    "label": "Coming soon",
+    "art": [
+      "robot",
+      "clock",
+      "shield"
+    ]
+  },
+  "caption": "How to approach a coding interview step by step | LeetCode and edge case testing tips\n\nAgle LeetCode question pe ye chaar steps bol kar try karo. Tum sabse zyada kahan atakte ho: poochhna, approach bolna, code ya testing?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Tatkal rush: are you racing bots?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#leetcode #codinginterview #placementpreparation #interviewtips #btech"
+}
