@@ -1,0 +1,178 @@
+{
+  "title": "HireVue AI: smile ya shabd?",
+  "cover": {
+    "title": "HireVue ke AI score mein ==smile ke marks==?",
+    "theme": "purple",
+    "art": [
+      "robot",
+      "person",
+      "page"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "AI interview mein smile ke marks? HireVue ke AI score mein nahi.",
+      "speak": "AI interview में smile के marks? HireVue के AI score में नहीं.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Smile?",
+            "cue": "smile"
+          },
+          {
+            "text": "Marks?",
+            "cue": "marks"
+          },
+          {
+            "text": "HireVue: nahi",
+            "cue": "nahi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Unstop ke 2026 survey mein 55 percent recruiters AI-driven interviews use karte hain. Toh score kis cheez ka, aur taiyaari kaise?",
+      "speak": "Unstop के 2026 survey में fifty-five percent recruiters AI-driven interviews use करते हैं. तो score किस चीज़ का, और तैयारी कैसे?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "55%",
+            "text": "recruiters: AI interviews, Unstop 2026",
+            "cue": "55"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "HireVue video interview platform hai. Tum camera pe bolte ho, par pehle awaaz text banti hai.",
+      "speak": "HireVue video interview platform है. तुम camera पे बोलते हो, पर पहले आवाज़ text बनती है.",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "Tum"
+          },
+          {
+            "text": "Camera",
+            "icon": "laptop",
+            "cue": "camera"
+          },
+          {
+            "text": "Text",
+            "icon": "page",
+            "cue": "text"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "HireVue ka AI text ko job ki skills par score karta hai. Yahi hai transcript. Final decision company leti hai.",
+      "speak": "HireVue का AI text को job की skills पर score करता है. यही है transcript. Final decision company लेती है.",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "AI"
+          },
+          {
+            "text": "Camera",
+            "icon": "laptop",
+            "cue": "AI"
+          },
+          {
+            "text": "Text",
+            "icon": "page",
+            "cue": "text"
+          },
+          {
+            "text": "HireVue AI",
+            "icon": "robot",
+            "cue": "AI"
+          },
+          {
+            "text": "Skills ka score",
+            "icon": "chart",
+            "cue": "score"
+          },
+          {
+            "text": "Company decides",
+            "icon": "users",
+            "cue": "company"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye asli project aise bolo: \"App slow thi. Maine query check ki, index lagaya. Page jaldi khula.\" Problem, kaam, result.",
+      "speak": "इसलिए असली project ऐसे बोलो: \"App slow थी. मैंने query check की, index लगाया. Page जल्दी खुला.\" Problem, काम, result.",
+      "show": {
+        "kind": "quote",
+        "text": "App slow thi. Maine query check ki, index lagaya. Page jaldi khula.",
+        "cue": "App"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "HireVue ke liye rehearsal: camera pe jawab record karo, uska transcript padho. Doosre tools alag ho sakte hain. Yahan score shabdon ka, smile ka nahi.",
+      "speak": "HireVue के लिए rehearsal: camera पे जवाब record करो, उसका transcript पढ़ो. दूसरे tools अलग हो सकते हैं. यहाँ score शब्दों का, smile का नहीं.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Camera pe jawab record karo",
+            "icon": "phone",
+            "cue": "record"
+          },
+          {
+            "text": "Uska transcript padho",
+            "icon": "page",
+            "cue": "transcript"
+          },
+          {
+            "text": "Doosre tools alag ho sakte hain",
+            "icon": "swap",
+            "cue": "Doosre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "AI interview preparation for freshers | how HireVue AI video interviews score your answers\n\nHireVue says its AI-scored video assessments analyse what you say, not your face or tone. The hiring company makes the final decision, and other tools can differ. Which project would you talk about in your first AI round?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#aiinterview #interviewtips #placementpreparation #freshers #btech"
+}
