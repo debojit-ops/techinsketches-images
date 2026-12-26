@@ -1,0 +1,221 @@
+{
+  "title": "Desi Batman AI video: label kab?",
+  "cover": {
+    "title": "Desi AI Batman: ==label kab== zaroori?",
+    "theme": "yellow",
+    "art": [
+      "person",
+      "eye",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "two-batmans",
+      "beat": "problem",
+      "say": "Do Batman, dono AI ke. Ek cartoon, ek asli jaisa. Label kise chahiye?",
+      "speak": "दो Batman, दोनों AI के। एक cartoon, एक असली जैसा। Label किसे चाहिए?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Cartoon Batman",
+          "icon": "page",
+          "cue": "Batman",
+          "points": [
+            {
+              "text": "AI se bana",
+              "cue": "AI"
+            },
+            {
+              "text": "Drawing jaisa",
+              "cue": "cartoon"
+            }
+          ]
+        },
+        "b": {
+          "title": "Asli sa Batman",
+          "icon": "person",
+          "cue": "dono",
+          "points": [
+            {
+              "text": "AI se bana",
+              "cue": "AI"
+            },
+            {
+              "text": "Real video jaisa",
+              "cue": "asli"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "why-it-matters",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Apna desi hero teen steps mein banao. Par jahan label zaroori, wahan bhoole, Instagram video suggest karna rok sakta hai.",
+      "speak": "अपना देसी hero तीन steps में बनाओ। पर जहाँ label ज़रूरी, वहाँ भूले, Instagram video suggest करना रोक सकता है।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Apna desi hero",
+            "icon": "person",
+            "tags": [
+              "3 steps"
+            ],
+            "cue": "hero"
+          },
+          {
+            "text": "Zaroori label bhoole",
+            "icon": "warning",
+            "cue": "bhoole"
+          },
+          {
+            "text": "Suggest hona band?",
+            "icon": "users",
+            "tags": [
+              "Instagram"
+            ],
+            "cue": "suggest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "character",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Pehle apna character: chai wala superhero, Batman nahi. Ek saaf photo banao, har shot mein wahi lagao.",
+      "speak": "पहले अपना character: चाय वाला superhero, Batman नहीं। एक साफ़ photo बनाओ, हर shot में वही लगाओ।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Chai wala hero",
+            "icon": "person",
+            "cue": "superhero"
+          },
+          {
+            "text": "Ek saaf photo",
+            "icon": "page",
+            "cue": "photo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shots-and-tool",
+      "beat": "build",
+      "say": "Ab shot list, har shot ek line. Door se: cycle pe hero. Phir photo aur line Google Flow jaise video tool ko do.",
+      "speak": "अब shot list, हर shot एक line। दूर से: cycle पे hero। फिर photo और line Google Flow जैसे video tool को दो।",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Chai wala hero",
+            "icon": "person",
+            "cue": "hero"
+          },
+          {
+            "text": "Ek saaf photo",
+            "icon": "page",
+            "cue": "photo"
+          },
+          {
+            "text": "Shot list",
+            "icon": "queue",
+            "cue": "list"
+          },
+          {
+            "text": "Video tool",
+            "icon": "browser",
+            "cue": "tool"
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-answer",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Jawab: asli jaisa Batman. Koi video ko asli samajh sakta hai? Toh Add AI label on karo, phir Share karo.",
+      "speak": "जवाब: असली जैसा Batman। कोई video को असली समझ सकता है? तो Add AI label on करो, फिर Share करो।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Koi ise asli samajh sakta hai?",
+            "icon": "eye",
+            "cue": "samajh"
+          },
+          {
+            "text": "Instagram: Add AI label on",
+            "icon": "swap",
+            "cue": "label"
+          },
+          {
+            "text": "Phir Share",
+            "icon": "phone",
+            "cue": "Share"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remember",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "India ke rules mein bade platforms ko poochhna hai: AI hai? Hero nakli, par Instagram pe video asli lage? Label lagao.",
+      "speak": "India के rules में बड़े platforms को पूछना है: AI है? Hero नकली, पर Instagram पे video असली लगे? Label लगाओ।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Platform poochhega",
+            "icon": "shield",
+            "tags": [
+              "India rules",
+              "AI hai?"
+            ],
+            "cue": "poochhna"
+          },
+          {
+            "text": "Video asli lage?",
+            "icon": "eye",
+            "tags": [
+              "Instagram"
+            ],
+            "cue": "asli"
+          },
+          {
+            "text": "AI label lagao",
+            "icon": "bulb",
+            "cue": "Label"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Desi Batman AI video kaise banaye | Instagram AI label kaise lagaye\n\nInstagram ke mutabik cartoon jaisi AI video pe label zaroori nahi, asli jaisi pe hai. Asli jaisi AI awaaz ho toh cartoon pe bhi label lag sakta hai. Tumhara desi hero kaun hoga, aur pehla shot kya?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#aivideo #desibatman #aigenerated #instagramtips #reelsindia"
+}
