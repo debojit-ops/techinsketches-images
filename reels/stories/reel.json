@@ -1,0 +1,154 @@
+{
+  "title": "AI se bana project, ab samjhao",
+  "cover": {
+    "title": "AI ka project: ek line hatao, ==phir?==",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "laptop",
+      "warning"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "AI ne project bana diya. Par ek line hatao, toh kya tootega?",
+      "speak": "AI ने project बना दिया। पर एक line हटाओ, तो क्या टूटेगा?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "AI",
+            "icon": "robot",
+            "cue": "AI"
+          },
+          {
+            "text": "Project",
+            "icon": "laptop",
+            "cue": "project"
+          },
+          {
+            "text": "Ek line hatao",
+            "icon": "page",
+            "cue": "line"
+          },
+          {
+            "text": "Kya tootega?",
+            "icon": "warning",
+            "cue": "tootega"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Anthropic ki 2026 study, 52 zyadatar junior devs, nayi library: quiz mein AI group ausatan hand-coding group se peeche. Sabse bada gap? Debugging. Kaise samjhaoge?",
+      "speak": "Anthropic की 2026 study, बावन ज़्यादातर junior devs, नई library: quiz में AI group औसतन hand-coding group से पीछे। सबसे बड़ा gap? Debugging. कैसे समझाओगे?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "50%",
+            "text": "AI group ka ausat score (Anthropic, 2026)",
+            "cue": "AI"
+          },
+          {
+            "value": "67%",
+            "text": "Hand-coding group (kul 52, zyadatar junior)",
+            "cue": "peeche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Maan lo expense tracker hai. Das paise teen baar jode, tees paise se milaye. Python bola: False.",
+      "speak": "मान लो expense tracker है। दस पैसे तीन बार जोड़े, तीस पैसे से मिलाए। Python बोला: False.",
+      "show": {
+        "kind": "code",
+        "label": "10 paise = 0.1 rupee",
+        "lines": [
+          ">>> 0.1 + 0.1 + 0.1 == 0.3",
+          "False"
+        ],
+        "cue": "Das"
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Wajah: point wale numbers float mein aksar exact store nahi hote. Isliye Decimal, number quotes mein: True. Yahi design decision hai.",
+      "speak": "वजह: point वाले numbers float में अक्सर exact store नहीं होते। इसलिए Decimal, number quotes में: True. यही design decision है।",
+      "show": {
+        "kind": "code",
+        "label": "Fix: Decimal, number quotes mein",
+        "lines": [
+          "from decimal import Decimal",
+          "",
+          "a = Decimal(\"0.1\")",
+          "print(a + a + a == Decimal(\"0.3\"))",
+          "# True"
+        ],
+        "cue": "Decimal"
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Interview mein teen baatein bolo. Bug: float se total match nahi hua. Faisla: isliye Decimal. Limitation: sirf ek currency.",
+      "speak": "Interview में तीन बातें बोलो। Bug: float से total match नहीं हुआ। फ़ैसला: इसलिए Decimal. Limitation: सिर्फ़ एक currency.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Bug: float se total match nahi",
+            "icon": "warning",
+            "cue": "Bug"
+          },
+          {
+            "text": "Faisla: isliye Decimal",
+            "icon": "gear",
+            "cue": "Faisla"
+          },
+          {
+            "text": "Limitation: sirf ek currency",
+            "icon": "coin",
+            "cue": "Limitation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Ab Decimal hatao, toh kya tootega? Exact match. Apne project mein ek bug khud pakdo. Code AI ka, samajh tumhari.",
+      "speak": "अब Decimal हटाओ, तो क्या टूटेगा? Exact match. अपने project में एक bug खुद पकड़ो। Code AI का, समझ तुम्हारी।",
+      "show": {
+        "kind": "quote",
+        "text": "Code AI ka, samajh tumhari.",
+        "cue": "Code"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: 200 applications, zero reply? Asli wajah. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: 200 applications, zero reply? असली वजह. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "200 applications, zero replies? The real reason",
+    "short": "200 applications, zero reply? Asli wajah",
+    "short_speak": "200 applications, zero reply? असली वजह",
+    "label": "Coming soon",
+    "art": [
+      "envelope",
+      "users",
+      "chart"
+    ]
+  },
+  "caption": "How to explain an AI generated project in interview for freshers | project explanation example\n\nEk bug khud chalakar dekho, fix ki wajah samjho, ek limitation maano. AI use kiya hai aur poocha jaaye, toh saaf batao. Tumhare project ka woh ek bug kaunsa hai jo tumne khud pakda?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: 200 applications, zero replies? The real reason. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#placementpreparation #interviewtips #freshers #btech #python"
+}
