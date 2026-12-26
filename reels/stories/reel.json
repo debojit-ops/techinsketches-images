@@ -1,0 +1,192 @@
+{
+  "title": "₹180 ki payment, banks ka hisaab?",
+  "cover": {
+    "title": "₹180 ki payment. ==Banks ka hisaab== kab?",
+    "theme": "green",
+    "art": [
+      "phone",
+      "coin",
+      "clock"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Soundbox bola, 180 rupaye mil gaye. Par banks ka aapasi hisaab abhi baaki hai.",
+      "speak": "Soundbox बोला, एक-सौ-अस्सी रुपये मिल गए। पर banks का आपसी हिसाब अभी बाकी है।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Soundbox: ₹180 mile",
+            "icon": "coin",
+            "cue": "180"
+          },
+          {
+            "text": "Banks ka hisaab: baaki",
+            "icon": "clock",
+            "cue": "hisaab",
+            "tags": [
+              "abhi nahi"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Toh banks yeh hisaab kab karte hain? Doston ki trip se samjho.",
+      "speak": "तो banks यह हिसाब कब करते हैं? दोस्तों की trip से समझो।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Do banks",
+            "cue": "banks"
+          },
+          {
+            "text": "Hisaab kab?",
+            "cue": "kab"
+          },
+          {
+            "text": "Trip jaisa?",
+            "cue": "trip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Maan lo dukaan ka UPI seedha bank se juda hai. Tumhare bank ne 180 kaate, dukaandaar ke bank ne uske account mein jod diye.",
+      "speak": "मान लो दुकान का UPI सीधा bank से जुड़ा है। तुम्हारे bank ने एक-सौ-अस्सी काटे, दुकानदार के bank ने उसके account में जोड़ दिए।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tumhara bank",
+            "icon": "database",
+            "cue": "kaate"
+          },
+          {
+            "text": "Dukaan ka bank",
+            "icon": "database",
+            "cue": "dukaandaar"
+          },
+          {
+            "text": "Dukaandaar",
+            "icon": "person",
+            "cue": "jod"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Par banks har payment ka paisa alag nahi bhejte. Jaise trip pe dost: kharcha likhte jao, hisaab baad mein. Banks ka, din mein kai baar.",
+      "speak": "पर banks हर payment का पैसा अलग नहीं भेजते। जैसे trip पे दोस्त: खर्चा लिखते जाओ, हिसाब बाद में। Banks का, दिन में कई बार।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Banks",
+          "icon": "swap",
+          "cue": "banks",
+          "points": [
+            {
+              "text": "Har payment alag nahi",
+              "cue": "alag"
+            },
+            {
+              "text": "Hisaab din mein kai baar",
+              "cue": "kai"
+            }
+          ]
+        },
+        "b": {
+          "title": "Trip pe dost",
+          "icon": "users",
+          "cue": "trip",
+          "points": [
+            {
+              "text": "Kharcha likhte jao",
+              "cue": "likhte"
+            },
+            {
+              "text": "Hisaab baad mein",
+              "cue": "baad"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Maan lo ek bank ko kul 1000 rupaye dene hain, aur 900 lene hain. Toh sirf 100 jaayenge. Yahi net settlement hai.",
+      "speak": "मान लो एक bank को कुल हज़ार रुपये देने हैं, और नौ-सौ लेने हैं। तो सिर्फ़ सौ जाएँगे। यही net settlement है।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Example: dene hain ₹1000",
+            "icon": "coin",
+            "cue": "1000"
+          },
+          {
+            "text": "Lene hain ₹900",
+            "icon": "swap",
+            "cue": "900"
+          },
+          {
+            "text": "Sirf farq jaayega: ₹100",
+            "icon": "bulb",
+            "cue": "100"
+          },
+          {
+            "text": "Naam: net settlement",
+            "icon": "page",
+            "cue": "settlement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Isliye agli baar soundbox bole, toh yaad rakhna: payment ki khabar turant, banks ka hisaab baad mein.",
+      "speak": "इसलिए अगली बार soundbox बोले, तो याद रखना: payment की खबर तुरंत, banks का हिसाब बाद में।",
+      "show": {
+        "kind": "quote",
+        "text": "Payment ki khabar turant, banks ka hisaab baad mein.",
+        "cue": "payment"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "How UPI payment works between banks | UPI settlement explained in simple Hindi\n\nUPI mein banks aapas ka hisaab baad mein karte hain, RBI ke August 2022 paper ke mutabik. ₹1000 aur ₹900 sirf example hain. Dukaandaar ho? Paisa account mein kab aata hai, apne payment app ya bank se poochh lo. Group trip ke baad hisaab kaun karta hai?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#upi #upipayment #digitalpayments #banking #rbi"
+}
