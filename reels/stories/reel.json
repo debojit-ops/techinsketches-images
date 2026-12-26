@@ -1,0 +1,154 @@
+{
+  "title": "What is an API? 20-second answer",
+  "cover": {
+    "title": "Allow location? Popup ==browser== ka hai",
+    "theme": "blue",
+    "art": [
+      "browser",
+      "pin"
+    ]
+  },
+  "series": "30 Seconds of Computer Science",
+  "scenes": [
+    {
+      "id": "popup",
+      "beat": "problem",
+      "say": "\"Allow location?\" Ye popup website nahi, browser dikhata hai.",
+      "speak": "\"Allow location?\" ये popup website नहीं, browser दिखाता है.",
+      "show": {
+        "kind": "big",
+        "icon": "browser",
+        "label": "Allow location? Browser ka popup",
+        "text": "Allow location? Browser ka popup",
+        "cue": "Allow"
+      }
+    },
+    {
+      "id": "question",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Kyun? \"What is an API?\" ka answer yahin hai.",
+      "speak": "क्यों? \"What is an API?\" का answer यहीं है.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Popup kyun?",
+            "cue": "Kyun"
+          },
+          {
+            "text": "API kya hai?",
+            "cue": "API"
+          },
+          {
+            "text": "Mera answer?",
+            "cue": "answer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dhaba",
+      "beat": "build",
+      "turn": "slide",
+      "say": "Dhabe mein tum menu se order dete ho. Waiter kitchen se plate laata hai.",
+      "speak": "ढाबे में तुम menu से order देते हो. Waiter kitchen से plate लाता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "tum"
+          },
+          {
+            "text": "Menu",
+            "icon": "page",
+            "cue": "menu"
+          },
+          {
+            "text": "Waiter",
+            "icon": "swap",
+            "cue": "Waiter"
+          },
+          {
+            "text": "Kitchen",
+            "icon": "house",
+            "cue": "kitchen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "order",
+      "beat": "reveal",
+      "turn": "zoom-through",
+      "say": "Website browser ko order deti hai: getCurrentPosition. Allow kiya, toh browser location dhoondhta hai.",
+      "speak": "Website browser को order देती है: getCurrentPosition. Allow किया, तो browser location ढूंढता है.",
+      "show": {
+        "kind": "code",
+        "label": "Website ka order (HTTPS zaroori)",
+        "lines": [
+          "// Secure (HTTPS) page zaroori",
+          "navigator.geolocation",
+          "  .getCurrentPosition(pos => {",
+          "    console.log(pos.coords);",
+          "  });"
+        ],
+        "cue": "order"
+      }
+    },
+    {
+      "id": "answer",
+      "beat": "reveal",
+      "turn": "slide",
+      "say": "Bolo: \"An API is a contract that lets one software use another.\"",
+      "speak": "बोलो: \"An API is a contract that lets one software use another.\"",
+      "show": {
+        "kind": "quote",
+        "text": "An API is a contract that lets one software use another.",
+        "cue": "Bolo"
+      }
+    },
+    {
+      "id": "menu",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Is example mein browser waiter, API menu.",
+      "speak": "इस example में browser waiter, API menu.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Browser = waiter",
+            "icon": "browser",
+            "cue": "browser"
+          },
+          {
+            "text": "API = menu",
+            "icon": "page",
+            "cue": "API"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "What is an API? Simple answer with example for freshers | API explained in Hindi\n\nAPI ek contract hai: ek software doosre se kaise maangega. Example: website browser se location maangti hai. Iske liye HTTPS page aur tumhari permission chahiye. Tum API ka kaunsa example doge?\n\n🎬 30 Seconds of Computer Science\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#api #interviewtips #freshers #btech #placementpreparation"
+}
