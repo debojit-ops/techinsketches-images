@@ -1,0 +1,195 @@
+{
+  "title": "RAC ticket: khaali berth kiski?",
+  "cover": {
+    "title": "Khaali berth pe ==pehla number kiska?==",
+    "theme": "blue",
+    "art": [
+      "card",
+      "search"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Jo passenger aaya hi nahi, uski khaali berth pe pehla number RAC walon ka.",
+      "speak": "जो passenger आया ही नहीं, उसकी खाली berth पे पहला number RAC वालों का.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Passenger aaya nahi",
+            "icon": "ghost",
+            "cue": "aaya",
+            "tags": [
+              "Berth khaali"
+            ]
+          },
+          {
+            "text": "Pehla number: RAC",
+            "icon": "card",
+            "cue": "RAC"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Par tum side lower pe berth share kar rahe ho. Khaali berth ka pata kaise chalega? TTE se kya kahoge?",
+      "speak": "पर तुम side lower पे berth share कर रहे हो. खाली berth का पता कैसे चलेगा? TTE से क्या कहोगे?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Tumhari berth",
+          "icon": "users",
+          "cue": "tum",
+          "points": [
+            {
+              "text": "Side lower",
+              "cue": "side"
+            },
+            {
+              "text": "Do log, ek berth",
+              "cue": "share"
+            }
+          ]
+        },
+        "b": {
+          "title": "Khaali berth",
+          "icon": "search",
+          "cue": "Khaali",
+          "points": [
+            {
+              "text": "Pata kaise chalega?",
+              "cue": "pata"
+            },
+            {
+              "text": "TTE se kya kahoge?",
+              "cue": "TTE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Kai trains mein TTE ke paas handheld machine hai. Passenger nahi mila? Usmein absent mark hota hai.",
+      "speak": "कई trains में TTE के पास handheld machine है. Passenger नहीं मिला? उसमें absent mark होता है.",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "TTE",
+            "icon": "person",
+            "cue": "TTE"
+          },
+          {
+            "text": "Uski machine",
+            "icon": "phone",
+            "cue": "machine"
+          },
+          {
+            "text": "Absent mark",
+            "icon": "ghost",
+            "cue": "absent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Tab berth khaali dikhti hai. Railway Board ke 2018 order mein line tay hai: pehle RAC, phir kuch waiting wale.",
+      "speak": "तब berth खाली दिखती है. Railway Board के 2018 order में line तय है: पहले RAC, फिर कुछ waiting वाले.",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "TTE",
+            "icon": "person",
+            "cue": ""
+          },
+          {
+            "text": "Uski machine",
+            "icon": "phone",
+            "cue": ""
+          },
+          {
+            "text": "Absent mark",
+            "icon": "ghost",
+            "cue": ""
+          },
+          {
+            "text": "Khaali berth",
+            "icon": "search",
+            "cue": "khaali"
+          },
+          {
+            "text": "1. RAC",
+            "icon": "card",
+            "cue": "RAC"
+          },
+          {
+            "text": "2. Kuch waiting",
+            "icon": "clock",
+            "cue": "waiting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Isliye checking ke baad TTE se poochho: Sir, main RAC mein hoon. Machine mein koi khaali berth dikh rahi hai?",
+      "speak": "इसलिए checking के बाद TTE से पूछो: Sir, मैं RAC में हूँ. Machine में कोई खाली berth दिख रही है?",
+      "show": {
+        "kind": "quote",
+        "text": "Sir, main RAC mein hoon. Machine mein koi khaali berth dikh rahi hai?",
+        "cue": "Sir"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "push-up",
+      "say": "Guarantee nahi. PTI ki 2022 report: roz average 5 hazaar se zyada RAC passengers ko berth mili. Khaali berth bolti nahi. Tum poochh lo.",
+      "speak": "Guarantee नहीं. PTI की 2022 report: रोज़ average पाँच हज़ार से ज़्यादा RAC passengers को berth मिली. खाली berth बोलती नहीं. तुम पूछ लो.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "5,448",
+            "text": "RAC ko berth, roz average. PTI, Sept 2022",
+            "cue": "hazaar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "RAC ticket me full berth kaise milegi | RAC rules in train, TTE se khaali berth kaise maange\n\nRAC hai? Checking ke baad TTE se machine mein khaali berth dekhne ko kaho. Guarantee nahi hai, aur berth raste ke ek hisse tak ki bhi ho sakti hai. Kya tumhe kabhi RAC mein beech safar poori berth mili?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#indianrailways #irctc #railway #trainjourney #racticket"
+}
