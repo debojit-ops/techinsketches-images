@@ -1,0 +1,194 @@
+{
+  "title": "E-rickshaw band? Paise roko",
+  "cover": {
+    "title": "E-rickshaw band? ==₹200 mat do==",
+    "theme": "orange",
+    "art": [
+      "battery-low",
+      "person",
+      "coin"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "E-rickshaw achanak band. Ek ajnabi bola: \"Do sau lagenge, abhi chalu kar dunga.\"",
+      "speak": "E-rickshaw अचानक बंद। एक अजनबी बोला: \"दो सौ लगेंगे, अभी चालू कर दूँगा।\"",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "E-rickshaw band",
+            "icon": "battery-low",
+            "cue": "band"
+          },
+          {
+            "text": "Ajnabi: \"₹200 lagenge\"",
+            "icon": "person",
+            "cue": "ajnabi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Driver ki kamai ruki hai, woh paise nikaal raha hai. Tum use kya bataoge?",
+      "speak": "Driver की कमाई रुकी है, वो पैसे निकाल रहा है। तुम उसे क्या बताओगे?",
+      "turn": "cut",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "₹200 de doon?",
+            "cue": "paise"
+          },
+          {
+            "text": "Mana kar doon?",
+            "cue": "nikaal"
+          },
+          {
+            "text": "Kise bulaun?",
+            "cue": "bataoge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "The Week, July 2026: aarop hai, kuch log app se bina password wali lithium battery band karte, phir expert bankar do sau se teen sau lete.",
+      "speak": "The Week, July 2026: आरोप है, कुछ लोग app से बिना password वाली lithium battery बंद करते, फिर expert बनकर दो सौ से तीन सौ लेते।",
+      "turn": "zoom-through",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Phone ki Bluetooth app",
+            "icon": "phone",
+            "cue": "app"
+          },
+          {
+            "text": "Bina password wali lithium battery",
+            "icon": "battery",
+            "cue": "password"
+          },
+          {
+            "text": "Aarop: battery band ki",
+            "icon": "warning",
+            "cue": "band"
+          },
+          {
+            "text": "Aarop: expert bankar ₹200 se ₹300",
+            "icon": "coin",
+            "cue": "expert"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Battery khud mat kholo, aag lag sakti hai. Ujjain police ki salah: anjaan ko paise mat do, authorised service centre ya company technician bulao.",
+      "speak": "Battery खुद मत खोलो, आग लग सकती है। Ujjain police की सलाह: अनजान को पैसे मत दो, authorised service centre या company technician बुलाओ।",
+      "turn": "wipe",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Yeh mat karo",
+          "icon": "warning",
+          "cue": "Battery",
+          "points": [
+            {
+              "text": "Khud kholna: aag, jhatka",
+              "cue": "kholo"
+            },
+            {
+              "text": "Anjaan ko paise dena",
+              "cue": "paise"
+            }
+          ]
+        },
+        "b": {
+          "title": "Sahi madad",
+          "icon": "gear",
+          "cue": "authorised",
+          "points": [
+            {
+              "text": "Authorised service centre",
+              "cue": "centre"
+            },
+            {
+              "text": "Company technician",
+              "cue": "technician"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Shaq ho toh uski photo, video ya gaadi ka number rakho. Phir 1930, 112 ya paas ke thane mein batao.",
+      "speak": "शक हो तो उसकी photo, video या गाड़ी का number रखो। फिर उन्नीस-तीस, एक-एक-दो या पास के थाने में बताओ।",
+      "turn": "cut",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Photo, video ya gaadi ka number",
+            "icon": "search",
+            "cue": "photo"
+          },
+          {
+            "text": "1930: cyber helpline",
+            "icon": "shield",
+            "cue": "1930"
+          },
+          {
+            "text": "112: emergency number",
+            "icon": "phone",
+            "cue": "112"
+          },
+          {
+            "text": "Ya paas ka police thana",
+            "icon": "house",
+            "cue": "thane"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Kuch cases mein aarop hai: helper ne hi band kiya. Isliye kehna: \"Bhaiya, paise roko. Company technician bulao.\"",
+      "speak": "कुछ cases में आरोप है: helper ने ही बंद किया। इसलिए कहना: \"भैया, पैसे रोको। Company technician बुलाओ।\"",
+      "turn": "cut",
+      "show": {
+        "kind": "quote",
+        "text": "Bhaiya, paise roko. Company technician bulao.",
+        "cue": "Bhaiya"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "E-rickshaw achanak band ho gaya kya kare | e-rickshaw battery Bluetooth app fraud, 1930 helpline\n\nJuly 2026 mein aise cases ke baad sarkar ne aisi kuch apps store se hatwayi. Phir bhi yeh salah kaam ki hai: kisi e-rickshaw wale bhaiya ko zaroor batao. Kya tumhare sheher mein kisi driver ke saath aisa hua hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#erickshaw #scamalert #fraudalert #cyberfraud #cybercrime"
+}
