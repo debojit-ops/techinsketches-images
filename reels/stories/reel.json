@@ -1,0 +1,182 @@
+{
+  "title": "Driver dekhta raha, screen dim",
+  "cover": {
+    "title": "Video pe ==nazar tiki==, chalta hai?",
+    "theme": "orange",
+    "art": [
+      "eye",
+      "browser",
+      "warning"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Video pe nazar tiki, chalta hai? Ye car kehti hai: nahi.",
+      "speak": "Video पे नज़र टिकी, चलता है? ये car कहती है: नहीं.",
+      "show": {
+        "kind": "big",
+        "icon": "eye",
+        "label": "Video pe nazar tiki?",
+        "cue": "nazar"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Hyperscreen wali Mercedes EQS mein driver passenger ki screen zyada der dekhe, toh kuch content dim. Kaise? Aur itna darr kyun?",
+      "speak": "Hyperscreen वाली Mercedes EQS में driver passenger की screen ज़्यादा देर देखे, तो कुछ content dim. कैसे? और इतना डर क्यों?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Der tak dekhe",
+            "cue": "dekhe"
+          },
+          {
+            "text": "Content dim",
+            "cue": "dim"
+          },
+          {
+            "text": "Kaise?",
+            "cue": "Kaise"
+          },
+          {
+            "text": "Darr kyun?",
+            "cue": "darr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Bahar se ek lambi screen. Par ek glass ke neeche teen hain: driver ki, beech ki, passenger ki.",
+      "speak": "बाहर से एक लंबी screen. पर एक glass के नीचे तीन हैं: driver की, बीच की, passenger की.",
+      "show": {
+        "kind": "layers",
+        "label": "Ek glass, teen screen",
+        "items": [
+          {
+            "text": "Driver ki screen",
+            "icon": "person",
+            "cue": "driver"
+          },
+          {
+            "text": "Beech ki screen",
+            "icon": "browser",
+            "cue": "beech"
+          },
+          {
+            "text": "Passenger ki screen",
+            "icon": "users",
+            "cue": "passenger"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "push-up",
+      "say": "Ab camera dekhta hai ki driver ki nazar kidhar hai. Passenger screen pe tiki, toh wahi dim.",
+      "speak": "अब camera देखता है कि driver की नज़र किधर है. Passenger screen पे टिकी, तो वही dim.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Camera",
+            "icon": "search",
+            "cue": "camera"
+          },
+          {
+            "text": "Driver ki nazar",
+            "icon": "eye",
+            "cue": "nazar"
+          },
+          {
+            "text": "Passenger screen",
+            "icon": "browser",
+            "cue": "Passenger"
+          },
+          {
+            "text": "Content dim",
+            "icon": "battery-low",
+            "cue": "dim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "US agency NHTSA: 2 second se zyada nazar hati, khatra badha. 60 ki speed pe utne mein gaadi lagbhag 33 metre chalti hai.",
+      "speak": "US agency NHTSA: दो second से ज़्यादा नज़र हटी, ख़तरा बढ़ा. साठ की speed पे उतने में गाड़ी लगभग तैंतीस metre चलती है.",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "2 sec",
+            "text": "Isse zyada nazar hati, khatra badha: NHTSA",
+            "cue": "second"
+          },
+          {
+            "value": "33 m",
+            "text": "60 km/h pe 2 second ka raasta (hisaab)",
+            "cue": "33"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "push-up",
+      "say": "India ke 2017 rules: chalate waqt driver video nahi dekhega, map ki chhoot hai. Isliye screen toke ya na toke, tum toko.",
+      "speak": "India के 2017 rules: चलाते वक़्त driver video नहीं देखेगा, map की छूट है. इसलिए screen टोके या न टोके, तुम टोको.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Driver ka video: mana",
+            "icon": "warning",
+            "cue": "video"
+          },
+          {
+            "text": "Raaste ka map: chhoot",
+            "icon": "pin",
+            "cue": "map"
+          },
+          {
+            "text": "Tum toko",
+            "icon": "chat",
+            "cue": "toko"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Car screen video while driving rule in India | Mercedes EQS Hyperscreen passenger display\n\nHyperscreen wali Mercedes EQS mein driver passenger ki screen zyada der dekhe, toh kuch content dim ho jaata hai. Sadak pe nazar rakhne ki aadat humein khud banani hai. Tumne kabhi cab ya family car mein driver ko video dekhte hue toka hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#roadsafety #safedriving #carsofindia #mercedesbenz #cartech"
+}
