@@ -1,0 +1,191 @@
+{
+  "title": "ZIP se photo chhoti kyun nahi?",
+  "cover": {
+    "title": "Photos ZIP ki, size ==lagbhag wahi?==",
+    "theme": "orange",
+    "art": [
+      "folder",
+      "page"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "photos",
+      "beat": "problem",
+      "say": "Shaadi ki photos ZIP mein daali. Size lagbhag wahi. ZIP kharab hai kya?",
+      "speak": "शादी की photos ZIP में डाली। Size लगभग वही। ZIP खराब है क्या?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Shaadi ki photos",
+            "icon": "phone",
+            "cue": "photos"
+          },
+          {
+            "text": "ZIP",
+            "icon": "folder",
+            "cue": "ZIP"
+          },
+          {
+            "text": "Lagbhag wahi",
+            "icon": "warning",
+            "cue": "lagbhag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chat",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Par lambi chat ki text file usi ZIP mein kaafi chhoti ho sakti hai. Kaunsi file ghategi, kaise pata chale?",
+      "speak": "पर लंबी chat की text file उसी ZIP में काफी छोटी हो सकती है। कौनसी file घटेगी, कैसे पता चले?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Chat ki text",
+            "icon": "chat",
+            "cue": "chat"
+          },
+          {
+            "text": "Wahi ZIP",
+            "icon": "folder",
+            "cue": "ZIP"
+          },
+          {
+            "text": "Kaafi chhoti",
+            "icon": "page",
+            "cue": "chhoti"
+          }
+        ]
+      }
+    },
+    {
+      "id": "repeat",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "ZIP repeat dhoondhta hai. Group mein \"Good morning\" pehli baar? Poora likha. Paas hi dobara aaya? Bas ishaara: peeche dekho.",
+      "speak": "ZIP repeat ढूंढता है। Group में \"Good morning\" पहली बार? पूरा लिखा। पास ही दोबारा आया? बस इशारा: पीछे देखो।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "ZIP repeat dhoondhta hai",
+            "icon": "search",
+            "cue": "repeat"
+          },
+          {
+            "text": "Pehli baar: Good morning",
+            "icon": "chat",
+            "cue": "pehli"
+          },
+          {
+            "text": "Paas hi dobara: \"peeche dekho\"",
+            "icon": "swap",
+            "cue": "ishaara"
+          }
+        ]
+      }
+    },
+    {
+      "id": "already",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Par photos aur videos aksar pehle se compressed hoti hain, yaani dabi hui. Ghatane ko kam bacha hai.",
+      "speak": "पर photos और videos अक्सर पहले से compressed होती हैं, यानी दबी हुई। घटाने को कम बचा है।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Photo, video",
+            "icon": "phone",
+            "cue": "photos"
+          },
+          {
+            "text": "Aksar dabi hui",
+            "icon": "gear",
+            "cue": "compressed"
+          },
+          {
+            "text": "Kam bacha",
+            "icon": "folder",
+            "cue": "kam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "numbers",
+      "beat": "reveal",
+      "turn": "wipe",
+      "say": "ZIP ke aam tareeke ka official document kehta hai: English text aksar 2.5 se 3 guna chhota. JPEG photos? Microsoft kehta hai, size lagbhag wahi.",
+      "speak": "ZIP के आम तरीके का official document कहता है: English text अक्सर ढाई से तीन गुना छोटा। JPEG photos? Microsoft कहता है, size लगभग वही।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "English text",
+          "icon": "page",
+          "cue": "English",
+          "points": [
+            {
+              "text": "Aksar 2.5-3 guna chhota",
+              "cue": "aksar"
+            },
+            {
+              "text": "Source: RFC 1951",
+              "cue": "chhota"
+            }
+          ]
+        },
+        "b": {
+          "title": "JPEG photos",
+          "icon": "phone",
+          "cue": "JPEG",
+          "points": [
+            {
+              "text": "Source: Microsoft",
+              "cue": "Microsoft"
+            },
+            {
+              "text": "Size lagbhag wahi",
+              "cue": "lagbhag"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "ZIP kharab nahi, photos pehle se dabi thi. Kholo, file bilkul wahi. ZIP repeat ghatata hai, quality nahi.",
+      "speak": "ZIP खराब नहीं, photos पहले से दबी थी। खोलो, file बिल्कुल वही। ZIP repeat घटाता है, quality नहीं।",
+      "show": {
+        "kind": "quote",
+        "text": "ZIP repeat ghatata hai, quality nahi.",
+        "cue": "repeat"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Why ZIP file size not reducing for photos and videos | does ZIP reduce photo quality\n\nZIP paas-paas repeat hui cheezon ko chhote ishaaron se badalta hai. Isliye text file kaafi ghatti hai, par JPEG photos lagbhag utni hi rehti hain. Quality dono ki wahi. Tumne aakhri baar ZIP kis cheez ke liye banaya tha?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#techtips #techinhindi #zipfile #mobiletips #techfacts"
+}
