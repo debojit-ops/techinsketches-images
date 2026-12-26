@@ -1,0 +1,188 @@
+{
+  "title": "RAG ya fine-tuning? Ek rule",
+  "cover": {
+    "title": "Chatbot galat hai. ==RAG ya fine-tuning?==",
+    "theme": "purple",
+    "art": [
+      "robot",
+      "page",
+      "gear"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "College ka chatbot purani fees bata raha hai. RAG lagaoge ya fine-tuning?",
+      "speak": "College का chatbot पुरानी fees बता रहा है। RAG लगाओगे या fine-tuning?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Purani fees",
+            "icon": "robot",
+            "cue": "chatbot"
+          },
+          {
+            "text": "RAG?",
+            "icon": "search",
+            "cue": "RAG"
+          },
+          {
+            "text": "Fine-tuning?",
+            "icon": "gear",
+            "cue": "fine-tuning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Definition yaad hogi. Par interviewer poochhe, kab kaunsa? Ek rule chahiye, jo exam hall mein milega.",
+      "speak": "Definition याद होगी। पर interviewer पूछे, कब कौनसा? एक rule चाहिए, जो exam hall में मिलेगा।",
+      "show": {
+        "kind": "big",
+        "icon": "bulb",
+        "label": "Kab kaunsa? Ek rule",
+        "cue": "kab"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "OpenAI ki guide exam ka example deti hai. Ek tareeka: textbook saath rakho, jawab dhoondo. Doosra: 6 mahine class mein examples dekhkar seekho.",
+      "speak": "OpenAI की guide exam का example देती है। एक तरीका: textbook साथ रखो, जवाब ढूँढो। दूसरा: छह महीने class में examples देखकर सीखो।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Textbook saath",
+          "icon": "page",
+          "cue": "textbook",
+          "points": [
+            {
+              "text": "Exam mein kitaab khuli",
+              "cue": "rakho"
+            },
+            {
+              "text": "Jawab dhoondo",
+              "cue": "dhoondo"
+            }
+          ]
+        },
+        "b": {
+          "title": "6 mahine class",
+          "icon": "users",
+          "cue": "mahine",
+          "points": [
+            {
+              "text": "Baar-baar examples",
+              "cue": "examples"
+            },
+            {
+              "text": "Tareeka seekho",
+              "cue": "seekho"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Chatbot ko nayi fees pata nahi, documents bade? Textbook wala tareeka, RAG: sawaal aaya, sahi content dhoonda, prompt mein joda, model ne jawab diya.",
+      "speak": "Chatbot को नई fees पता नहीं, documents बड़े? Textbook वाला तरीका, RAG: सवाल आया, सही content ढूँढा, prompt में जोड़ा, model ने जवाब दिया।",
+      "show": {
+        "kind": "flow",
+        "label": "RAG",
+        "items": [
+          {
+            "text": "Sawaal",
+            "icon": "chat",
+            "cue": "sawaal"
+          },
+          {
+            "text": "Sahi content",
+            "icon": "page",
+            "cue": "content"
+          },
+          {
+            "text": "Prompt",
+            "icon": "folder",
+            "cue": "prompt"
+          },
+          {
+            "text": "Model",
+            "icon": "robot",
+            "cue": "model"
+          },
+          {
+            "text": "Jawab",
+            "icon": "envelope",
+            "cue": "jawab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Par prompt sudharkar bhi format har baar alag? Tab class wala tareeka, fine-tuning: sahi jawab ke examples se training.",
+      "speak": "पर prompt सुधारकर भी format हर बार अलग? तब class वाला तरीका, fine-tuning: सही जवाब के examples से training।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Prompt ke baad bhi format alag",
+            "icon": "warning",
+            "cue": "alag"
+          },
+          {
+            "text": "Tab fine-tuning",
+            "icon": "gear",
+            "cue": "fine-tuning"
+          },
+          {
+            "text": "Sahi jawab ke examples",
+            "icon": "folder",
+            "cue": "examples"
+          },
+          {
+            "text": "Model ki training",
+            "icon": "robot",
+            "cue": "training"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Chatbot galat? Interview mein bolo: aksar prompt pehle. Knowledge kam, toh RAG. Behaviour bigda, toh fine-tuning. Dono dikkat, toh dono saath.",
+      "speak": "Chatbot गलत? Interview में बोलो: अक्सर prompt पहले। Knowledge कम, तो RAG। Behaviour बिगड़ा, तो fine-tuning। दोनों दिक्कत, तो दोनों साथ।",
+      "show": {
+        "kind": "quote",
+        "text": "Prompt pehle. Knowledge: RAG. Behaviour: fine-tuning. Dono: dono.",
+        "cue": "prompt"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Project AI ne banaya? Interview bachao. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Project AI ने बनाया? Interview बचाओ. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "AI built your project? Survive the interview",
+    "short": "Project AI ne banaya? Interview bachao",
+    "short_speak": "Project AI ने बनाया? Interview बचाओ",
+    "label": "Coming soon",
+    "art": [
+      "laptop",
+      "robot",
+      "person"
+    ]
+  },
+  "caption": "RAG vs fine-tuning interview question answer | when to use RAG or fine-tuning in Hindi\n\nPehle dekho galti kis cheez ki hai: knowledge ki ya behaviour ki. Rule OpenAI ki accuracy guide se hai. Achhe prompt ke baad bhi bot ka tone har baar badle, toh kya chunoge?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: AI built your project? Survive the interview. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#interviewtips #placementpreparation #generativeai #rag #techinhindi"
+}
