@@ -1,0 +1,184 @@
+{
+  "title": "Itni applications, zero reply?",
+  "cover": {
+    "title": "Itna apply, 0 reply? ==Plan badlo==",
+    "theme": "orange",
+    "art": [
+      "users",
+      "envelope"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Maan lo 200 applications gayi. Reply? Zero.",
+      "speak": "मान लो दो-सौ applications गईं। Reply? Zero.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Maan lo: 200",
+            "icon": "laptop",
+            "cue": "200"
+          },
+          {
+            "text": "Zero reply",
+            "icon": "envelope",
+            "cue": "Zero"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "LinkedIn data: India mein per role applicants 2022 se double se zyada. Toh 200 aur bhejein, ya weekly plan badlein?",
+      "speak": "LinkedIn data: India में per role applicants 2022 से double से ज़्यादा। तो दो-सौ और भेजें, या weekly plan बदलें?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "2x+",
+            "text": "applicants per role, 2022 se (LinkedIn)",
+            "cue": "double"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "LinkedIn ki hi guide: 10 logon tak ki companies mein graduates ki hiring 64 percent badhi, 2023 se 2025 mein. Yeh growth hai, total jobs nahi.",
+      "speak": "LinkedIn की ही guide: दस लोगों तक की companies में graduates की hiring चौंसठ percent बढ़ी, 2023 से 2025 में। यह growth है, total jobs नहीं।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "+64%",
+            "text": "Grad hiring, 1-10 log, 2023-25, LinkedIn",
+            "cue": "64"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Indore, Jaipur, Vijayawada tezi se badhte hubs hain. Growth mein, total jobs mein nahi. Aur entry-level hires mein internship wale pehle se zyada.",
+      "speak": "Indore, Jaipur, Vijayawada तेज़ी से बढ़ते hubs हैं। Growth में, total jobs में नहीं। और entry-level hires में internship वाले पहले से ज़्यादा।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Growth, total nahi",
+          "cue": "Indore"
+        },
+        "items": [
+          {
+            "text": "Indore",
+            "icon": "pin",
+            "cue": "Indore"
+          },
+          {
+            "text": "Jaipur",
+            "icon": "pin",
+            "cue": "Jaipur"
+          },
+          {
+            "text": "Vijayawada",
+            "icon": "pin",
+            "cue": "Vijayawada"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye plan: Monday ko 5 chhoti firms. Wednesday ko Indore, Jaipur ki jobs, agar shift ho sako. Friday ko internships. Firm paise maange? Ruk jao.",
+      "speak": "इसलिए plan: Monday को पाँच छोटी firms. Wednesday को Indore, Jaipur की jobs, अगर shift हो सको। Friday को internships. Firm पैसे माँगे? रुक जाओ।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Mon: 5 firms, 10 logon tak",
+            "icon": "house",
+            "cue": "Monday"
+          },
+          {
+            "text": "Wed: Indore/Jaipur (shift ho sako)",
+            "icon": "pin",
+            "cue": "Wednesday"
+          },
+          {
+            "text": "Fri: internships",
+            "icon": "laptop",
+            "cue": "Friday"
+          },
+          {
+            "text": "Firm paise maange? Ruk jao",
+            "icon": "warning",
+            "cue": "paise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Ab tum sirf wahi jobs nahi dhoondh rahe. Zyada nahi, alag jagah apply karo.",
+      "speak": "अब तुम सिर्फ़ वही jobs नहीं ढूँढ रहे। ज़्यादा नहीं, अलग जगह apply करो।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Sirf wahi jobs",
+          "icon": "laptop",
+          "cue": "wahi",
+          "points": [
+            {
+              "text": "Bas zyada applications",
+              "cue": "jobs"
+            },
+            {
+              "text": "Wahi search, baar baar",
+              "cue": "dhoondh"
+            }
+          ]
+        },
+        "b": {
+          "title": "Naye options",
+          "icon": "pin",
+          "cue": "alag",
+          "points": [
+            {
+              "text": "Chhoti firms, naye sheher",
+              "cue": "jagah"
+            },
+            {
+              "text": "Internships",
+              "cue": "apply"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: AI ko 'delete mat karna' bola?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: AI को 'delete मत करना' बोला?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Told AI \"never delete\"? That's not a lock",
+    "short": "AI ko 'delete mat karna' bola?",
+    "short_speak": "AI को 'delete मत करना' बोला?",
+    "label": "Coming soon",
+    "art": [
+      "robot",
+      "database",
+      "lock"
+    ]
+  },
+  "caption": "No reply to job applications as a fresher | weekly job search plan, small companies, internships\n\nLinkedIn data (2026): kahan entry-level hiring badhi. Weekly plan hamara suggestion hai, guarantee nahi. Koi firm job ke badle paise maange toh ruk jao. Tumne ab tak kitni jagah apply kiya, aur kitne reply aaye?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Told AI \"never delete\"? That's not a lock. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#freshers #jobsearch #placementpreparation #internship #btech"
+}
