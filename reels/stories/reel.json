@@ -1,0 +1,206 @@
+{
+  "title": "Jio ₹10,000 plan: lein ya nahi?",
+  "cover": {
+    "title": "₹797 bachane ke liye ==₹10,000 abhi?==",
+    "theme": "blue",
+    "art": [
+      "phone",
+      "coin",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Jio ko teen saal ke ₹10,000 ek saath doge, sirf ₹797 bachane ke liye?",
+      "speak": "Jio को तीन साल के दस-हज़ार-रुपये एक साथ दोगे, सिर्फ़ सात-सौ-सत्तानवे-रुपये बचाने के लिए?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Jio number",
+            "icon": "phone",
+            "cue": "Jio"
+          },
+          {
+            "text": "₹10,000 abhi",
+            "icon": "coin",
+            "cue": "₹10,000"
+          },
+          {
+            "text": "₹797 bachat",
+            "icon": "search",
+            "cue": "₹797"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "wipe",
+      "say": "Teen yearly recharge aaj ₹10,797 ke. Ye plan ₹10,000 ka. Par faayda tumhara hoga ya nahi, do cheezein batayengi.",
+      "speak": "तीन yearly recharge आज दस-हज़ार-सात-सौ-सत्तानवे-रुपये के। ये plan दस-हज़ार-रुपये का। पर फ़ायदा तुम्हारा होगा या नहीं, दो चीज़ें बताएँगी।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Har saal",
+          "icon": "clock",
+          "cue": "Teen",
+          "points": [
+            {
+              "text": "₹3,599 × 3 recharge",
+              "cue": "recharge"
+            },
+            {
+              "text": "Total ₹10,797",
+              "cue": "₹10,797"
+            }
+          ]
+        },
+        "b": {
+          "title": "Ek baar",
+          "icon": "coin",
+          "cue": "Ye",
+          "points": [
+            {
+              "text": "1,095 din chalega",
+              "cue": "plan"
+            },
+            {
+              "text": "Total ₹10,000",
+              "cue": "₹10,000"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Pehli: daam. 2024 mein Jio ka yearly plan ₹2,999 se ₹3,599 hua. Agle recharge se pehle phir ₹600 badhe, toh bachat ₹1,997.",
+      "speak": "पहली: दाम। 2024 में Jio का yearly plan उनतीस-सौ-निन्यानवे-रुपये से पैंतीस-सौ-निन्यानवे-रुपये हुआ। अगले recharge से पहले फिर छह-सौ-रुपये बढ़े, तो बचत उन्नीस-सौ-सत्तानवे-रुपये।",
+      "show": {
+        "kind": "count",
+        "label": "Jio ka yearly plan",
+        "items": [
+          {
+            "value": "₹2,999",
+            "text": "July 2024 se pehle",
+            "cue": "₹2,999"
+          },
+          {
+            "value": "₹3,599",
+            "text": "July 2024 ke baad",
+            "cue": "₹3,599"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Par doosri: tum. Do saal baad operator badla, toh aaj ke daam pe do yearly recharge ₹7,198 ke. Refund na mila, toh ₹2,802 zyada.",
+      "speak": "पर दूसरी: तुम। दो साल बाद operator बदला, तो आज के दाम पे दो yearly recharge इकहत्तर-सौ-अट्ठानवे-रुपये के। Refund न मिला, तो अट्ठाईस-सौ-दो-रुपये ज़्यादा।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "₹7,198",
+            "text": "2 yearly recharge, aaj ke daam pe",
+            "cue": "₹7,198"
+          },
+          {
+            "value": "₹2,802",
+            "text": "zyada, agar 2 saal baad refund na mila",
+            "cue": "₹2,802"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "push-up",
+      "say": "TRAI kehta hai, port karne pe bacha prepaid balance khatam. Isliye pay karne se pehle Jio se poochho: bacha plan refund hoga?",
+      "speak": "TRAI कहता है, port करने पे बचा prepaid balance ख़त्म। इसलिए pay करने से पहले Jio से पूछो: बचा plan refund होगा?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Port kiya",
+            "icon": "swap",
+            "cue": "port"
+          },
+          {
+            "text": "Bacha balance",
+            "icon": "coin",
+            "cue": "balance"
+          },
+          {
+            "text": "Khatam (TRAI)",
+            "icon": "warning",
+            "cue": "khatam"
+          },
+          {
+            "text": "Refund? Poochho",
+            "icon": "chat",
+            "cue": "poochho"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "wipe",
+      "say": "₹797 teen saal tikne ka inaam hai. Rukna pakka, toh ₹10,000. Shak, toh yearly.",
+      "speak": "सात-सौ-सत्तानवे-रुपये तीन साल टिकने का इनाम है। रुकना पक्का, तो दस-हज़ार-रुपये। शक, तो yearly।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Rukna pakka: ₹10,000",
+            "icon": "lock",
+            "cue": "pakka",
+            "tags": [
+              "3 saal",
+              "₹797 bachat"
+            ]
+          },
+          {
+            "text": "Shak: yearly ₹3,599",
+            "icon": "swap",
+            "cue": "Shak",
+            "tags": [
+              "har saal",
+              "badal sakte"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Jio 10000 recharge plan 3 years worth it or not | Jio 3599 yearly plan comparison\n\nYe hisaab unke liye hai jo ₹3,599 wala yearly plan lete hain. Chhota plan hai, toh apna saal ka kharcha jodo. Nayi price hike abhi announce nahi hui, woh sirf \"agar\" hai. Tum kitne saal se ek hi operator pe ho?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#jio #jiorecharge #recharge #moneysavingtips #technews"
+}
