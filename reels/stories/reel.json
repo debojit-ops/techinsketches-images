@@ -1,0 +1,204 @@
+{
+  "title": "Toilet mein GPS chalta hai?",
+  "cover": {
+    "title": "Toilet mein ==GPS== chalta hai?",
+    "theme": "blue",
+    "art": [
+      "satellite",
+      "house",
+      "phone"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "Toilet mein bhi GPS chalta hai? Shayad wo GPS hai hi nahi.",
+      "speak": "Toilet में भी GPS चलता है? शायद वो GPS है ही नहीं.",
+      "show": {
+        "kind": "big",
+        "icon": "phone",
+        "label": "Toilet mein GPS?",
+        "cue": "Toilet"
+      }
+    },
+    {
+      "id": "question",
+      "beat": "stay",
+      "say": "Par blue dot andar bhi dikhta hai, kabhi padosi ke ghar pe. Iske peeche kaunsa switch hai?",
+      "speak": "पर blue dot अंदर भी दिखता है, कभी पड़ोसी के घर पे. इसके पीछे कौनसा switch है?",
+      "turn": "cut",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Blue dot",
+            "cue": "dot"
+          },
+          {
+            "text": "Padosi ka ghar",
+            "cue": "padosi"
+          },
+          {
+            "text": "Kaunsa switch?",
+            "cue": "switch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "signal",
+      "beat": "build",
+      "say": "GPS ka signal satellites se aata hai. Par chhat aur deewarein use rok sakti hain. Andar GPS kamzor.",
+      "speak": "GPS का signal satellites से आता है. पर छत और दीवारें उसे रोक सकती हैं. अंदर GPS कमज़ोर.",
+      "turn": "push-up",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Satellites",
+            "icon": "satellite",
+            "cue": "satellites"
+          },
+          {
+            "text": "Chhat, deewar",
+            "icon": "house",
+            "cue": "chhat"
+          },
+          {
+            "text": "GPS kamzor",
+            "icon": "phone",
+            "cue": "kamzor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "estimate",
+      "beat": "reveal",
+      "say": "Tab phone Wi-Fi, mobile towers aur apne sensors se andaza lagata hai. Isliye dot khisak sakta hai. Bada neela gola matlab kam yakeen.",
+      "speak": "तब phone Wi-Fi, mobile towers और अपने sensors से अंदाज़ा लगाता है. इसलिए dot खिसक सकता है. बड़ा नीला गोला मतलब कम यक़ीन.",
+      "turn": "cut",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Phone ka andaza",
+          "cue": "phone"
+        },
+        "items": [
+          {
+            "text": "Wi-Fi",
+            "icon": "wifi",
+            "cue": "Wi-Fi"
+          },
+          {
+            "text": "Mobile towers",
+            "icon": "tower",
+            "cue": "towers"
+          },
+          {
+            "text": "Phone ke sensors",
+            "icon": "chip",
+            "cue": "sensors"
+          },
+          {
+            "text": "Bada gola = shak",
+            "icon": "pin",
+            "cue": "gola"
+          }
+        ]
+      }
+    },
+    {
+      "id": "switch",
+      "beat": "reveal",
+      "say": "Is madad ka Android switch: Settings, Location, Location Services, phir Location Accuracy. Android 11 ya purana? Location ke baad Advanced.",
+      "speak": "इस मदद का Android switch: Settings, Location, Location Services, फिर Location Accuracy. Android eleven या पुराना? Location के बाद Advanced.",
+      "turn": "push-up",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Settings",
+            "icon": "gear",
+            "cue": "Settings"
+          },
+          {
+            "text": "Location",
+            "icon": "pin",
+            "cue": "Location"
+          },
+          {
+            "text": "Location Services (11-: Advanced)",
+            "icon": "folder",
+            "cue": "Services"
+          },
+          {
+            "text": "Location Accuracy",
+            "icon": "search",
+            "cue": "Accuracy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "payoff",
+      "say": "Switch band? Sirf GPS aur sensors bachte hain, andar jagah milna mushkil. Yaani toilet wala dot GPS ka saboot nahi, andaza hai.",
+      "speak": "Switch बंद? सिर्फ़ GPS और sensors बचते हैं, अंदर जगह मिलना मुश्किल. यानी toilet वाला dot GPS का सबूत नहीं, अंदाज़ा है.",
+      "turn": "wipe",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Switch on",
+          "icon": "wifi",
+          "cue": "Switch",
+          "points": [
+            {
+              "text": "GPS + phone ke sensors",
+              "cue": "Switch"
+            },
+            {
+              "text": "Wi-Fi + mobile towers bhi",
+              "cue": "Switch"
+            }
+          ]
+        },
+        "b": {
+          "title": "Switch off",
+          "icon": "satellite",
+          "cue": "band",
+          "points": [
+            {
+              "text": "Sirf GPS + sensors",
+              "cue": "sensors"
+            },
+            {
+              "text": "Andar jagah milna mushkil",
+              "cue": "mushkil"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Google Maps wrong location inside house | GPS not working indoors, Android Location Accuracy setting\n\nGhar ke andar GPS kamzor pad sakta hai. Tab Android phone Wi-Fi, mobile towers aur apne sensors se bhi jagah ka andaza lagata hai. Switch ka raasta Reel mein hai. Tumhara blue dot ghar ke andar kitna door bhaagta hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#googlemaps #gps #androidtips #techinhindi #mobiletips"
+}
