@@ -1,0 +1,170 @@
+{
+  "title": "Redis fast kyun? Interview answer",
+  "cover": {
+    "title": "Redis fast hai. Par ==disk== ka kya?",
+    "theme": "orange",
+    "art": [
+      "bolt",
+      "database"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Redis RAM se data deta hai. Phir disk use kyun karta hai?",
+      "speak": "Redis RAM से data देता है। फिर disk use क्यों करता है?",
+      "show": {
+        "kind": "big",
+        "icon": "database",
+        "text": "Data RAM se. Phir disk kyun?",
+        "label": "Data RAM se. Phir disk kyun?",
+        "cue": "disk"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Interviewer pooch sakta hai: fast kyun? Disk ka kya kaam? Keemat kya? Jawab ek chai stall pe hai.",
+      "speak": "Interviewer पूछ सकता है: fast क्यों? Disk का क्या काम? कीमत क्या? जवाब एक चाय stall पे है।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Fast kyun?",
+            "cue": "fast"
+          },
+          {
+            "text": "Disk ka kaam?",
+            "cue": "Disk"
+          },
+          {
+            "text": "Keemat kya?",
+            "cue": "Keemat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Cheeni counter par ho, toh bas haath badhao. Godown mein ho, toh har cup pe chakkar. RAM counter hai, disk godown.",
+      "speak": "चीनी counter पर हो, तो बस हाथ बढ़ाओ। गोदाम में हो, तो हर cup पे चक्कर। RAM counter है, disk गोदाम।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Counter",
+          "icon": "bolt",
+          "cue": "counter",
+          "points": [
+            {
+              "text": "Bas haath badhao",
+              "cue": "haath"
+            },
+            {
+              "text": "Yeh RAM hai",
+              "cue": "RAM"
+            }
+          ]
+        },
+        "b": {
+          "title": "Godown",
+          "icon": "house",
+          "cue": "Godown",
+          "points": [
+            {
+              "text": "Har cup pe chakkar",
+              "cue": "chakkar"
+            },
+            {
+              "text": "Yeh disk hai",
+              "cue": "disk"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "zoom-through",
+      "say": "App ne data maanga. Redis memory se jawab deta hai. Disk sirf persistence ke liye hai: yaani data ki copy save karna.",
+      "speak": "App ने data माँगा। Redis memory से जवाब देता है। Disk सिर्फ़ persistence के लिए है: यानी data की copy save करना।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Memory (RAM)",
+            "icon": "chip",
+            "cue": "memory",
+            "tags": [
+              "jawab"
+            ]
+          },
+          {
+            "text": "Disk",
+            "icon": "database",
+            "cue": "Disk",
+            "tags": [
+              "persistence",
+              "copy save"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Par counter chhota hai. Poora data RAM mein aana chahiye. Limit 100 MB rakhi, bhar gayi? Naye writes pe error aa sakta hai.",
+      "speak": "पर counter छोटा है। पूरा data RAM में आना चाहिए। Limit सौ MB रखी, भर गई? नए writes पे error आ सकता है।",
+      "show": {
+        "kind": "code",
+        "label": "redis.conf: memory ki limit",
+        "lines": [
+          "# RAM ki limit",
+          "maxmemory 100mb",
+          "",
+          "# bhar jaye toh kuch mat hatao,",
+          "# naye writes pe error do",
+          "maxmemory-policy noeviction"
+        ],
+        "cue": "Limit"
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Toh bolo: data RAM se, persistence disk pe. Keemat: poora data RAM mein aaye. Counter tez hai, par chhota.",
+      "speak": "तो बोलो: data RAM से, persistence disk पे। कीमत: पूरा data RAM में आए। Counter तेज़ है, पर छोटा।",
+      "show": {
+        "kind": "quote",
+        "text": "Data RAM se, persistence disk pe. Keemat: poora data RAM mein aaye.",
+        "cue": "data"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Why is Redis so fast interview answer | Redis in memory vs disk explained in Hindi\n\nRedis FAQ: average Linux system pe, pipelining ke saath, 1 million requests per second tak. Par poora data RAM mein aana chahiye. Tum apne project mein Redis mein kya rakhoge, aur kya nahi?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#redis #systemdesign #interviewtips #backenddeveloper #btech"
+}
