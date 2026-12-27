@@ -1,0 +1,168 @@
+{
+  "title": "Ek seat, do log: ticket kiska?",
+  "cover": {
+    "title": "Ek seat, do payment. ==Ticket kiska?==",
+    "theme": "purple",
+    "art": [
+      "users",
+      "card",
+      "database"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Aakhri seat. Tum UPI PIN daal rahe ho, koi aur bhi. Ticket kiska?",
+      "speak": "आख़िरी seat. तुम UPI PIN डाल रहे हो, कोई और भी. Ticket किसका?",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Aakhri seat",
+          "cue": "seat"
+        },
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "phone",
+            "cue": "Tum"
+          },
+          {
+            "text": "Koi aur",
+            "icon": "person",
+            "cue": "koi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Interview mein BookMyShow jaisa system design karna ho, toh shart: ek seat do baar na bike. Jawab teen steps mein.",
+      "speak": "Interview में BookMyShow जैसा system design करना हो, तो शर्त: एक seat दो बार न बिके. जवाब तीन steps में.",
+      "show": {
+        "kind": "big",
+        "icon": "warning",
+        "label": "1 seat = sirf 1 booking",
+        "cue": "shart"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Step ek: seat chuni, wo thodi der tumhare liye hold. Hello Interview ke design mein 10 minute.",
+      "speak": "Step एक: seat चुनी, वो थोड़ी देर तुम्हारे लिए hold. Hello Interview के design में दस minute.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "phone",
+            "cue": "chuni"
+          },
+          {
+            "text": "Seat hold",
+            "icon": "lock",
+            "cue": "hold"
+          },
+          {
+            "text": "10 min timer",
+            "icon": "clock",
+            "cue": "10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Step do: payment nahi aaya? Timer khatam, hold hata, seat wapas khuli. Par tumhara payment late pahuncha, aur doosra bhi pay kar chuka?",
+      "speak": "Step दो: payment नहीं आया? Timer ख़त्म, hold हटा, seat वापस खुली. पर तुम्हारा payment late पहुँचा, और दूसरा भी pay कर चुका?",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "phone",
+            "cue": "Step"
+          },
+          {
+            "text": "Seat hold",
+            "icon": "lock",
+            "cue": "Step"
+          },
+          {
+            "text": "10 min timer",
+            "icon": "clock",
+            "cue": "Step"
+          },
+          {
+            "text": "Seat wapas khuli",
+            "icon": "swap",
+            "cue": "khuli"
+          },
+          {
+            "text": "Late payment",
+            "icon": "card",
+            "cue": "late"
+          },
+          {
+            "text": "Doosra bhi paid",
+            "icon": "users",
+            "cue": "doosra"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Step teen: aakhri faisla database ka. Seat available hai, tabhi book karo. Pehla update jeeta. Doosre ko zero rows: ticket nahi, payment refund. Yahi conditional update.",
+      "speak": "Step तीन: आख़िरी फ़ैसला database का. Seat available है, तभी book करो. पहला update जीता. दूसरे को zero rows: ticket नहीं, payment refund. यही conditional update.",
+      "show": {
+        "kind": "code",
+        "label": "Conditional update: ek hi jeetega",
+        "cue": "database",
+        "lines": [
+          "UPDATE tickets",
+          "SET status = 'booked',",
+          "    user_id = 1",
+          "WHERE id = 7",
+          "  AND status = 'available';",
+          "-- Count check karo. 1 row: ticket",
+          "-- 0 rows, error nahi: refund"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Ticket kiska? Jiski booking database ne pehle likhi. Hold sirf rokta hai, guarantee database deta hai.",
+      "speak": "Ticket किसका? जिसकी booking database ने पहले लिखी. Hold सिर्फ़ रोकता है, guarantee database देता है.",
+      "show": {
+        "kind": "quote",
+        "text": "Short hold. Auto expiry. Database mein ek booking, doosre ko refund.",
+        "cue": "booking"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Yeh CAPTCHA virus install karta hai. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: यह CAPTCHA virus install करता है. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "This \"I'm not a robot\" check installs a virus",
+    "short": "Yeh CAPTCHA virus install karta hai",
+    "short_speak": "यह CAPTCHA virus install करता है",
+    "label": "Coming soon",
+    "art": [
+      "robot",
+      "laptop",
+      "warning"
+    ]
+  },
+  "caption": "BookMyShow system design interview question | how to prevent double booking of seats\n\nDouble booking ka aakhri faisla database karta hai. 10 minute ka hold Hello Interview ke sample design se hai. Tum hold kitni der ka rakhoge, aur kyun?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: This \"I'm not a robot\" check installs a virus. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#systemdesign #interviewtips #placementpreparation #btech #techinhindi"
+}
