@@ -1,0 +1,213 @@
+{
+  "title": "Cloud full message: asli ya nakli?",
+  "cover": {
+    "title": "Cloud full? Photos ==aaj hi== jayengi?",
+    "theme": "blue",
+    "art": [
+      "cloud",
+      "warning",
+      "phone"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "“Cloud full, aaj photos delete hongi!” Par storage bharte hi Google photos nahi mitata.",
+      "speak": "“Cloud full, आज photos delete होंगी!” पर storage भरते ही Google photos नहीं मिटाता.",
+      "show": {
+        "kind": "big",
+        "icon": "envelope",
+        "label": "Cloud full = photos aaj delete?",
+        "cue": "full"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Dar ke upgrade link dabaya, aur woh nakli nikla, toh jaankari chori ho sakti hai. Toh asli message pehchanein kaise?",
+      "speak": "डर के upgrade link दबाया, और वो नकली निकला, तो जानकारी चोरी हो सकती है. तो असली message पहचानें कैसे?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Photos ka dar",
+            "icon": "phone",
+            "cue": "Dar"
+          },
+          {
+            "text": "Upgrade link",
+            "icon": "envelope",
+            "cue": "link"
+          },
+          {
+            "text": "Nakli page",
+            "icon": "ghost",
+            "cue": "nakli"
+          },
+          {
+            "text": "Jaankari chori",
+            "icon": "warning",
+            "cue": "chori"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Pehle dekho, us company mein tumhara storage hai bhi? Nahi, toh shayad scam hai. America ki sarkari agency FTC ise best clue kehti hai.",
+      "speak": "पहले देखो, उस company में तुम्हारा storage है भी? नहीं, तो शायद scam है. America की सरकारी agency FTC इसे best clue कहती है.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Us company mein storage hai?",
+            "icon": "search",
+            "cue": "company"
+          },
+          {
+            "text": "Nahi? Shayad scam",
+            "icon": "warning",
+            "cue": "scam"
+          },
+          {
+            "text": "FTC: yahi best clue",
+            "icon": "bulb",
+            "cue": "clue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "zoom-through",
+      "say": "Storage hai? Tab bhi link chhodo, asli app kholo. Google Photos mein profile photo, Photos settings, Backup, phir Manage storage.",
+      "speak": "Storage है? तब भी link छोड़ो, असली app खोलो. Google Photos में profile photo, Photos settings, Backup, फिर Manage storage.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Asli app",
+            "icon": "phone",
+            "cue": "app"
+          },
+          {
+            "text": "Profile photo",
+            "icon": "person",
+            "cue": "profile"
+          },
+          {
+            "text": "Photos settings",
+            "icon": "gear",
+            "cue": "settings"
+          },
+          {
+            "text": "Backup",
+            "icon": "cloud",
+            "cue": "Backup"
+          },
+          {
+            "text": "Manage storage",
+            "icon": "chart",
+            "cue": "Manage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Sach mein full? Naya Google backup rukega, Gmail bhi atak sakta hai. Do saal full rahe, notice ke baad photos delete ho sakti hain.",
+      "speak": "सच में full? नया Google backup रुकेगा, Gmail भी अटक सकता है. दो साल full रहे, notice के बाद photos delete हो सकती हैं.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Google: naya backup band",
+            "icon": "cloud",
+            "cue": "backup"
+          },
+          {
+            "text": "Gmail bhi atak sakta hai",
+            "icon": "envelope",
+            "cue": "Gmail"
+          },
+          {
+            "text": "2 saal full: pehle notice",
+            "icon": "clock",
+            "cue": "saal"
+          },
+          {
+            "text": "Tab photos delete ho sakti hain",
+            "icon": "folder",
+            "cue": "delete"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Message dara sakta hai. Asli hisaab app mein hai. Link nahi, app kholo.",
+      "speak": "Message डरा सकता है. असली हिसाब app में है. Link नहीं, app खोलो.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Message",
+          "icon": "envelope",
+          "cue": "Message",
+          "points": [
+            {
+              "text": "Dara sakta hai",
+              "cue": "dara"
+            },
+            {
+              "text": "Link mat dabao",
+              "cue": "Link"
+            }
+          ]
+        },
+        "b": {
+          "title": "Asli app",
+          "icon": "phone",
+          "cue": "Asli",
+          "points": [
+            {
+              "text": "Storage ka asli hisaab",
+              "cue": "hisaab"
+            },
+            {
+              "text": "Khud kholo",
+              "cue": "kholo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Cloud storage full message real or fake | Google Photos storage full scam check\n\nCloud full ka message aaye toh link chhodo, asli app mein storage dekho. Us company mein storage hi nahi? Shayad scam hai, report karke delete karo. India mein paisa chala gaya ho toh 1930 par call karo. Tumhe aisa message kis company ke naam se aaya?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#googlephotos #cloudstorage #scamalert #cybersecurity #onlinefraud"
+}
