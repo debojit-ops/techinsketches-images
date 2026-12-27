@@ -1,0 +1,220 @@
+{
+  "title": "Nakli awaaz se cyber safety tak",
+  "cover": {
+    "title": "Awaaz tumhari. ==Par call nakli?==",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "ghost",
+      "shield"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "AI kuch second ki recording se tumhari awaaz ki nakal bana sakta hai.",
+      "speak": "AI कुछ second की recording से तुम्हारी आवाज़ की नकल बना सकता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "AI",
+            "icon": "robot",
+            "cue": "AI"
+          },
+          {
+            "text": "Chhoti recording",
+            "icon": "headphones",
+            "cue": "recording"
+          },
+          {
+            "text": "Nakli awaaz",
+            "icon": "ghost",
+            "cue": "nakal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Ab ghar pe call aaye: “Turant paise bhejo.” Ghar wale kaise pakdein? Cyber safety seekhna yahin se shuru karo, sarkari course ke saath.",
+      "speak": "अब घर पे call आए: “तुरंत पैसे भेजो.” घर वाले कैसे पकड़ें? Cyber safety सीखना यहीं से शुरू करो, सरकारी course के साथ.",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "AI",
+            "icon": "robot",
+            "cue": "Ab"
+          },
+          {
+            "text": "Chhoti recording",
+            "icon": "headphones",
+            "cue": "Ab"
+          },
+          {
+            "text": "Nakli awaaz",
+            "icon": "ghost",
+            "cue": "Ab"
+          },
+          {
+            "text": "Ghar pe call",
+            "icon": "phone",
+            "cue": "call"
+          },
+          {
+            "text": "“Paise bhejo”",
+            "icon": "coin",
+            "cue": "paise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Par awaaz nahi, dabaav pehchano. Aise scam ke aam nishaan: jaldi, ghabrahat, “kisi ko mat batana”.",
+      "speak": "पर आवाज़ नहीं, दबाव पहचानो. ऐसे scam के आम निशान: जल्दी, घबराहट, “किसी को मत बताना”.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Jaldi karo",
+            "icon": "clock",
+            "cue": "jaldi"
+          },
+          {
+            "text": "Ghabrahat",
+            "icon": "warning",
+            "cue": "ghabrahat"
+          },
+          {
+            "text": "Raaz rakho",
+            "icon": "lock",
+            "cue": "batana"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Isliye call kaato. Phone mein save number pe khud call karo. Ghar ka safe word rakho, yaani pehle se tay secret shabd.",
+      "speak": "इसलिए call काटो. Phone में save number पे खुद call करो. घर का safe word रखो, यानी पहले से तय secret शब्द.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Call kaato",
+            "icon": "phone",
+            "cue": "kaato"
+          },
+          {
+            "text": "Save number pe khud call karo",
+            "icon": "users",
+            "cue": "save"
+          },
+          {
+            "text": "Ghar ka safe word tay karo",
+            "icon": "key",
+            "cue": "safe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "slide",
+      "say": "Ab DIKSHA pe NCERT ka cyber fraud course, Hindi mein bhi. Enrolment 10 March, course 15 March 2027 tak. Videos YouTube pe hain.",
+      "speak": "अब DIKSHA पे NCERT का cyber fraud course, Hindi में भी. Enrolment दस March, course पंद्रह March 2027 तक. Videos YouTube पे हैं.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "NCERT course, DIKSHA pe",
+            "icon": "laptop",
+            "tags": [
+              "Hindi bhi",
+              "Enrol 10 Mar",
+              "End 15 Mar"
+            ],
+            "cue": "NCERT"
+          },
+          {
+            "text": "Session videos",
+            "icon": "browser",
+            "tags": [
+              "YouTube"
+            ],
+            "cue": "Videos"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Awaaz nakal ho sakti hai. Isliye bharosa awaaz pe nahi, apne save number pe khud call karke.",
+      "speak": "आवाज़ नकल हो सकती है. इसलिए भरोसा आवाज़ पे नहीं, अपने save number पे खुद call करके.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Sirf awaaz",
+          "icon": "ghost",
+          "cue": "Awaaz",
+          "points": [
+            {
+              "text": "Nakal ho sakti hai",
+              "cue": "nakal"
+            },
+            {
+              "text": "Akele kaafi nahi",
+              "cue": "nahi"
+            }
+          ]
+        },
+        "b": {
+          "title": "Save number",
+          "icon": "shield",
+          "cue": "save",
+          "points": [
+            {
+              "text": "Pehle se phone mein hai",
+              "cue": "number"
+            },
+            {
+              "text": "Call tum khud karte ho",
+              "cue": "khud"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "AI voice cloning scam call se kaise bache | free time mein cyber safety course Hindi, NCERT DIKSHA\n\nCertificate: APAAR ID aur DigiLocker link, poora course, feedback form, aur test mein 70%+ (max 3 attempts). Paise gaye hain? 1930 pe turant call karo, cybercrime.gov.in pe report karo. Ghar mein safe word tay hai? Haan ya nahi? Shabd mat likhna.\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cybersecurity #cyberfraud #scamalert #onlinefraud #cybersafety"
+}
