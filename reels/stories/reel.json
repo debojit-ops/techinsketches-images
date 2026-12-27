@@ -1,0 +1,218 @@
+{
+  "title": "Tatkal: AC 10, Sleeper 11 kyun?",
+  "cover": {
+    "title": "AC 10, Sleeper 11. ==Ek ghanta kyun?==",
+    "theme": "orange",
+    "art": [
+      "clock",
+      "users",
+      "server"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Train ek, din ek. Phir AC Tatkal 10 baje, Sleeper 11 baje kyun?",
+      "speak": "ट्रेन एक, दिन एक। फिर AC तत्काल दस बजे, स्लीपर ग्यारह बजे क्यों?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "AC Tatkal",
+          "icon": "card",
+          "cue": "AC",
+          "points": [
+            {
+              "text": "Wahi train",
+              "cue": "Tatkal"
+            },
+            {
+              "text": "Subah 10 baje",
+              "cue": "10"
+            }
+          ]
+        },
+        "b": {
+          "title": "Sleeper Tatkal",
+          "icon": "card",
+          "cue": "Sleeper",
+          "points": [
+            {
+              "text": "Wahi train",
+              "cue": "Sleeper"
+            },
+            {
+              "text": "Subah 11 baje",
+              "cue": "11"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Wajah train mein nahi, booking mein hai. Samajh lo, toh dono time yaad rahenge.",
+      "speak": "वजह ट्रेन में नहीं, booking में है। समझ लो, तो दोनों टाइम याद रहेंगे।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Kya wajah?",
+            "cue": "Wajah",
+            "icon": "search"
+          },
+          {
+            "text": "Booking mein?",
+            "cue": "booking",
+            "icon": "card"
+          },
+          {
+            "text": "10 ya 11?",
+            "cue": "time",
+            "icon": "clock"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Pehle dono 10 baje khulte the. Bheed ek saath aati thi, counter pe bhi, website pe bhi. Website ka bojh uske server, yaani computer, pe.",
+      "speak": "पहले दोनों दस बजे खुलते थे। भीड़ एक साथ आती थी, counter पे भी, website पे भी। Website का बोझ उसके server, यानी computer, पे।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Dono ki bheed",
+            "cue": "Bheed",
+            "icon": "users"
+          },
+          {
+            "text": "Counter, website",
+            "cue": "website",
+            "icon": "browser"
+          },
+          {
+            "text": "Server pe bojh",
+            "cue": "server",
+            "icon": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "wipe",
+      "say": "Isliye June 2015 mein Railway ne bheed baant di. 10 baje AC, 11 baje Sleeper. Adhikari bole: server ka bojh kam hoga.",
+      "speak": "इसलिए June 2015 में रेलवे ने भीड़ बाँट दी। दस बजे AC, ग्यारह बजे स्लीपर। अधिकारी बोले: server का बोझ कम होगा।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "10 baje: AC ki bheed",
+            "cue": "AC",
+            "icon": "users"
+          },
+          {
+            "text": "11 baje: Sleeper ki bheed",
+            "cue": "Sleeper",
+            "icon": "users"
+          },
+          {
+            "text": "Maqsad: server pe kam bojh",
+            "cue": "server",
+            "icon": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Usi mahine IRCTC ne do naye server jode. 2025 mein bots pe rok lagayi, yaani khud booking karne wale program pe.",
+      "speak": "उसी महीने IRCTC ने दो नए server जोड़े। 2025 में bots पे रोक लगाई, यानी ख़ुद booking करने वाले program पे।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Do naye server",
+            "cue": "server",
+            "icon": "server",
+            "tags": [
+              "June 2015",
+              "IRCTC"
+            ]
+          },
+          {
+            "text": "Bots pe rok",
+            "cue": "bots",
+            "icon": "robot",
+            "tags": [
+              "2025"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Bheed baanto, server badhao, bots roko. Train wahi, bheed do: AC 10, Sleeper 11.",
+      "speak": "भीड़ बाँटो, server बढ़ाओ, bots रोको। ट्रेन वही, भीड़ दो: AC दस, स्लीपर ग्यारह।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Tatkal ki bheed",
+          "cue": "Bheed"
+        },
+        "items": [
+          {
+            "text": "Bheed baanto",
+            "cue": "baanto",
+            "icon": "swap"
+          },
+          {
+            "text": "Server badhao",
+            "cue": "badhao",
+            "icon": "server"
+          },
+          {
+            "text": "Bots roko",
+            "cue": "roko",
+            "icon": "shield"
+          },
+          {
+            "text": "AC 10 Sleeper 11",
+            "cue": "AC",
+            "icon": "clock"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Tatkal ticket booking time AC and Sleeper | why AC opens at 10 am and Sleeper at 11 am IRCTC\n\nAC Tatkal 10 baje, Sleeper 11 baje. Yeh ek ghanta 2015 mein server ka bojh kam karne ke liye aaya tha. Booking se pehle time IRCTC pe ek baar dekh lena. Tum Tatkal zyada kis class mein book karte ho, AC ya Sleeper?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#tatkal #irctc #indianrailways #tatkalticket #trainticket"
+}
