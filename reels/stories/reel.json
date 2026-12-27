@@ -1,0 +1,221 @@
+{
+  "title": "₹0.1 x 3 = 0.3? Zara sa farak",
+  "cover": {
+    "title": "₹0.1 x 3 = 0.3? Computer ==atak sakta hai==",
+    "theme": "yellow",
+    "art": [
+      "coin",
+      "laptop"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "10 paise, teen baar. Tum bologe 30. Par computer zara sa chook sakta hai.",
+      "speak": "दस पैसे, तीन बार. तुम बोलोगे तीस. पर computer ज़रा सा चूक सकता है.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Tum",
+          "icon": "person",
+          "cue": "paise",
+          "points": [
+            {
+              "text": "₹0.1 + 0.1 + 0.1",
+              "cue": "teen"
+            },
+            {
+              "text": "= 0.3",
+              "cue": "30"
+            }
+          ]
+        },
+        "b": {
+          "title": "Computer",
+          "icon": "laptop",
+          "cue": "computer",
+          "points": [
+            {
+              "text": "₹0.1 + 0.1 + 0.1",
+              "cue": "zara"
+            },
+            {
+              "text": "= 0.30000000000000004",
+              "cue": "chook"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Farak ek paise se bhi bahut chhota hai. Par aise farak jud sakte hain. Toh itni tez machine atakti kyun hai?",
+      "speak": "फ़र्क एक पैसे से भी बहुत छोटा है. पर ऐसे फ़र्क जुड़ सकते हैं. तो इतनी तेज़ machine अटकती क्यों है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Chhota farak",
+            "cue": "chhota"
+          },
+          {
+            "text": "Jud sakta hai",
+            "cue": "jud"
+          },
+          {
+            "text": "Par kyun?",
+            "cue": "kyun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "100 rupaye teen doston mein barabar baanto. 33 point 3, 3, 3. Yeh kabhi khatam nahi hota.",
+      "speak": "सौ रुपये तीन दोस्तों में बराबर बाँटो. तैंतीस point तीन, तीन, तीन. यह कभी ख़त्म नहीं होता.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "₹100, teen dost",
+            "icon": "users",
+            "cue": "doston"
+          },
+          {
+            "text": "₹33.333333...",
+            "icon": "coin",
+            "cue": "point"
+          },
+          {
+            "text": "Kabhi khatam nahi",
+            "icon": "clock",
+            "cue": "khatam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Computer sirf 0 aur 1 se likhta hai. Usmein rupaye ka dasva hissa khatam hi nahi hota. Isliye kareeb ka number rakhta hai.",
+      "speak": "Computer सिर्फ़ ज़ीरो और एक से लिखता है. उसमें रुपये का दसवाँ हिस्सा ख़त्म ही नहीं होता. इसलिए क़रीब का number रखता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Sirf 0 aur 1",
+            "icon": "chip",
+            "cue": "Computer"
+          },
+          {
+            "text": "₹0.1 = 10 paise",
+            "icon": "coin",
+            "cue": "dasva"
+          },
+          {
+            "text": "0.000110011...",
+            "icon": "clock",
+            "cue": "khatam"
+          },
+          {
+            "text": "Kareeb ka number",
+            "icon": "pin",
+            "cue": "kareeb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Yeh floating-point error hai. Aam rakam mein poore paise gino. Payment company Razorpay ki guide mein 299 rupaye, 29900 likhe jaate hain.",
+      "speak": "यह floating-point error है. आम रकम में पूरे पैसे गिनो. Payment company Razorpay की guide में दो-सौ-निन्यानवे रुपये, उनतीस-हज़ार-नौ-सौ लिखे जाते हैं.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Rupaye + point",
+          "icon": "warning",
+          "cue": "floating-point",
+          "points": [
+            {
+              "text": "0.1 + 0.1 + 0.1",
+              "cue": "error"
+            },
+            {
+              "text": "Zara sa farak",
+              "cue": "hai"
+            }
+          ]
+        },
+        "b": {
+          "title": "Poore paise",
+          "icon": "coin",
+          "cue": "poore",
+          "points": [
+            {
+              "text": "Point hi nahi",
+              "cue": "gino"
+            },
+            {
+              "text": "Razorpay: ₹299 = 29900",
+              "cue": "29900"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "page-turn",
+      "say": "Toh 10 paise, teen baar? Paise gino, jawab theek 30. Computer 0.1 jaise numbers mein atak sakta hai.",
+      "speak": "तो दस पैसे, तीन बार? पैसे गिनो, जवाब ठीक तीस. Computer ज़ीरो-point-एक जैसे numbers में अटक सकता है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "10 paise x 3",
+            "icon": "coin",
+            "cue": "teen"
+          },
+          {
+            "text": "Poore paise gino",
+            "icon": "laptop",
+            "cue": "gino"
+          },
+          {
+            "text": "Theek 30 paise",
+            "icon": "bulb",
+            "cue": "30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Why computer calculation can be slightly off: 0.1 + 0.1 + 0.1 | computer facts in Hindi\n\nComputer 10 paise ko rupaye ke point mein likhe, toh zara sa farak aa sakta hai. Poore paise gino, toh 10 + 10 + 10 theek 30. Tum batao: 100 rupaye teen doston mein baantoge, toh bacha hua 1 paisa kiska?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#techinhindi #techfacts #factsinhindi #mathfacts #computer"
+}
