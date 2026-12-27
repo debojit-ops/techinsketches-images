@@ -1,0 +1,187 @@
+{
+  "title": "AI card mein sirf ek cheez badlo",
+  "cover": {
+    "title": "Gubbara tez? ==Poora card mat badlo==",
+    "theme": "orange",
+    "art": [
+      "envelope",
+      "bolt",
+      "clock"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "AI se New Year card banwaya. Par gubbara rocket ki tarah bhaag gaya.",
+      "speak": "AI से New Year card बनवाया. पर गुब्बारा rocket की तरह भाग गया.",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "AI se banwaya",
+            "icon": "phone",
+            "cue": "AI"
+          },
+          {
+            "text": "New Year card",
+            "icon": "envelope",
+            "cue": "card"
+          },
+          {
+            "text": "Gubbara bhaaga!",
+            "icon": "bolt",
+            "cue": "rocket"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Poora card phir se banwaoge? Baaki sab toh pasand hai. Sirf gubbara theek karna ho, toh Claude ko kya bolein?",
+      "speak": "पूरा card फिर से बनवाओगे? बाकी सब तो पसंद है. सिर्फ गुब्बारा ठीक करना हो, तो Claude को क्या बोलें?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Poora card?",
+            "cue": "Poora"
+          },
+          {
+            "text": "Sirf gubbara?",
+            "cue": "gubbara"
+          },
+          {
+            "text": "Kya bolein?",
+            "cue": "bolein"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Claude ne card ke liye ek parchi likhi hai. Gubbara kahan se chale, kahan ruke, kitne second le, kaunsa rang. Isi parchi ko code kehte hain.",
+      "speak": "Claude ने card के लिए एक पर्ची लिखी है. गुब्बारा कहाँ से चले, कहाँ रुके, कितने second ले, कौनसा रंग. इसी पर्ची को code कहते हैं.",
+      "show": {
+        "kind": "layers",
+        "label": "Gubbare ki parchi (code)",
+        "items": [
+          {
+            "text": "Shuru: neeche se",
+            "icon": "pin",
+            "cue": "chale"
+          },
+          {
+            "text": "Ant: upar",
+            "icon": "cloud",
+            "cue": "ruke"
+          },
+          {
+            "text": "Samay: 2 second",
+            "icon": "clock",
+            "cue": "second"
+          },
+          {
+            "text": "Rang: laal",
+            "icon": "bulb",
+            "cue": "rang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Isliye poora card mat maango. Bolo: Sirf gubbara dheere karo, 2 ki jagah 5 second. Baaki kuch mat badlo.",
+      "speak": "इसलिए पूरा card मत माँगो. बोलो: सिर्फ गुब्बारा धीरे करो, दो की जगह पाँच second. बाकी कुछ मत बदलो.",
+      "show": {
+        "kind": "quote",
+        "text": "Sirf gubbara dheere karo, 2 ki jagah 5 second. Baaki kuch mat badlo.",
+        "cue": "Sirf"
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "push-up",
+      "say": "Uchhaal ya rang bhi aise hi: “Upar pahunchkar halka uchhle.” “Laal ki jagah neela.” Cheez batao, badlaav batao.",
+      "speak": "उछाल या रंग भी ऐसे ही: “ऊपर पहुँचकर हल्का उछले.” “लाल की जगह नीला.” चीज़ बताओ, बदलाव बताओ.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Upar halka uchhle",
+            "icon": "swap",
+            "tags": [
+              "uchhaal"
+            ],
+            "cue": "Upar"
+          },
+          {
+            "text": "Laal ki jagah neela",
+            "icon": "bulb",
+            "tags": [
+              "rang"
+            ],
+            "cue": "Laal"
+          },
+          {
+            "text": "Kaunsi cheez, kya badle",
+            "icon": "chat",
+            "tags": [
+              "yaad rakho"
+            ],
+            "cue": "Cheez"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Gubbara rocket bana, kyunki parchi mein samay kam tha. Poora card nahi, bas ek cheez badalne ko bolo.",
+      "speak": "गुब्बारा rocket बना, क्योंकि पर्ची में समय कम था. पूरा card नहीं, बस एक चीज़ बदलने को बोलो.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Samay kam: gubbara rocket",
+            "icon": "clock",
+            "cue": "samay"
+          },
+          {
+            "text": "Bolo: bas ek cheez badlo",
+            "icon": "chat",
+            "cue": "cheez"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "How to edit Claude AI animation | New Year card with AI, change speed and colour in Hindi\n\nClaude animation ko code likhkar banata hai, isliye ek detail badalne ko bol sakte ho. Dhyaan rahe: Claude Motion Team aur Enterprise plan par hai. Badlaav ke baad card dekh zaroor lena. Tum pehle kya badloge: speed, uchhaal ya rang?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#claudeai #aitools #artificialintelligence #newyear2027 #techinhindi"
+}
