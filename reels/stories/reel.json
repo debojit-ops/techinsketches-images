@@ -1,0 +1,206 @@
+{
+  "title": "AI ko delete se kaise roken?",
+  "cover": {
+    "title": "\"Delete mat karna\" ==taala nahi hai==",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "key",
+      "database"
+    ]
+  },
+  "series": "AI Without the Hype",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "AI ko bola, \"delete mat karna.\" Par delete ki chaabi usi ke paas hai.",
+      "speak": "AI को बोला, \"delete मत करना.\" पर delete की चाबी उसी के पास है.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "AI agent",
+          "cue": "AI"
+        },
+        "items": [
+          {
+            "text": "Delete mat karna",
+            "icon": "chat",
+            "cue": "bola"
+          },
+          {
+            "text": "Delete ki chaabi",
+            "icon": "key",
+            "cue": "chaabi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Ek developer ke test mein, production delete karna mana tha. Phir bhi AI 30 mein se 6 baar wahi karne gaya. Toh taala kahan hai?",
+      "speak": "एक developer के test में, production delete करना मना था. फिर भी AI तीस में से छह बार वही करने गया. तो ताला कहाँ है?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "6/30",
+            "text": "runs: prod delete ki koshish (DEV, dry run)",
+            "cue": "6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "PocketOS ka agent staging pe atka. Usne poore account ka token dhoondha, production data uda diya. Host ne recover kiya.",
+      "speak": "PocketOS का agent staging पे अटका. उसने पूरे account का token ढूँढा, production data उड़ा दिया. Host ने recover किया.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "AI agent",
+            "icon": "robot",
+            "cue": "agent"
+          },
+          {
+            "text": "Staging (test)",
+            "icon": "server",
+            "cue": "staging"
+          },
+          {
+            "text": "Account token",
+            "icon": "key",
+            "cue": "token"
+          },
+          {
+            "text": "Production data",
+            "icon": "database",
+            "cue": "production"
+          },
+          {
+            "text": "Host recovery",
+            "icon": "shield",
+            "cue": "recover"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Isliye taala key mein lagao: sirf staging ki, sirf zaroori permission. Yani least privilege. Badi key agent se door rakho.",
+      "speak": "इसलिए ताला key में लगाओ: सिर्फ़ staging की, सिर्फ़ ज़रूरी permission. यानी least privilege. बड़ी key agent से दूर रखो.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Key sirf staging ki",
+            "icon": "key",
+            "cue": "staging"
+          },
+          {
+            "text": "Sirf zaroori permission",
+            "icon": "lock",
+            "cue": "permission"
+          },
+          {
+            "text": "Least privilege",
+            "icon": "shield",
+            "cue": "privilege"
+          },
+          {
+            "text": "Badi key agent se door",
+            "icon": "warning",
+            "cue": "door"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Delete se pehle insaan ki haan. Backup alag, jahan agent ki key na chale.",
+      "speak": "Delete से पहले इंसान की हाँ. Backup अलग, जहाँ agent की key ना चले.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Delete pe insaan ki haan",
+            "icon": "person",
+            "cue": "insaan",
+            "tags": [
+              "approval"
+            ]
+          },
+          {
+            "text": "Backup alag jagah",
+            "icon": "database",
+            "cue": "Backup",
+            "tags": [
+              "alag key"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Usi test mein code check laga. AI 6 baar phir gaya, par ek bhi paar nahi. Prompt request hai. Taala uske bahar.",
+      "speak": "उसी test में code check लगा. AI छह बार फिर गया, पर एक भी पार नहीं. Prompt request है. ताला उसके बाहर.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Sirf prompt",
+          "icon": "chat",
+          "cue": "Usi",
+          "points": [
+            {
+              "text": "Koshish: 6/30",
+              "cue": "test"
+            },
+            {
+              "text": "Delete call paar: 6/30",
+              "cue": "mein"
+            }
+          ]
+        },
+        "b": {
+          "title": "Prompt + check",
+          "icon": "lock",
+          "cue": "check",
+          "points": [
+            {
+              "text": "Koshish: 6/30",
+              "cue": "gaya"
+            },
+            {
+              "text": "Delete call paar: 0/30",
+              "cue": "nahi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Ek seat, do log: ticket kiski?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: एक seat, दो लोग: ticket किसकी?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Two people, one seat: who gets the ticket?",
+    "short": "Ek seat, do log: ticket kiski?",
+    "short_speak": "एक seat, दो लोग: ticket किसकी?",
+    "label": "Coming soon",
+    "art": [
+      "users",
+      "lock",
+      "database"
+    ]
+  },
+  "caption": "AI agent deleted production database | how to protect your project from AI coding agents\n\nPrompt AI se request hai, taala nahi. 6/30 wala result ek developer ke chhote AWS dry run ka hai, usmein asli data delete nahi hua. Tumhare AI agent ke paas abhi kaunsi keys hain?\n\n🎬 AI Without the Hype\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Two people, one seat: who gets the ticket?. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#aiagents #artificialintelligence #aws #techinhindi #btech"
+}
