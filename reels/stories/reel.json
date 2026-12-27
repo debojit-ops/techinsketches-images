@@ -1,0 +1,186 @@
+{
+  "title": "Purana i7 ya 2022 ka i5?",
+  "cover": {
+    "title": "2016 ka i7, 2022 ka i5: ==kaun tez?==",
+    "theme": "orange",
+    "art": [
+      "laptop",
+      "chip"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Purane laptop pe i7 ka sticker. Par 2022 ka i5 use hara sakta hai.",
+      "speak": "पुराने laptop पे i-seven का sticker. पर 2022 का i-five उसे हरा सकता है.",
+      "show": {
+        "kind": "big",
+        "icon": "laptop",
+        "label": "2016 ka i7 vs 2022 ka i5",
+        "text": "2016 ka i7 vs 2022 ka i5",
+        "cue": "laptop"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Sirf i7 poori baat nahi batata. Poora naam zyada batata hai: chip kitni nayi, aur aksar kis kaam ki. Par padhein kaise?",
+      "speak": "सिर्फ़ i-seven पूरी बात नहीं बताता. पूरा नाम ज़्यादा बताता है: chip कितनी नई, और अक्सर किस काम की. पर पढ़ें कैसे?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "i5 ya i7?",
+            "cue": "i7"
+          },
+          {
+            "text": "Kitni nayi?",
+            "cue": "nayi"
+          },
+          {
+            "text": "Kis kaam ki?",
+            "cue": "kaam"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Dash ke baad peedhi hai, yaani generation, ek ya do ank mein. Purane mein 7, 2022 ke i5 mein 12.",
+      "speak": "Dash के बाद पीढ़ी है, यानी generation, एक या दो अंक में. पुराने में सात, 2022 के i-five में बारह.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "i7-7500U",
+          "icon": "clock",
+          "cue": "Purane",
+          "points": [
+            {
+              "text": "7 = 7th generation",
+              "cue": "7"
+            },
+            {
+              "text": "2016 mein aaya",
+              "cue": "7"
+            }
+          ]
+        },
+        "b": {
+          "title": "i5-1235U",
+          "icon": "chip",
+          "cue": "i5",
+          "points": [
+            {
+              "text": "12 = 12th generation",
+              "cue": "12"
+            },
+            {
+              "text": "2022 mein aaya",
+              "cue": "12"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Aakhir mein aksar letter: U matlab bijli ki bachat, H matlab zyada taakat. Par dono U hain. Tez kaun?",
+      "speak": "आख़िर में अक्सर letter: U मतलब बिजली की बचत, H मतलब ज़्यादा ताक़त. पर दोनों U हैं. तेज़ कौन?",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "U = bijli ki bachat",
+            "icon": "battery",
+            "cue": "bijli",
+            "tags": [
+              "i7-7500U",
+              "i5-1235U"
+            ]
+          },
+          {
+            "text": "H = zyada taakat",
+            "icon": "bolt",
+            "cue": "H"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "push-up",
+      "say": "PassMark speed test mein purane i7 se 2022 ke i5 ka score teen guna se zyada. Par yeh ek test hai.",
+      "speak": "PassMark speed test में पुराने i-seven से 2022 के i-five का score तीन गुना से ज़्यादा. पर यह एक test है.",
+      "show": {
+        "kind": "count",
+        "label": "PassMark CPU Mark, 27 Dec 2026",
+        "items": [
+          {
+            "value": "3,638",
+            "text": "i7-7500U, 2016 ka",
+            "cue": "i7"
+          },
+          {
+            "value": "12,378",
+            "text": "i5-1235U, 2022 ka",
+            "cue": "score"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Isliye sticker pe mat ruko. i7 level hai, peedhi dash ke baad, aur kaam aksar aakhri letter mein.",
+      "speak": "इसलिए sticker पे मत रुको. i-seven level है, पीढ़ी dash के बाद, और काम अक्सर आख़िरी letter में.",
+      "show": {
+        "kind": "layers",
+        "label": "i7-7500U",
+        "items": [
+          {
+            "text": "i7 = level",
+            "icon": "chip",
+            "cue": "level"
+          },
+          {
+            "text": "7 = generation",
+            "icon": "clock",
+            "cue": "peedhi"
+          },
+          {
+            "text": "U = bijli ki bachat",
+            "icon": "battery",
+            "cue": "letter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "i5 vs i7 laptop which is better | how to check Intel processor generation before buying a laptop\n\nLaptop lene se pehle chip ka poora naam padho, aur RAM, storage, cooling, graphics bhi dekho. Yeh tareeka Intel ke i3, i5, i7, i9 naamon ka hai; Core Ultra ke naam alag hain. Tumhare laptop mein dash ke baad kya likha hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#laptop #laptopbuyingguide #intel #techtips #techinhindi"
+}
