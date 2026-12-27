@@ -1,0 +1,198 @@
+{
+  "title": "Ek message, 10 style try karo",
+  "cover": {
+    "title": "Ek message, ==10 style== mein maango?",
+    "theme": "purple",
+    "art": [
+      "chat",
+      "swap",
+      "browser"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Wahi New Year message. Bas style badlo, das style mein animation maango.",
+      "speak": "वही New Year message. बस style बदलो, दस style में animation माँगो.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "New Year message",
+            "icon": "chat",
+            "cue": "message"
+          },
+          {
+            "text": "Style badlo",
+            "icon": "swap",
+            "cue": "style"
+          },
+          {
+            "text": "Animation maango",
+            "icon": "browser",
+            "cue": "animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Claude ki company ne likha hai: style na batao, toh AI aksar aam sa design deta hai. Toh batana kya hai?",
+      "speak": "Claude की company ने लिखा है: style ना बताओ, तो AI अक्सर आम सा design देता है. तो बताना क्या है?",
+      "show": {
+        "kind": "big",
+        "icon": "page",
+        "label": "Style nahi bataya? Aam sa design",
+        "text": "Style nahi bataya? Aam sa design",
+        "cue": "style"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Par poori line mat badlo. Message har baar wahi likho. Sirf style ka shabd badlo.",
+      "speak": "पर पूरी line मत बदलो. Message हर बार वही लिखो. सिर्फ़ style का शब्द बदलो.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Message",
+          "icon": "lock",
+          "cue": "Message",
+          "points": [
+            {
+              "text": "Happy New Year 2027",
+              "cue": "wahi"
+            },
+            {
+              "text": "Har baar wahi likho",
+              "cue": "likho"
+            }
+          ]
+        },
+        "b": {
+          "title": "Style",
+          "icon": "swap",
+          "cue": "style",
+          "points": [
+            {
+              "text": "Jaise: rangoli",
+              "cue": "style"
+            },
+            {
+              "text": "Line mein yeh shabd badlo",
+              "cue": "shabd"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Claude mein likho: “Happy New Year 2027” ka animated web page banao. Style: rangoli. Na bane toh Settings, phir Capabilities mein file creation on karo.",
+      "speak": "Claude में लिखो: “Happy New Year 2027” का animated web page बनाओ. Style: रंगोली. ना बने तो Settings, फिर Capabilities में file creation on करो.",
+      "show": {
+        "kind": "quote",
+        "text": "“Happy New Year 2027” ka animated web page banao. Style: rangoli.",
+        "cue": "likho"
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "push-up",
+      "say": "Ab rangoli ki jagah likho paper-cut, watercolour, chalkboard, neon, pixel game, comic, mehndi, kathputli, truck art. Rangoli milakar das. Kaunsa kaisa banega, khud dekh lo.",
+      "speak": "अब रंगोली की जगह लिखो paper-cut, watercolour, chalkboard, neon, pixel game, comic, मेहंदी, कठपुतली, truck art. रंगोली मिलाकर दस. कौनसा कैसा बनेगा, खुद देख लो.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Kaagaz aur rang",
+            "icon": "page",
+            "cue": "paper-cut",
+            "tags": [
+              "paper-cut",
+              "watercolour",
+              "chalkboard"
+            ]
+          },
+          {
+            "text": "Chamak aur game",
+            "icon": "bolt",
+            "cue": "neon",
+            "tags": [
+              "neon",
+              "pixel game",
+              "comic"
+            ]
+          },
+          {
+            "text": "Desi andaaz",
+            "icon": "house",
+            "cue": "mehndi",
+            "tags": [
+              "mehndi",
+              "kathputli",
+              "truck art"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Ek hi message rakho, dukaan ka offer ho ya family ki badhai. Bas style ka shabd badlo.",
+      "speak": "एक ही message रखो, दुकान का offer हो या family की बधाई. बस style का शब्द बदलो.",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Ek hi message",
+          "cue": "message"
+        },
+        "items": [
+          {
+            "text": "Dukaan ka offer",
+            "icon": "coin",
+            "cue": "dukaan"
+          },
+          {
+            "text": "Family ki badhai",
+            "icon": "users",
+            "cue": "family"
+          },
+          {
+            "text": "Style ka shabd",
+            "icon": "swap",
+            "cue": "style"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Happy New Year 2027 animated card with AI | New Year wishes prompt for family and shop\n\nPage na bane toh Settings > Capabilities mein “Cloud code execution and file creation” on karo. Free plan mein usage limit hai. Bhejne se pehle spelling check kar lo. Tum pehle kaunsa style try karoge: rangoli, neon ya truck art?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#happynewyear #newyear2027 #newyearwishes #aitools #claudeai"
+}
