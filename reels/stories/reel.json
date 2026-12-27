@@ -1,0 +1,218 @@
+{
+  "title": "Password nahi, phir bhi login?",
+  "cover": {
+    "title": "Password nahi diya. ==Login== phir bhi gaya?",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "key",
+      "phone"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Yeh AI tool password nahi maangta. Phir bhi Instagram padh leta hai.",
+      "speak": "यह AI tool password नहीं माँगता। फिर भी Instagram पढ़ लेता है।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "AI tool",
+          "cue": "tool"
+        },
+        "items": [
+          {
+            "text": "Password? Nahi",
+            "icon": "lock",
+            "cue": "password"
+          },
+          {
+            "text": "Instagram",
+            "icon": "phone",
+            "cue": "Instagram"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Agent Reach kehta hai, sirf padhega: na like, na post. Par us login se aur kya ho sakta hai?",
+      "speak": "Agent Reach कहता है, सिर्फ़ पढ़ेगा: ना like, ना post. पर उस login से और क्या हो सकता है?",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Vaada: sirf padhna",
+            "icon": "eye",
+            "tags": [
+              "na like",
+              "na post"
+            ],
+            "cue": "padhega"
+          },
+          {
+            "text": "Login se aur kya?",
+            "icon": "key",
+            "tags": [
+              "Instagram"
+            ],
+            "cue": "login"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "slide",
+      "say": "Woh tumhare Chrome se Instagram ka logged-in session copy karta hai. Yaani bina password andar. Kehta hai, copy computer pe hi rehti hai.",
+      "speak": "वो तुम्हारे Chrome से Instagram का logged-in session copy करता है। यानी बिना password अंदर। कहता है, copy computer पे ही रहती है।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tumhara Chrome",
+            "icon": "browser",
+            "cue": "Chrome"
+          },
+          {
+            "text": "Session ki copy",
+            "icon": "card",
+            "cue": "session"
+          },
+          {
+            "text": "Tumhara computer",
+            "icon": "laptop",
+            "cue": "computer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Par yahi session chor ke haath lage, toh woh tum bankar ghus sakta hai, OWASP ki security guide ke mutabik.",
+      "speak": "पर यही session चोर के हाथ लगे, तो वो तुम बनकर घुस सकता है, OWASP की security guide के मुताबिक।",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Tumhara Chrome",
+            "icon": "browser",
+            "cue": "session"
+          },
+          {
+            "text": "Session ki copy",
+            "icon": "card",
+            "cue": "session"
+          },
+          {
+            "text": "Tumhara computer",
+            "icon": "laptop",
+            "cue": "session"
+          },
+          {
+            "text": "Chor ko mile toh",
+            "icon": "warning",
+            "cue": "chor"
+          },
+          {
+            "text": "Tum bankar andar",
+            "icon": "ghost",
+            "cue": "bankar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Instagram chetaata hai: likes dene wale apps ko username-password doge, toh poora access mil sakta hai. De diya? Password badlo.",
+      "speak": "Instagram चेताता है: likes देने वाले apps को username-password दोगे, तो पूरा access मिल सकता है। दे दिया? Password बदलो।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Likes wale app ko password diya",
+            "icon": "key",
+            "cue": "username-password"
+          },
+          {
+            "text": "Poora access mil sakta hai",
+            "icon": "warning",
+            "cue": "access"
+          },
+          {
+            "text": "De diya? Password badlo",
+            "icon": "swap",
+            "cue": "badlo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "wipe",
+      "say": "Isliye main account nahi, alag account. Agent Reach khud yahi kehta hai. “Sirf padhunga” vaada hai, login ki hadd nahi.",
+      "speak": "इसलिए main account नहीं, अलग account. Agent Reach ख़ुद यही कहता है। “सिर्फ़ पढ़ूँगा” वादा है, login की हद नहीं।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Main account",
+          "icon": "lock",
+          "cue": "main",
+          "points": [
+            {
+              "text": "AI tool se door rakho",
+              "cue": "nahi"
+            },
+            {
+              "text": "Vaada login ki hadd nahi",
+              "cue": "hadd"
+            }
+          ]
+        },
+        "b": {
+          "title": "Alag account",
+          "icon": "person",
+          "cue": "alag",
+          "points": [
+            {
+              "text": "Tool ki apni salah",
+              "cue": "khud"
+            },
+            {
+              "text": "“Sirf padhunga”: vaada",
+              "cue": "vaada"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Is it safe to give Instagram login to AI tools, apps or extensions | Instagram account safety\n\nAgent Reach password nahi maangta, Chrome se logged-in session copy karta hai. Alag account ki salah woh khud deta hai. Tumne kabhi kisi app ko apna Instagram login diya hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#instagram #ai #cybersecurity #onlinesafety #instagramtips"
+}
