@@ -1,0 +1,173 @@
+{
+  "title": "Fake CAPTCHA kaise pehchane?",
+  "cover": {
+    "title": "“I'm not a robot” ya ==virus ka jaal?==",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "warning"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "“I'm not a robot” matlab safe site? Galat. Yeh tumse virus chalwa sakta hai.",
+      "speak": "“I'm not a robot” मतलब safe site? गलत। यह तुमसे virus चलवा सकता है।",
+      "show": {
+        "kind": "big",
+        "icon": "robot",
+        "label": "I'm not a robot = safe?",
+        "cue": "robot"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Microsoft ne 2025 mein bataya: aise jaal roz hazaaron devices ko target karte hain. Nakli pakadne ka rule kya hai?",
+      "speak": "Microsoft ने 2025 में बताया: ऐसे जाल रोज़ हज़ारों devices को target करते हैं। नकली पकड़ने का rule क्या है?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "1000s",
+            "text": "devices roz target: Microsoft, Aug 2025",
+            "cue": "hazaaron"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Tumne nakli box pe click kiya. Page ne chupke se ek command tumhare clipboard mein copy kar di.",
+      "speak": "तुमने नकली box पे click किया। Page ने चुपके से एक command तुम्हारे clipboard में copy कर दी।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "Tumne"
+          },
+          {
+            "text": "Nakli box",
+            "icon": "robot",
+            "cue": "box"
+          },
+          {
+            "text": "Clipboard",
+            "icon": "page",
+            "cue": "clipboard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Phir page bolta hai: Win+R, Ctrl+V. Run box mein “I'm not a robot” dikh sakta hai, asli command nahi. Enter, aur virus andar.",
+      "speak": "फिर page बोलता है: Win+R, Ctrl+V. Run box में “I'm not a robot” दिख सकता है, असली command नहीं। Enter, और virus अंदर।",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Tum",
+            "icon": "person",
+            "cue": "Phir"
+          },
+          {
+            "text": "Nakli box",
+            "icon": "robot",
+            "cue": "Phir"
+          },
+          {
+            "text": "Clipboard",
+            "icon": "page",
+            "cue": "Phir"
+          },
+          {
+            "text": "Run box",
+            "icon": "laptop",
+            "cue": "Run"
+          },
+          {
+            "text": "Virus",
+            "icon": "warning",
+            "cue": "virus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isse ClickFix kehte hain. Ab kuch attackers Terminal bhi khulwate hain. Rule ek hi: asli CAPTCHA kabhi Win+R ya Terminal mein command paste nahi karwata.",
+      "speak": "इसे ClickFix कहते हैं। अब कुछ attackers Terminal भी खुलवाते हैं। Rule एक ही: असली CAPTCHA कभी Win+R या Terminal में command paste नहीं करवाता।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Nakli CAPTCHA",
+          "icon": "warning",
+          "cue": "ClickFix",
+          "points": [
+            {
+              "text": "Win+R ya Terminal kholo",
+              "cue": "attackers"
+            },
+            {
+              "text": "Ctrl+V, phir Enter",
+              "cue": "khulwate"
+            }
+          ]
+        },
+        "b": {
+          "title": "Asli CAPTCHA",
+          "icon": "shield",
+          "cue": "CAPTCHA",
+          "points": [
+            {
+              "text": "Win+R? Kabhi nahi",
+              "cue": "Win+R"
+            },
+            {
+              "text": "Command paste? Kabhi nahi",
+              "cue": "paste"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Box dekhkar bharosa mat karo, uski maang dekho. Win+R bola? Tab band karo.",
+      "speak": "Box देखकर भरोसा मत करो, उसकी माँग देखो। Win+R बोला? Tab बंद करो।",
+      "show": {
+        "kind": "quote",
+        "text": "CAPTCHA ne Win+R bola? Tab band karo.",
+        "cue": "Win+R"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Apps band karna battery nahi bachata. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Apps बंद करना battery नहीं बचाता. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Swiping apps away doesn't save your battery",
+    "short": "Apps band karna battery nahi bachata",
+    "short_speak": "Apps बंद करना battery नहीं बचाता",
+    "label": "Coming soon",
+    "art": [
+      "phone",
+      "battery-low",
+      "gear"
+    ]
+  },
+  "caption": "Fake CAPTCHA virus scam explained in Hindi | ClickFix attack, I'm not a robot, Win+R\n\nAsli CAPTCHA kabhi Win+R ya Terminal mein command paste nahi karwata. Aisa bole, toh tab band karo. Yeh Reel us dost ko bhejo jo har popup pe click karta hai. Tumne kabhi aisa nakli box dekha hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Swiping apps away doesn't save your battery. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#cybersecurity #captcha #cybersecurityawareness #techinhindi #windows"
+}
