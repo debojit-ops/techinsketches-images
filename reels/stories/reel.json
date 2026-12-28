@@ -1,0 +1,182 @@
+{
+  "title": "Video call pe arrest? Call kaato",
+  "cover": {
+    "title": "Video call pe ==“arrest”==? Darwaza yeh hai",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "lock",
+      "key"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "jail",
+      "beat": "problem",
+      "say": "Video call pe “arrest” ho gaye? Is jail ka darwaza ek laal button hai.",
+      "speak": "Video call पे “arrest” हो गए? इस जेल का दरवाज़ा एक लाल button है.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Video call",
+            "icon": "phone",
+            "cue": "Video"
+          },
+          {
+            "text": "“Arrest”",
+            "icon": "lock",
+            "cue": "arrest"
+          },
+          {
+            "text": "Laal button",
+            "icon": "key",
+            "cue": "button"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sawaal",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Saamne vardi hai. Darr asli hai. Par police asli hai ya nahi, kaise pehchanoge? Phir karoge kya?",
+      "speak": "सामने वर्दी है. डर असली है. पर police असली है या नहीं, कैसे पहचानोगे? फिर करोगे क्या?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Vardi",
+            "cue": "vardi"
+          },
+          {
+            "text": "Darr",
+            "cue": "Darr"
+          },
+          {
+            "text": "Asli police?",
+            "cue": "police"
+          },
+          {
+            "text": "Kya karun?",
+            "cue": "karoge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kanoon",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Par IT ministry ke mutabik CBI, police, customs, ED ya judge video call pe arrest nahi karte. Kanoon mein “digital arrest” hai hi nahi.",
+      "speak": "पर IT ministry के मुताबिक CBI, police, customs, ED या judge video call पे arrest नहीं करते. कानून में “digital arrest” है ही नहीं.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "CBI, police, customs",
+            "icon": "shield",
+            "tags": [
+              "Call pe nahi"
+            ],
+            "cue": "CBI"
+          },
+          {
+            "text": "ED, judge",
+            "icon": "users",
+            "tags": [
+              "Call pe nahi"
+            ],
+            "cue": "ED"
+          },
+          {
+            "text": "“Digital arrest”",
+            "icon": "page",
+            "tags": [
+              "Kanoon: nahi"
+            ],
+            "cue": "Kanoon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kadam",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Isliye paisa ya OTP mat do. Call kaato. Ghar mein batao. Screenshot, number aur payment details rakho. Paisa gaya? Turant 1930 pe call karo.",
+      "speak": "इसलिए पैसा या OTP मत दो. Call काटो. घर में बताओ. Screenshot, number और payment details रखो. पैसा गया? तुरंत one-nine-three-zero पे call करो.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Call kaato",
+            "icon": "phone",
+            "cue": "kaato"
+          },
+          {
+            "text": "Ghar mein batao",
+            "icon": "house",
+            "cue": "Ghar"
+          },
+          {
+            "text": "Screenshot, number, payment rakho",
+            "icon": "folder",
+            "cue": "Screenshot"
+          },
+          {
+            "text": "Paisa gaya? Turant 1930",
+            "icon": "clock",
+            "cue": "1930"
+          }
+        ]
+      }
+    },
+    {
+      "id": "darwaza",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Jo jail phone mein ho, uska darwaza laal button hai. Dabao, aur gharwalon ko bulao.",
+      "speak": "जो जेल phone में हो, उसका दरवाज़ा लाल button है. दबाओ, और घरवालों को बुलाओ.",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Phone ki jail",
+            "icon": "phone",
+            "cue": "phone"
+          },
+          {
+            "text": "Laal button",
+            "icon": "key",
+            "cue": "button"
+          },
+          {
+            "text": "Gharwale",
+            "icon": "users",
+            "cue": "gharwalon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Digital arrest scam kya hai | fake police video call aaye to kya kare | 1930 cyber helpline\n\nIT ministry ke mutabik “digital arrest” kanoon mein hai hi nahi. Aisi call aaye toh kaato, ghar mein batao. Paisa gaya ho toh turant 1930 pe call karo. Tumhare ghar mein yeh baat sabse pehle kise batani chahiye?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#digitalarrest #cybercrime #scamalert #cybersecurity #onlinefraud"
+}
