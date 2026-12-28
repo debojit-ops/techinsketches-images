@@ -1,0 +1,176 @@
+{
+  "title": "Account kiraye pe? Jail ka risk",
+  "cover": {
+    "title": "Account kiraye pe diya? ==Jail== ka risk",
+    "theme": "orange",
+    "art": [
+      "card",
+      "coin",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "“Account mera, paisa kisi aur ka. Main toh safe.” Galat.",
+      "speak": "“Account मेरा, पैसा किसी और का। मैं तो safe।” गलत।",
+      "show": {
+        "kind": "big",
+        "icon": "card",
+        "label": "Main toh safe?",
+        "cue": "Account"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Chat pe offer: paisa account mein lo, aage bhejo, commission rakho. Khatra kahan hai, aur jawab kya dein?",
+      "speak": "Chat पे offer: पैसा account में लो, आगे भेजो, commission रखो। खतरा कहाँ है, और जवाब क्या दें?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Paisa lo",
+            "cue": "paisa",
+            "icon": "coin"
+          },
+          {
+            "text": "Aage bhejo",
+            "cue": "bhejo",
+            "icon": "swap"
+          },
+          {
+            "text": "Commission lo",
+            "cue": "commission",
+            "icon": "chat"
+          },
+          {
+            "text": "Khatra kahan?",
+            "cue": "Khatra",
+            "icon": "warning"
+          }
+        ]
+      },
+      "turn": "cut"
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Par woh paisa kisi ki thagi ka ho sakta hai. Tumhare account se ghumakar thag uska asli source chhupate hain.",
+      "speak": "पर वो पैसा किसी की ठगी का हो सकता है। तुम्हारे account से घुमाकर ठग उसका असली source छुपाते हैं।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Thagi ka paisa",
+            "cue": "thagi",
+            "icon": "coin"
+          },
+          {
+            "text": "Tumhara account",
+            "cue": "account",
+            "icon": "card"
+          },
+          {
+            "text": "Thag",
+            "cue": "thag",
+            "icon": "ghost"
+          }
+        ]
+      },
+      "turn": "zoom-through"
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Isliye jaanch tum tak aa sakti hai, chahe kuch pata na ho. RBI ki warning: account freeze, serious cases mein jail bhi.",
+      "speak": "इसलिए जाँच तुम तक आ सकती है, चाहे कुछ पता न हो। RBI की warning: account freeze, serious cases में jail भी।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Account freeze",
+            "cue": "freeze",
+            "icon": "lock",
+            "tags": [
+              "ho sakta hai"
+            ]
+          },
+          {
+            "text": "Jail",
+            "cue": "jail",
+            "icon": "warning",
+            "tags": [
+              "serious case"
+            ]
+          }
+        ]
+      },
+      "turn": "cut"
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Aise account wale ko “money mule” kehte hain. Seedha jawab do: “Mera account kisi aur ke paise ke liye nahi.”",
+      "speak": "ऐसे account वाले को “money mule” कहते हैं। सीधा जवाब दो: “मेरा account किसी और के पैसे के लिए नहीं।”",
+      "show": {
+        "kind": "quote",
+        "text": "Mera account kisi aur ke paise ke liye nahi.",
+        "cue": "Mera"
+      },
+      "turn": "page-turn"
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Phir bank ko batao, aur 1930 ya cybercrime.gov.in pe report karo. Paisa kisi ka bhi ho, account pe naam tumhara hai.",
+      "speak": "फिर bank को बताओ, और वन-नाइन-थ्री-ज़ीरो या cybercrime.gov.in पे report करो। पैसा किसी का भी हो, account पे नाम तुम्हारा है।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Apne bank ko batao",
+            "cue": "bank",
+            "icon": "house"
+          },
+          {
+            "text": "1930 pe call karo",
+            "cue": "1930",
+            "icon": "phone"
+          },
+          {
+            "text": "Ya cybercrime.gov.in pe report",
+            "cue": "cybercrime.gov.in",
+            "icon": "globe"
+          },
+          {
+            "text": "Account pe naam tumhara hai",
+            "cue": "naam",
+            "icon": "person"
+          }
+        ]
+      },
+      "turn": "cut"
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Bank account rent par dena safe hai? | money mule fraud, account freeze, 1930 cyber helpline\n\nCommission ke badle account maange, toh mana karo. Yeh Reel family group mein bhejo. Kya tumhe ya ghar mein kisi ko aisa offer aaya hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#moneymule #cybercrime #onlinefraud #scamalert #rbi"
+}
