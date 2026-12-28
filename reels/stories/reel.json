@@ -1,0 +1,187 @@
+{
+  "title": "Battery ke liye swipe zaroori?",
+  "cover": {
+    "title": "Battery ke liye ==swipe== zaroori?",
+    "theme": "green",
+    "art": [
+      "phone",
+      "battery-low"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Battery ke liye Android apps swipe karke band karna? Google ke mutabik zaroori nahi.",
+      "speak": "Battery के लिए Android apps swipe करके बंद करना? Google के मुताबिक ज़रूरी नहीं।",
+      "show": {
+        "kind": "big",
+        "icon": "battery-low",
+        "label": "Battery ke liye swipe zaroori nahi",
+        "cue": "Battery"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Google kehta hai, Android battery khud sambhalta hai. Toh recents mein padi app kar kya rahi hai?",
+      "speak": "Google कहता है, Android battery खुद संभालता है। तो recents में पड़ी app कर क्या रही है?",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Android",
+          "cue": "Android"
+        },
+        "items": [
+          {
+            "text": "Battery",
+            "icon": "battery",
+            "cue": "battery"
+          },
+          {
+            "text": "Recents ki app?",
+            "icon": "search",
+            "cue": "recents"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Tumne game chhoda, chat kholi. Game aksar cached ho jaata hai: RAM mein rakha, taaki jaldi khule.",
+      "speak": "तुमने game छोड़ा, chat खोली। Game अक्सर cached हो जाता है: RAM में रखा, ताकि जल्दी खुले।",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Game chhoda",
+            "icon": "phone",
+            "cue": "chhoda"
+          },
+          {
+            "text": "Cached: RAM mein",
+            "icon": "chip",
+            "cue": "cached"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Android docs ke mutabik, version 11 ya naye mein cached app freeze ho sakti hai: RAM mein, par CPU pe kaam band.",
+      "speak": "Android docs के मुताबिक, version eleven या नए में cached app freeze हो सकती है: RAM में, पर CPU पे काम बंद।",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Game chhoda",
+            "icon": "phone",
+            "cue": "Android"
+          },
+          {
+            "text": "Cached: RAM mein",
+            "icon": "chip",
+            "cue": "cached"
+          },
+          {
+            "text": "Freeze (11+)",
+            "icon": "lock",
+            "cue": "freeze"
+          },
+          {
+            "text": "CPU kaam band",
+            "icon": "bolt",
+            "cue": "CPU"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Agar swipe se process khatam hua, app agli baar zero se shuru hogi. Yeh cold start hai, jismein phone zyada kaam karta hai.",
+      "speak": "अगर swipe से process खत्म हुआ, app अगली बार zero से शुरू होगी। यह cold start है, जिसमें phone ज़्यादा काम करता है।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Agar swipe se process khatam ho",
+            "icon": "warning",
+            "cue": "process"
+          },
+          {
+            "text": "Agli baar zero se shuru",
+            "icon": "phone",
+            "cue": "zero"
+          },
+          {
+            "text": "Cold start: zyada kaam",
+            "icon": "gear",
+            "cue": "cold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Swipe kab? Jab app hang ho jaaye. Background mein kaam karti app alag baat hai. Baaki recents kachra nahi, shortcut hai.",
+      "speak": "Swipe कब? जब app hang हो जाए। Background में काम करती app अलग बात है। बाकी recents कचरा नहीं, shortcut है।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "App hang hui",
+          "icon": "warning",
+          "cue": "hang",
+          "points": [
+            {
+              "text": "Jawab nahi de rahi",
+              "cue": "hang"
+            },
+            {
+              "text": "Swipe karo, phir kholo",
+              "cue": "jaaye"
+            }
+          ]
+        },
+        "b": {
+          "title": "App theek hai",
+          "icon": "phone",
+          "cue": "Baaki",
+          "points": [
+            {
+              "text": "Rehne do",
+              "cue": "recents"
+            },
+            {
+              "text": "Recents shortcut hai",
+              "cue": "shortcut"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: AI detector ka score proof nahi. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: AI detector का score proof नहीं. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "AI detector flagged your work? It's not proof",
+    "short": "AI detector ka score proof nahi",
+    "short_speak": "AI detector का score proof नहीं",
+    "label": "Coming soon",
+    "art": [
+      "robot",
+      "page",
+      "warning"
+    ]
+  },
+  "caption": "Does closing background apps save battery on Android | recent apps myth explained\n\nBattery ke liye recents saaf karna zaroori nahi. Google ke mutabik Android battery khud sambhalta hai. Tum din mein kitni baar recents clear karte ho?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: AI detector flagged your work? It's not proof. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#batterysaver #androidtips #android #techinhindi #btech"
+}
