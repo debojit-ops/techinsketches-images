@@ -1,0 +1,210 @@
+{
+  "title": "Stock tips group: asli ya farzi?",
+  "cover": {
+    "title": "Trading app ka paisa ==asli hai?==",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "chart",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Stock tips group ki app mein dikhta paisa, shayad kahin laga hi nahi.",
+      "speak": "Stock tips group की app में दिखता पैसा, शायद कहीं लगा ही नहीं.",
+      "show": {
+        "kind": "big",
+        "icon": "phone",
+        "label": "App mein paisa: asli ya farzi?",
+        "cue": "app"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Free tips milti hain, firm ka naam asli lagta hai. Paisa bhejne se pehle kaunse do check karoge?",
+      "speak": "Free tips मिलती हैं, firm का नाम असली लगता है. पैसा भेजने से पहले कौनसे दो check करोगे?",
+      "turn": "slide",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Free tips",
+            "cue": "tips"
+          },
+          {
+            "text": "Asli naam?",
+            "cue": "naam"
+          },
+          {
+            "text": "Paisa bhejun?",
+            "cue": "Paisa"
+          },
+          {
+            "text": "2 check",
+            "cue": "check"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Share market regulator SEBI ke mutabik, thag registered firm bankar group chalate hain. App investment dikhati hai, paisa unregistered account mein jaata hai.",
+      "speak": "Share market regulator SEBI के मुताबिक, ठग registered firm बनकर group चलाते हैं. App investment दिखाती है, पैसा unregistered account में जाता है.",
+      "turn": "wipe",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "App mein",
+          "icon": "phone",
+          "cue": "App",
+          "points": [
+            {
+              "text": "Investment dikhti hai",
+              "cue": "investment"
+            },
+            {
+              "text": "Par woh farzi hai",
+              "cue": "dikhati"
+            }
+          ]
+        },
+        "b": {
+          "title": "Asal mein",
+          "icon": "warning",
+          "cue": "paisa",
+          "points": [
+            {
+              "text": "Firm registered nahi",
+              "cue": "unregistered"
+            },
+            {
+              "text": "Paisa uske account mein",
+              "cue": "account"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Nishaan: anjaan invite, pakka return, videshi number wala admin. Par SEBI letterhead bhi nakli ho sakta hai.",
+      "speak": "निशान: अनजान invite, पक्का return, विदेशी number वाला admin. पर SEBI letterhead भी नकली हो सकता है.",
+      "turn": "cut",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Khatre ke nishaan",
+          "cue": "Nishaan"
+        },
+        "items": [
+          {
+            "text": "Anjaan invite",
+            "icon": "envelope",
+            "cue": "invite"
+          },
+          {
+            "text": "Pakka return",
+            "icon": "coin",
+            "cue": "return"
+          },
+          {
+            "text": "Videshi number",
+            "icon": "globe",
+            "cue": "number"
+          },
+          {
+            "text": "Nakli letterhead",
+            "icon": "page",
+            "cue": "letterhead"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye SEBI ki website par firm ka registration dekho. Phir SEBI Check mein UPI ID ya bank account. Confirm na ho, paisa mat bhejo.",
+      "speak": "इसलिए SEBI की website पर firm का registration देखो. फिर SEBI Check में UPI ID या bank account. Confirm ना हो, पैसा मत भेजो.",
+      "turn": "slide",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "SEBI website: firm registered hai?",
+            "icon": "search",
+            "cue": "registration"
+          },
+          {
+            "text": "SEBI Check: UPI ID ya account",
+            "icon": "shield",
+            "cue": "Check"
+          },
+          {
+            "text": "Confirm na ho, paisa mat bhejo",
+            "icon": "warning",
+            "cue": "Confirm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Paisa ja chuka? 1930 par call karo. Naam koi bhi chura sakta hai. Balance nahi, unka account check karo.",
+      "speak": "पैसा जा चुका? one-nine-three-zero पर call करो. नाम कोई भी चुरा सकता है. Balance नहीं, उनका account check करो.",
+      "turn": "cut",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Paisa gaya? 1930 call",
+            "icon": "phone",
+            "tags": [
+              "Cyber fraud",
+              "Helpline"
+            ],
+            "cue": "1930"
+          },
+          {
+            "text": "Naam chura sakte hain",
+            "icon": "ghost",
+            "cue": "Naam"
+          },
+          {
+            "text": "Unka account check karo",
+            "icon": "shield",
+            "tags": [
+              "SEBI Check"
+            ],
+            "cue": "account"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Fake stock market WhatsApp group scam | how to check SEBI registered broker and UPI ID\n\nSEBI ne 23 November 2026 ko aise WhatsApp aur Telegram groups se savdhan kiya. Paisa bhejne se pehle firm bhi check karo, account ya UPI ID bhi. Kya tumhe kabhi kisi anjaan stock tips group mein joda gaya hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#sharemarket #stockmarketindia #sebi #cyberfraud #scamalert"
+}
