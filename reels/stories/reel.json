@@ -1,0 +1,189 @@
+{
+  "title": "Khaali charger ka bijli bill",
+  "cover": {
+    "title": "Khaali charger ==kitni bijli== khaata hai?",
+    "theme": "yellow",
+    "art": [
+      "bolt",
+      "phone",
+      "laptop"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Phone nikaala, switch on chhod diya. Khaali charger bill kitna badhayega?",
+      "speak": "Phone निकाला, switch on छोड़ दिया। खाली charger bill कितना बढ़ाएगा?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Switch ON",
+            "icon": "bolt",
+            "cue": "switch"
+          },
+          {
+            "text": "Khaali charger",
+            "icon": "battery-low",
+            "cue": "charger"
+          },
+          {
+            "text": "Bill?",
+            "icon": "page",
+            "cue": "bill"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Bijli phone ke bina bhi jaati hai. Par saal bhar mein 10 rupaye ki, 100 ki, ya 1,000 ki? Hisaab khud nikaalo.",
+      "speak": "बिजली phone के बिना भी जाती है। पर साल भर में दस रुपये की, सौ की, या हज़ार की? हिसाब खुद निकालो।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "₹10?",
+            "cue": "10"
+          },
+          {
+            "text": "₹100?",
+            "cue": "100"
+          },
+          {
+            "text": "₹1,000?",
+            "cue": "1,000"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Stanford Magazine, 2011: Berkeley Lab ka purana test. Khaali phone charger: karib paav watt. Laptop charger: karib saadhe chaar.",
+      "speak": "Stanford Magazine, 2011: Berkeley Lab का पुराना test। खाली phone charger: करीब पाव watt। Laptop charger: करीब साढ़े चार।",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "0.26 W",
+            "text": "Phone: Berkeley Lab, via Stanford Mag 2011",
+            "cue": "paav"
+          },
+          {
+            "value": "4.42 W",
+            "text": "Laptop: Berkeley Lab, via Stanford Mag 2011",
+            "cue": "saadhe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Bill ka 1 unit matlab 1,000 watt, ek ghanta. Isliye 1 watt saal bhar chale, karib 9 unit.",
+      "speak": "Bill का एक unit मतलब हज़ार watt, एक घंटा। इसलिए एक watt साल भर चले, करीब नौ unit।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "1 unit = 1,000 watt, 1 ghanta",
+            "icon": "clock",
+            "cue": "1,000"
+          },
+          {
+            "text": "1 watt, poora saal = karib 9 unit",
+            "icon": "bolt",
+            "cue": "saal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "wipe",
+      "say": "Maan lo unit 8 rupaye, charger saal bhar khaali on. Us test ka phone charger: 20 rupaye se kam. Laptop charger: teen sau ke paar.",
+      "speak": "मान लो unit आठ रुपये, charger साल भर खाली on। उस test का phone charger: बीस रुपये से कम। Laptop charger: तीन सौ के पार।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Phone charger",
+          "icon": "phone",
+          "cue": "phone",
+          "points": [
+            {
+              "text": "Purana test, din-raat on",
+              "cue": "phone"
+            },
+            {
+              "text": "Saal ke karib 2 unit",
+              "cue": "20"
+            },
+            {
+              "text": "₹20 se kam (₹8/unit)",
+              "cue": "kam"
+            }
+          ]
+        },
+        "b": {
+          "title": "Laptop charger",
+          "icon": "laptop",
+          "cue": "Laptop",
+          "points": [
+            {
+              "text": "Purana test, din-raat on",
+              "cue": "Laptop"
+            },
+            {
+              "text": "Saal ke karib 39 unit",
+              "cue": "teen"
+            },
+            {
+              "text": "₹300 ke paar (₹8/unit)",
+              "cue": "paar"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Purana laptop charger khaali laga ho, toh uska switch pehle band karo. Phir phone wala, jiska bill chillar hai.",
+      "speak": "पुराना laptop charger खाली लगा हो, तो उसका switch पहले बंद करो। फिर phone वाला, जिसका bill चिल्लर है।",
+      "show": {
+        "kind": "big",
+        "icon": "laptop",
+        "label": "Pehle purana laptop charger OFF",
+        "text": "Pehle purana laptop charger OFF",
+        "cue": "laptop"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Khaali charger kitni bijli khata hai | charger switch on electricity bill kaise kam kare\n\nWatt × 9 = saal ke karib unit, agar charger din-raat on rahe. ₹8 sirf example hai. Watt Berkeley Lab ke purane test ke hain (Stanford Magazine, 2011); naye charger alag ho sakte hain. Aapke ghar mein kaunsa charger hamesha on rehta hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#electricitybill #saveelectricity #charger #bijlibill #techinhindi"
+}
