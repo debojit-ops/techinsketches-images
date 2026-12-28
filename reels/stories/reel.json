@@ -1,0 +1,199 @@
+{
+  "title": "AI detector ka score saboot nahi",
+  "cover": {
+    "title": "Khud likha, phir bhi ==AI flag==?",
+    "theme": "orange",
+    "art": [
+      "page",
+      "warning",
+      "search"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Assignment khud likha. Detector bola, AI ne likha. Par akela score saboot nahi.",
+      "speak": "Assignment खुद लिखा। Detector बोला, AI ने लिखा। पर अकेला score सबूत नहीं।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Khud likha",
+            "icon": "person",
+            "cue": "khud"
+          },
+          {
+            "text": "AI detector",
+            "icon": "search",
+            "cue": "Detector"
+          },
+          {
+            "text": "Score: AI",
+            "icon": "warning",
+            "cue": "score"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Stanford study, 2023: non-native English writers ke kai TOEFL essays ko detectors ne AI bola. Tumhare saath ho, toh kya dikhaoge?",
+      "speak": "Stanford study, 2023: non-native English writers के कई TOEFL essays को detectors ने AI बोला। तुम्हारे साथ हो, तो क्या दिखाओगे?",
+      "show": {
+        "kind": "steps",
+        "label": "Stanford study, 2023",
+        "items": [
+          {
+            "text": "Insaanon ke TOEFL essays",
+            "icon": "page",
+            "cue": "essays"
+          },
+          {
+            "text": "AI detectors",
+            "icon": "search",
+            "cue": "detectors"
+          },
+          {
+            "text": "Kai essays par label: AI",
+            "icon": "warning",
+            "cue": "AI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Aam detector final text padhta hai. Words predictable lage, toh kai detectors AI bolte hain.",
+      "speak": "आम detector final text पढ़ता है। Words predictable लगे, तो कई detectors AI बोलते हैं।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Final text",
+            "icon": "page",
+            "cue": "text"
+          },
+          {
+            "text": "Predictable?",
+            "icon": "search",
+            "cue": "predictable"
+          },
+          {
+            "text": "Label: AI",
+            "icon": "robot",
+            "cue": "AI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Insaan ka kaam, label AI: yahi false positive hai. Isliye uska safar dikhao.",
+      "speak": "इंसान का काम, label AI: यही false positive है। इसलिए उसका सफ़र दिखाओ।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "False positive",
+          "icon": "warning",
+          "cue": "Insaan",
+          "points": [
+            {
+              "text": "Likha insaan ne",
+              "cue": "kaam"
+            },
+            {
+              "text": "Label laga: AI",
+              "cue": "label"
+            }
+          ]
+        },
+        "b": {
+          "title": "Text ka safar",
+          "icon": "clock",
+          "cue": "uska",
+          "points": [
+            {
+              "text": "Kaise shuru hua",
+              "cue": "safar"
+            },
+            {
+              "text": "Kab kya badla",
+              "cue": "dikhao"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Google Docs mein likha? Version history kholo, edit access chahiye. Purane drafts nikaalo. Code hai? git log commits ki dates dikhayega.",
+      "speak": "Google Docs में लिखा? Version history खोलो, edit access चाहिए। पुराने drafts निकालो। Code है? git log commits की dates दिखाएगा।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Docs: version history",
+            "icon": "clock",
+            "cue": "Version",
+            "tags": [
+              "Old versions",
+              "Edit access"
+            ]
+          },
+          {
+            "text": "Purane drafts, notes",
+            "icon": "folder",
+            "cue": "drafts",
+            "tags": [
+              "Outline",
+              "Sources"
+            ]
+          },
+          {
+            "text": "Code: git log",
+            "icon": "laptop",
+            "cue": "git",
+            "tags": [
+              "Commits",
+              "Dates"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Phir bolo: “Mere drafts dekhiye, mujhse sawaal poochhiye.” Score sawaal uthata hai. Tumhara safar jawaab mein madad karta hai, guarantee nahi.",
+      "speak": "फिर बोलो: “मेरे drafts देखिए, मुझसे सवाल पूछिए।” Score सवाल उठाता है। तुम्हारा सफ़र जवाब में मदद करता है, guarantee नहीं।",
+      "show": {
+        "kind": "quote",
+        "text": "Mere drafts dekhiye, mujhse sawaal poochhiye.",
+        "cue": "Mere"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Second highest salary: SQL ka trap. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Second highest salary: SQL का trap. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Second highest salary: the SQL trap",
+    "short": "Second highest salary: SQL ka trap",
+    "short_speak": "Second highest salary: SQL का trap",
+    "label": "Coming soon",
+    "art": [
+      "database",
+      "search",
+      "person"
+    ]
+  },
+  "caption": "AI detector false positive: how to show your writing process | assignment flagged as AI\n\nDrafts aur version history baat rakhne mein madad karte hain, guarantee nahi. AI use kiya ho toh sach batao. Tumhara khud ka kaam kabhi AI flag hua hai?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Second highest salary: the SQL trap. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#aidetector #assignment #btech #collegestudents #techinhindi"
+}
