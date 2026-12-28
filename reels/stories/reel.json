@@ -1,0 +1,169 @@
+{
+  "title": "Second highest salary: SQL trap",
+  "cover": {
+    "title": "90k, 90k, 70k: ==second highest== kaunsi?",
+    "theme": "blue",
+    "art": [
+      "database",
+      "coin",
+      "search"
+    ]
+  },
+  "series": "Can You Pass This Interview?",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Salaries: 90 hazaar, 90 hazaar, 70 hazaar. Second highest kaunsi hai?",
+      "speak": "Salaries: नब्बे हज़ार, नब्बे हज़ार, सत्तर हज़ार. Second highest कौनसी है?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "90,000",
+            "cue": "90"
+          },
+          {
+            "text": "90,000",
+            "cue": "90"
+          },
+          {
+            "text": "70,000",
+            "cue": "70"
+          },
+          {
+            "text": "2nd highest?",
+            "cue": "highest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "LeetCode ka asli sawaal. Jaldi wali query do jagah phisal sakti hai: tie, ya second salary hi na ho. Dono kaise sambhaalein?",
+      "speak": "LeetCode का असली सवाल. जल्दी वाली query दो जगह फिसल सकती है: tie, या second salary ही ना हो. दोनों कैसे संभालें?",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Tie: same salary",
+            "icon": "users",
+            "cue": "tie",
+            "tags": [
+              "90k",
+              "90k",
+              "70k"
+            ]
+          },
+          {
+            "text": "Second salary hi nahi",
+            "icon": "warning",
+            "cue": "second",
+            "tags": [
+              "90k",
+              "90k"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Pehli koshish: sort karo, ek row chhodo, agli uthao. Par agli bhi 90 hazaar. Row second hai, salary nahi.",
+      "speak": "पहली कोशिश: sort करो, एक row छोड़ो, अगली उठाओ. पर अगली भी नब्बे हज़ार. Row second है, salary नहीं.",
+      "show": {
+        "kind": "code",
+        "label": "Pehli koshish: tie mein galat",
+        "cue": "sort",
+        "lines": [
+          "SELECT salary",
+          "FROM Employee",
+          "ORDER BY salary DESC",
+          "LIMIT 1 OFFSET 1;",
+          "-- result: 90000"
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "DISTINCT se 70 hazaar mila. Par sabki salary same ho? Tab zero rows aati hain, jabki LeetCode ko null chahiye.",
+      "speak": "DISTINCT से सत्तर हज़ार मिला. पर सबकी salary same हो? तब zero rows आती हैं, जबकि LeetCode को null चाहिए.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "DISTINCT: tie hata, 70k mila",
+            "icon": "swap",
+            "cue": "DISTINCT"
+          },
+          {
+            "text": "Sabki same: sirf ek value",
+            "icon": "users",
+            "cue": "same"
+          },
+          {
+            "text": "OFFSET 1: zero rows",
+            "icon": "warning",
+            "cue": "zero"
+          },
+          {
+            "text": "LeetCode ko chahiye: null",
+            "icon": "search",
+            "cue": "null"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Isliye sawaal palto: top salary se kam wali lo, unka MAX nikaalo. Jawab 70 hazaar. Kuch na bache, toh MAX null deta hai.",
+      "speak": "इसलिए सवाल पलटो: top salary से कम वाली लो, उनका MAX निकालो. जवाब सत्तर हज़ार. कुछ ना बचे, तो MAX null देता है.",
+      "show": {
+        "kind": "code",
+        "label": "Tie aur null, dono sambhale",
+        "cue": "palto",
+        "lines": [
+          "SELECT MAX(salary)",
+          "  AS SecondHighestSalary",
+          "FROM Employee",
+          "WHERE salary < (",
+          "  SELECT MAX(salary)",
+          "  FROM Employee",
+          ");"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Par query se pehle poochho: \"Should tied salaries count once?\" Second row aur second highest salary hamesha ek nahi hoti.",
+      "speak": "पर query से पहले पूछो: \"Should tied salaries count once?\" Second row और second highest salary हमेशा एक नहीं होती.",
+      "show": {
+        "kind": "quote",
+        "text": "Should tied salaries count once?",
+        "cue": "Should"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Bina internet login code kaise banta?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: बिना internet login code कैसे बनता?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "How login codes work in airplane mode",
+    "short": "Bina internet login code kaise banta?",
+    "short_speak": "बिना internet login code कैसे बनता?",
+    "label": "Coming soon",
+    "art": [
+      "key",
+      "clock",
+      "phone"
+    ]
+  },
+  "caption": "Second highest salary SQL query | SQL practice question, LeetCode 176\n\nSecond row aur second highest salary hamesha ek nahi hoti. LeetCode 176 distinct salary maangta hai, aur second na ho toh null. Tumhari pehli query kis case mein phisalti: tie ya null?\n\n🎬 Can You Pass This Interview?\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: How login codes work in airplane mode. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#sql #leetcode #codinginhindi #techinhindi #btech"
+}
