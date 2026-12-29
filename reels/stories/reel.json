@@ -1,0 +1,184 @@
+{
+  "title": "WhatsApp se Arattai: sach kya hai?",
+  "cover": {
+    "title": "WhatsApp se Arattai message? ==Abhi nahi==",
+    "theme": "green",
+    "art": [
+      "chat",
+      "swap",
+      "phone"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "WhatsApp se ab seedha Arattai pe message jaayega? Galat. Abhi nahi jaata.",
+      "speak": "WhatsApp से अब सीधा Arattai पे message जाएगा? गलत. अभी नहीं जाता.",
+      "show": {
+        "kind": "big",
+        "icon": "chat",
+        "label": "WhatsApp se Arattai: abhi nahi",
+        "cue": "WhatsApp"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Par khabar jhoothi bhi nahi. Toh sarkar ne kaha kya hai? Aur sach khud kaise parkhein?",
+      "speak": "पर खबर झूठी भी नहीं. तो सरकार ने कहा क्या है? और सच खुद कैसे परखें?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Jhoothi? Nahi",
+            "cue": "jhoothi"
+          },
+          {
+            "text": "Kaha kya hai?",
+            "cue": "kaha"
+          },
+          {
+            "text": "Kaise parkhein",
+            "cue": "kaise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "UPI dekho. Tumhara payment app alag, dukaandaar ka alag, paisa phir bhi pahunchta hai. Prastaav: message bhi aise hi alag apps mein pahunche.",
+      "speak": "UPI देखो. तुम्हारा payment app अलग, दुकानदार का अलग, पैसा फिर भी पहुँचता है. प्रस्ताव: message भी ऐसे ही अलग apps में पहुँचे.",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "UPI: aaj",
+          "icon": "coin",
+          "cue": "UPI",
+          "points": [
+            {
+              "text": "Dono ke app alag",
+              "cue": "dukaandaar"
+            },
+            {
+              "text": "Paisa pahunchta hai",
+              "cue": "pahunchta"
+            }
+          ]
+        },
+        "b": {
+          "title": "Chat: prastaav",
+          "icon": "chat",
+          "cue": "Prastaav",
+          "points": [
+            {
+              "text": "Dono ke app alag",
+              "cue": "apps"
+            },
+            {
+              "text": "Message bhi pahunche",
+              "cue": "pahunche"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "slide",
+      "say": "Par 24 December ko IT ministry ka sirf consultation paper aaya. Yaani sarkar abhi raay maang rahi hai, 31 January tak.",
+      "speak": "पर चौबीस December को IT ministry का सिर्फ consultation paper आया. यानी सरकार अभी राय माँग रही है, इकतीस January तक.",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "24 Dec 2026: paper aaya",
+            "icon": "page",
+            "cue": "paper"
+          },
+          {
+            "text": "Abhi: logon se raay",
+            "icon": "users",
+            "cue": "raay"
+          },
+          {
+            "text": "31 Jan 2027: raay ka aakhri din",
+            "icon": "clock",
+            "cue": "January"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "slide",
+      "say": "Isliye teen cheezein dekho. Final rule bana? Shuru hone ki tareekh aayi? App mein option aaya? Yahan teeno ka jawab: abhi nahi.",
+      "speak": "इसलिए तीन चीज़ें देखो. Final rule बना? शुरू होने की तारीख आई? App में option आया? यहाँ तीनों का जवाब: अभी नहीं.",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Final rule bana?",
+            "icon": "page",
+            "cue": "rule",
+            "tags": [
+              "Abhi nahi"
+            ]
+          },
+          {
+            "text": "Tareekh aayi?",
+            "icon": "clock",
+            "cue": "tareekh",
+            "tags": [
+              "Abhi nahi"
+            ]
+          },
+          {
+            "text": "App mein option aaya?",
+            "icon": "phone",
+            "cue": "option",
+            "tags": [
+              "Abhi nahi"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Family group mein khabar aaye, toh likh dena: Prastaav hai, rule nahi. Arattai ke liye abhi Arattai app hi chahiye.",
+      "speak": "Family group में खबर आए, तो लिख देना: प्रस्ताव है, rule नहीं. Arattai के लिए अभी Arattai app ही चाहिए.",
+      "show": {
+        "kind": "quote",
+        "text": "Prastaav hai, rule nahi. Arattai ke liye abhi Arattai app hi chahiye.",
+        "cue": "Prastaav"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "WhatsApp to Arattai message kaise bheje | WhatsApp Arattai news real or fake\n\nWhatsApp se Arattai pe message abhi sirf ek prastaav hai. IT ministry ke paper pe 31 January 2027 tak raay di ja sakti hai. Agar yeh sach mein aa jaaye, toh tum kaunsa chat app rakhoge?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#whatsapp #arattai #whatsappupdate #technews #technewshindi"
+}
