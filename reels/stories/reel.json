@@ -1,0 +1,210 @@
+{
+  "title": "Purane earphones, live translation",
+  "cover": {
+    "title": "Tamil bola, ==Hindi== sunai di?",
+    "theme": "blue",
+    "art": [
+      "person",
+      "phone",
+      "headphones"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Unhone Tamil bola. Tumhe Hindi sunai di. Wahi purane earphones mein.",
+      "speak": "उन्होंने Tamil बोला। तुम्हें Hindi सुनाई दी। वही पुराने earphones में।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Unhone bola",
+          "icon": "person",
+          "cue": "Unhone",
+          "points": [
+            {
+              "text": "Tamil mein",
+              "cue": "Tamil"
+            },
+            {
+              "text": "Apni bhasha mein",
+              "cue": "bola"
+            }
+          ]
+        },
+        "b": {
+          "title": "Tumne suna",
+          "icon": "headphones",
+          "cue": "Tumhe",
+          "points": [
+            {
+              "text": "Hindi mein",
+              "cue": "Hindi"
+            },
+            {
+              "text": "Purane earphones pe",
+              "cue": "earphones"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Padosi ho, customer ho ya train ka saathi, baat samajh aa sakti hai. Par earphones ne Tamil kab seekhi?",
+      "speak": "पड़ोसी हो, customer हो या train का साथी, बात समझ आ सकती है। पर earphones ने Tamil कब सीखी?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Padosi",
+            "cue": "Padosi"
+          },
+          {
+            "text": "Customer",
+            "cue": "customer"
+          },
+          {
+            "text": "Train saathi",
+            "cue": "train"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Seekhi hi nahi. Tamil ko Hindi mein phone ka Translate app badalta hai. Earphones bas sunate hain. Google kehta hai, koi bhi headphones chalenge.",
+      "speak": "सीखी ही नहीं। Tamil को Hindi में phone का Translate app बदलता है। Earphones बस सुनाते हैं। Google कहता है, कोई भी headphones चलेंगे।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tamil awaaz",
+            "icon": "person",
+            "cue": "Tamil"
+          },
+          {
+            "text": "Translate app",
+            "icon": "phone",
+            "cue": "app"
+          },
+          {
+            "text": "Earphones",
+            "icon": "headphones",
+            "cue": "Earphones"
+          },
+          {
+            "text": "Hindi mein suno",
+            "icon": "chat",
+            "cue": "sunate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Ab internet on rakho. Android pe earphones jodo. Translate app update karke kholo. Neeche Live translate dabao. Mode aur bhashayein chuno.",
+      "speak": "अब internet on रखो। Android पे earphones जोड़ो। Translate app update करके खोलो। नीचे Live translate दबाओ। Mode और भाषाएँ चुनो।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Internet on, earphones jodo",
+            "icon": "wifi",
+            "cue": "internet"
+          },
+          {
+            "text": "Translate app update karke kholo",
+            "icon": "phone",
+            "cue": "kholo"
+          },
+          {
+            "text": "Neeche Live translate dabao",
+            "icon": "chat",
+            "cue": "dabao"
+          },
+          {
+            "text": "Mode aur bhashayein chuno",
+            "icon": "gear",
+            "cue": "chuno"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "Par mode kaunsa? Sirf sunna hai, toh Listening. Baat karni hai, toh Conversation. Bas padhna hai, toh Text only.",
+      "speak": "पर mode कौनसा? सिर्फ़ सुनना है, तो Listening। बात करनी है, तो Conversation। बस पढ़ना है, तो Text only।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Listening",
+            "icon": "headphones",
+            "cue": "Listening",
+            "tags": [
+              "Sirf suno"
+            ]
+          },
+          {
+            "text": "Conversation",
+            "icon": "users",
+            "cue": "Conversation",
+            "tags": [
+              "Baari-baari",
+              "Baat karo"
+            ]
+          },
+          {
+            "text": "Text only",
+            "icon": "page",
+            "cue": "Text",
+            "tags": [
+              "Bas padho",
+              "Awaaz nahi"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Agli baar bhasha alag ho, purane earphones laga lo. Translation thodi peeche chal sakti hai. Bhasha phone badlega, baat tum samjhoge.",
+      "speak": "अगली बार भाषा अलग हो, पुराने earphones लगा लो। Translation थोड़ी पीछे चल सकती है। भाषा phone बदलेगा, बात तुम समझोगे।",
+      "show": {
+        "kind": "quote",
+        "text": "Bhasha phone badlega, baat tum samjhoge.",
+        "cue": "phone"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Google Translate live translate with earphones in Hindi | how to use on Android\n\nGoogle ke mutabik Live translate kisi bhi headphones ke saath chalta hai. Android pe internet on rakho, earphones jodo, Translate app kholo, Live translate dabao aur mode chuno. Tum sabse pehle kaunsi bhasha samajhna chahoge?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#googletranslate #androidtips #mobiletips #techtips #techinhindi"
+}
