@@ -1,0 +1,167 @@
+{
+  "title": "Red ya Blue Team: pehli job?",
+  "cover": {
+    "title": "Bank pe ==nakli attack== bhi asli kaam?",
+    "theme": "blue",
+    "art": [
+      "lock",
+      "shield",
+      "eye"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "Bank pe nakli attack karna bhi asli kaam hai. Permission khud bank deta hai.",
+      "speak": "Bank पे नकली attack करना भी असली काम है। Permission खुद bank देता है।",
+      "show": {
+        "kind": "big",
+        "icon": "lock",
+        "label": "Nakli attack, bank ki permission",
+        "text": "Nakli attack, bank ki permission",
+        "cue": "attack"
+      }
+    },
+    {
+      "id": "question",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Pehli job: Red Team ya Blue Team? Hint RBI rules mein.",
+      "speak": "पहली job: Red Team या Blue Team? Hint RBI rules में।",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Pehli job?",
+            "cue": "job"
+          },
+          {
+            "text": "Red Team?",
+            "cue": "Red"
+          },
+          {
+            "text": "Blue Team?",
+            "cue": "Blue"
+          },
+          {
+            "text": "RBI rules",
+            "cue": "RBI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "red",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Red Team attacker ki nakal karti hai. Maan lo, Windows login pe baar baar password try kiye. Practice sirf apne lab mein.",
+      "speak": "Red Team attacker की नकल करती है। मान लो, Windows login पे बार बार password try किए। Practice सिर्फ अपने lab में।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Red Team",
+            "icon": "person",
+            "cue": "Red"
+          },
+          {
+            "text": "Windows login",
+            "icon": "lock",
+            "cue": "login"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blue",
+      "beat": "build",
+      "turn": "zoom-through",
+      "say": "Par nishaan logs mein bache. Blue Team wahi logs padhti hai. Windows mein 4625 matlab fail, 4624 matlab success. Kai fail, phir success? Jaanch shuru.",
+      "speak": "पर निशान logs में बचे। Blue Team वही logs पढ़ती है। Windows में four-six-two-five मतलब fail, four-six-two-four मतलब success। कई fail, फिर success? जाँच शुरू।",
+      "show": {
+        "kind": "code",
+        "label": "Windows login log (example)",
+        "cue": "logs",
+        "lines": [
+          "4625  login failed",
+          "4625  login failed",
+          "4625  login failed",
+          "4624  login success",
+          "# same source? investigate"
+        ]
+      }
+    },
+    {
+      "id": "answer",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "RBI ke 2026 commercial bank rules mein red teaming exercise optional, par chaubeeson ghante monitoring zaroori. Isliye pehle Blue: SOC analyst.",
+      "speak": "RBI के 2026 commercial bank rules में red teaming exercise optional, पर चौबीसों घंटे monitoring ज़रूरी। इसलिए पहले Blue: SOC analyst।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Red Team",
+          "icon": "person",
+          "cue": "red",
+          "points": [
+            {
+              "text": "Red teaming exercise",
+              "cue": "exercise"
+            },
+            {
+              "text": "RBI para 162: may",
+              "cue": "optional"
+            }
+          ]
+        },
+        "b": {
+          "title": "Blue: monitoring",
+          "icon": "shield",
+          "cue": "chaubeeson",
+          "points": [
+            {
+              "text": "Level 1, round the clock",
+              "cue": "ghante"
+            },
+            {
+              "text": "RBI para 221: shall",
+              "cue": "zaroori"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "line",
+      "beat": "payoff",
+      "turn": "page-turn",
+      "say": "Interview mein bolo: Red bank ki permission se attack karta hai, Blue pakadta hai. Meri shuruaat Blue se.",
+      "speak": "Interview में बोलो: Red bank की permission से attack करता है, Blue पकड़ता है। मेरी शुरुआत Blue से।",
+      "show": {
+        "kind": "quote",
+        "text": "Red bank ki permission se attack karta hai, Blue pakadta hai.",
+        "cue": "Red"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Red Team vs Blue Team in cyber security | first cyber security job for freshers, SOC analyst\n\nRBI ke 2026 rules commercial banks ke liye hain. Yeh shuruaat ka hint dete hain, hiring ka number nahi. SOC role mein IT experience bhi maanga ja sakta hai. Practice sirf apne lab mein ya likhit permission ke saath. Tum pehle kya chunoge, aur kyun?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cybersecurity #ethicalhacking #interviewtips #freshers #btech"
+}
