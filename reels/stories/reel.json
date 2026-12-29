@@ -1,0 +1,186 @@
+{
+  "title": "Customer care number Google kiya?",
+  "cover": {
+    "title": "Google pe helpline number ==kisne daala?==",
+    "theme": "orange",
+    "art": [
+      "search",
+      "phone",
+      "ghost"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Refund ke liye customer care number Google kiya. Par woh number wahan daala kisne?",
+      "speak": "Refund के लिए customer care number Google किया। पर वो number वहाँ डाला किसने?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Refund chahiye",
+            "icon": "phone",
+            "cue": "Refund"
+          },
+          {
+            "text": "Google search",
+            "icon": "search",
+            "cue": "Google"
+          },
+          {
+            "text": "Kisne daala?",
+            "icon": "ghost",
+            "cue": "kisne"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Is baar call tumne khud lagayi. Par saamne asli support hai ya nakli, pehchaanoge kaise?",
+      "speak": "इस बार call तुमने खुद लगाई। पर सामने असली support है या नकली, पहचानोगे कैसे?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Tumne call ki",
+            "icon": "phone",
+            "cue": "tumne"
+          },
+          {
+            "text": "Asli support?",
+            "icon": "headphones",
+            "cue": "asli"
+          },
+          {
+            "text": "Nakli support?",
+            "icon": "ghost",
+            "cue": "nakli"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Kerala Police ke mutabik, thag nakli helpline number internet pe daalte hain. Tum call karo, toh saamne nakli support.",
+      "speak": "Kerala Police के मुताबिक, ठग नकली helpline number internet पे डालते हैं। तुम call करो, तो सामने नकली support।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Thag",
+            "icon": "ghost",
+            "cue": "thag"
+          },
+          {
+            "text": "Nakli number",
+            "icon": "warning",
+            "cue": "helpline"
+          },
+          {
+            "text": "Internet search",
+            "icon": "search",
+            "cue": "internet"
+          },
+          {
+            "text": "Tumhari call",
+            "icon": "phone",
+            "cue": "call"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Phir woh screen-sharing app daalne ko bol sakta hai, jisse use tumhara phone dikhe. Ya sirf 5 rupaye ki verification fee maange.",
+      "speak": "फिर वो screen-sharing app डालने को बोल सकता है, जिससे उसे तुम्हारा phone दिखे। या सिर्फ पाँच रुपये की verification fee माँगे।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Screen-sharing app",
+            "icon": "eye",
+            "cue": "screen-sharing",
+            "tags": [
+              "Phone dikhe"
+            ]
+          },
+          {
+            "text": "₹5 “verification fee”",
+            "icon": "coin",
+            "cue": "5",
+            "tags": [
+              "Chhoti rakam"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Dono mein se kuch bhi maange, call kaato. Number company ki app ya official website se lo. Paise gaye? Turant India ki cybercrime helpline 1930 milao.",
+      "speak": "दोनों में से कुछ भी माँगे, call काटो। Number company की app या official website से लो। पैसे गए? तुरंत India की cybercrime helpline nineteen-thirty मिलाओ।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "App ya fee maange? Call kaato",
+            "icon": "warning",
+            "cue": "kaato"
+          },
+          {
+            "text": "Number: company app ya website",
+            "icon": "lock",
+            "cue": "app"
+          },
+          {
+            "text": "India cybercrime helpline: 1930",
+            "icon": "shield",
+            "cue": "1930"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Search mein number koi thag bhi daal sakta hai. Isliye helpline Google mat karo, company ki app kholo.",
+      "speak": "Search में number कोई ठग भी डाल सकता है। इसलिए helpline Google मत करो, company की app खोलो।",
+      "show": {
+        "kind": "big",
+        "icon": "phone",
+        "label": "Helpline? Company ki app kholo",
+        "cue": "helpline"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Fake customer care number on Google | how to find the real helpline number and avoid fraud\n\nHelpline number company ki app ya official website se lo. Screen-sharing app, fee ya OTP maange, toh call kaat do. Paise chale gaye hon toh turant India ki cybercrime helpline 1930 pe call karo. Tumhare ghar mein customer care number kaun Google karta hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#cybercrime #onlinefraud #scamalert #customercare #cybersecurity"
+}
