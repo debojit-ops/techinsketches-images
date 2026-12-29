@@ -1,0 +1,170 @@
+{
+  "title": "AI ka package: install se pehle",
+  "cover": {
+    "title": "AI ka ==jhootha package== download kaise hua?",
+    "theme": "orange",
+    "art": [
+      "robot",
+      "warning",
+      "laptop"
+    ]
+  },
+  "series": "AI Without the Hype",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "AI ne jhootha package bataya. Phir uske thode downloads aaye.",
+      "speak": "AI ने झूठा package बताया। फिर उसके थोड़े downloads आए।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "AI",
+            "icon": "robot",
+            "cue": "AI"
+          },
+          {
+            "text": "Jhootha package",
+            "icon": "ghost",
+            "cue": "package"
+          },
+          {
+            "text": "Thode downloads",
+            "icon": "laptop",
+            "cue": "downloads"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "USENIX 2025 study: AI ke bataye kai packages exist hi nahi karte the. Install se pehle pakdoge kaise?",
+      "speak": "USENIX 2025 study: AI के बताए कई packages exist ही नहीं करते थे। Install से पहले पकड़ोगे कैसे?",
+      "show": {
+        "kind": "big",
+        "icon": "ghost",
+        "label": "AI ke bataye kai packages the nahi",
+        "cue": "packages"
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "AI ne do asli naam jode: react-codeshift. npm pe naam khaali tha. Koi attacker le sakta tha. Aikido researcher ne placeholder daala, roz thode downloads aaye.",
+      "speak": "AI ने दो असली नाम जोड़े: react-codeshift. npm पे नाम खाली था। कोई attacker ले सकता था। Aikido researcher ने placeholder डाला, रोज़ थोड़े downloads आए।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "AI",
+            "icon": "robot",
+            "cue": "AI"
+          },
+          {
+            "text": "react-codeshift",
+            "icon": "page",
+            "cue": "react-codeshift"
+          },
+          {
+            "text": "npm: naam khaali",
+            "icon": "database",
+            "cue": "npm"
+          },
+          {
+            "text": "Placeholder",
+            "icon": "folder",
+            "cue": "placeholder"
+          },
+          {
+            "text": "Thode downloads",
+            "icon": "laptop",
+            "cue": "downloads"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "reveal",
+      "say": "Pehle teen sawaal: kab bana, code kahan hai, kaun sambhalta hai? npm view bina install dikhata hai. Python mein PyPI page dekho.",
+      "speak": "पहले तीन सवाल: कब बना, code कहाँ है, कौन सँभालता है? npm view बिना install दिखाता है। Python में PyPI page देखो।",
+      "show": {
+        "kind": "code",
+        "label": "PKG = package ka naam",
+        "cue": "sawaal",
+        "lines": [
+          "# kab bana",
+          "npm view PKG time.created",
+          "# code kahan hai",
+          "npm view PKG repository.url",
+          "# kaun sambhalta hai",
+          "npm view PKG maintainers",
+          "# Python: pypi.org page dekho"
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "React-codeshift ke record mein repository link nahi. jscodeshift mein Facebook ki repository hai. Par link jhootha ho sakta hai. Ishaare hain, proof nahi.",
+      "speak": "React-codeshift के record में repository link नहीं। jscodeshift में Facebook की repository है। पर link झूठा हो सकता है। इशारे हैं, proof नहीं।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "react-codeshift",
+            "icon": "ghost",
+            "cue": "React-codeshift",
+            "tags": [
+              "repo nahi"
+            ]
+          },
+          {
+            "text": "jscodeshift",
+            "icon": "page",
+            "cue": "jscodeshift",
+            "tags": [
+              "repo hai",
+              "Facebook"
+            ]
+          },
+          {
+            "text": "Ishaare, proof nahi",
+            "icon": "warning",
+            "cue": "Ishaare"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Install hua, matlab package sahi? Nahi. Matlab sirf itna, us naam pe kuch rakha hai.",
+      "speak": "Install हुआ, मतलब package सही? नहीं। मतलब सिर्फ़ इतना, उस नाम पे कुछ रखा है।",
+      "show": {
+        "kind": "quote",
+        "text": "Install hua, matlab sirf itna: us naam pe kuch rakha hai.",
+        "cue": "Nahi"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: Offer letter asli hai ya fake?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: Offer letter असली है या fake?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Offer letter: real or fake? Check this first",
+    "short": "Offer letter asli hai ya fake?",
+    "short_speak": "Offer letter असली है या fake?",
+    "label": "Coming soon",
+    "art": [
+      "envelope",
+      "warning",
+      "search"
+    ]
+  },
+  "caption": "How to spot a suspicious npm or pip package | AI hallucinated fake packages\n\nPackage kab bana, code kahan hai, kaun sambhalta hai: install se pehle teeno dekho. Yeh guarantee nahi, par AI ke banaye naam pakadne mein madad kar sakta hai. AI ne tumhe kabhi aisa package bataya jo tha hi nahi?\n\n🎬 AI Without the Hype\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: Offer letter: real or fake? Check this first. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#codinginhindi #techinhindi #vibecoding #npm #cybersecurity"
+}
