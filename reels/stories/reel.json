@@ -1,0 +1,173 @@
+{
+  "title": "25 free AI videos, 31 January tak",
+  "cover": {
+    "title": "Chai ka cup naachega? ==Free limit== mein",
+    "theme": "orange",
+    "art": [
+      "laptop",
+      "robot",
+      "coin"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "hook",
+      "beat": "problem",
+      "say": "Tumhara chai ka cup cartoon mein naach sakta hai. Free limit mein, zero rupaye.",
+      "speak": "तुम्हारा चाय का कप cartoon में नाच सकता है। Free limit में, zero रुपये।",
+      "show": {
+        "kind": "big",
+        "icon": "coin",
+        "label": "Cartoon cup: free limit tak ₹0",
+        "text": "Cartoon cup: free limit tak ₹0",
+        "cue": "cup"
+      }
+    },
+    {
+      "id": "offer",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Google ke video tool Vids mein 31 January tak 25 AI videos free. Pehle mahine ke 4 the. Par AI ko bolna kya hai?",
+      "speak": "Google के video tool Vids में इकतीस January तक पच्चीस AI videos free। पहले महीने के चार थे। पर AI को बोलना क्या है?",
+      "show": {
+        "kind": "stat",
+        "items": [
+          {
+            "value": "25",
+            "text": "AI videos tak free, 31 Jan 2027 tak: Google",
+            "cue": "25"
+          },
+          {
+            "value": "4",
+            "text": "pehle har mahine ki limit: Google",
+            "cue": "4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "open",
+      "beat": "build",
+      "turn": "push-up",
+      "say": "Computer pe vids.new kholo, apne Google account se. Phone pe Vids mein video banta nahi. Phir Create AI videos chuno.",
+      "speak": "Computer पे vids.new खोलो, अपने Google account से। Phone पे Vids में video बनता नहीं। फिर Create AI videos चुनो।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Computer",
+            "icon": "laptop",
+            "cue": "Computer"
+          },
+          {
+            "text": "vids.new",
+            "icon": "browser",
+            "cue": "vids.new"
+          },
+          {
+            "text": "Google account",
+            "icon": "person",
+            "cue": "account"
+          },
+          {
+            "text": "Create AI videos",
+            "icon": "robot",
+            "cue": "Create"
+          }
+        ]
+      }
+    },
+    {
+      "id": "director",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Ab director ki tarah teen baatein socho. Scene mein kaun hai? Kya kar raha hai? Camera kaise chalega?",
+      "speak": "अब director की तरह तीन बातें सोचो। Scene में कौन है? क्या कर रहा है? Camera कैसे चलेगा?",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Tumhara scene",
+          "cue": "director"
+        },
+        "items": [
+          {
+            "text": "Kaun hai?",
+            "icon": "person",
+            "cue": "kaun"
+          },
+          {
+            "text": "Kya kar raha?",
+            "icon": "bolt",
+            "cue": "Kya"
+          },
+          {
+            "text": "Camera kaise?",
+            "icon": "eye",
+            "cue": "Camera"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prompt",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Jaise: 3D cartoon, a smiling tea cup dances. Camera slowly moves closer. English mein likho.",
+      "speak": "जैसे: Three-D cartoon, a smiling tea cup dances. Camera slowly moves closer. English में लिखो।",
+      "show": {
+        "kind": "quote",
+        "text": "3D cartoon, a smiling tea cup dances. Camera slowly moves closer.",
+        "cue": "3D"
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Cup har baar waisa hi naache, zaroori nahi. Clip AI banata hai, par director tum ho: kaun, kya, camera.",
+      "speak": "कप हर बार वैसा ही नाचे, ज़रूरी नहीं। Clip AI बनाता है, पर director तुम हो: कौन, क्या, camera।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "AI: clip banata hai",
+            "icon": "robot",
+            "tags": [
+              "3D cartoon"
+            ],
+            "cue": "AI"
+          },
+          {
+            "text": "Tum: director",
+            "icon": "person",
+            "tags": [
+              "Kaun",
+              "Kya",
+              "Camera"
+            ],
+            "cue": "director"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "Free AI video kaise banaye | Google Vids 3D cartoon video prompt in Hindi\n\nGoogle Vids mein 31 January 2027 tak 25 AI videos tak free, computer pe. Free sirf is limit tak. Yeh 25 kul hain ya har mahine, Google ke post mein saaf nahi, isliye soch kar use karo. Tum kis cheez ko cartoon banaoge?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#aivideo #googlevids #aitools #googleai #techinhindi"
+}
