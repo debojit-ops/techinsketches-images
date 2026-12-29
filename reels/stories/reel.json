@@ -1,0 +1,197 @@
+{
+  "title": "Airplane mode mein login code?",
+  "cover": {
+    "title": "Network nahi, phir ==login code== kaise?",
+    "theme": "blue",
+    "art": [
+      "phone",
+      "key",
+      "clock"
+    ]
+  },
+  "series": "Inside the Internet",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Phone airplane mode mein. Phir bhi authenticator app naya login code bana rahi hai.",
+      "speak": "Phone airplane mode में। फिर भी authenticator app नया login code बना रही है।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Airplane mode",
+            "icon": "phone",
+            "cue": "airplane"
+          },
+          {
+            "text": "Authenticator",
+            "icon": "lock",
+            "cue": "authenticator"
+          },
+          {
+            "text": "Naya code",
+            "icon": "key",
+            "cue": "code"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "SMS ko network chahiye. Ye code kahan se aaya? Aur sahi dikhta code bhi reject kyun hota hai?",
+      "speak": "SMS को network चाहिए। ये code कहाँ से आया? और सही दिखता code भी reject क्यों होता है?",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "SMS OTP",
+          "icon": "envelope",
+          "cue": "SMS",
+          "points": [
+            {
+              "text": "Network chahiye",
+              "cue": "network"
+            },
+            {
+              "text": "Message bahar se aata hai",
+              "cue": "chahiye"
+            }
+          ]
+        },
+        "b": {
+          "title": "App ka code",
+          "icon": "phone",
+          "cue": "code",
+          "points": [
+            {
+              "text": "Kahan se aaya?",
+              "cue": "kahan"
+            },
+            {
+              "text": "Kabhi reject kyun?",
+              "cue": "reject"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Setup wale QR mein secret key hoti hai. Scan karte hi wahi secret phone aur server, dono ke paas.",
+      "speak": "Setup वाले QR में secret key होती है। Scan करते ही वही secret phone और server, दोनों के पास।",
+      "show": {
+        "kind": "map",
+        "center": {
+          "text": "Same secret key",
+          "cue": "secret"
+        },
+        "items": [
+          {
+            "text": "Setup ka QR",
+            "icon": "search",
+            "cue": "QR"
+          },
+          {
+            "text": "Phone",
+            "icon": "phone",
+            "cue": "phone"
+          },
+          {
+            "text": "Server",
+            "icon": "server",
+            "cue": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Secret wahi rehta hai. Par app usmein time milati hai, formula chalati hai. Naya code, aksar har 30 second mein.",
+      "speak": "Secret वही रहता है। पर app उसमें time मिलाती है, formula चलाती है। नया code, अक्सर हर तीस second में।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Secret key",
+            "icon": "key",
+            "cue": "Secret"
+          },
+          {
+            "text": "Current time",
+            "icon": "clock",
+            "cue": "time"
+          },
+          {
+            "text": "Formula",
+            "icon": "gear",
+            "cue": "formula"
+          },
+          {
+            "text": "Naya code",
+            "icon": "phone",
+            "cue": "code"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Server bhi same secret aur apne time se code banata hai. Match hua, toh login. Naam hai TOTP: time-based one-time password.",
+      "speak": "Server भी same secret और अपने time से code बनाता है। Match हुआ, तो login। नाम है TOTP: time-based one-time password।",
+      "show": {
+        "kind": "code",
+        "label": "TOTP: server ka check (simplified)",
+        "cue": "Server",
+        "lines": [
+          "step = int(time.time()) // 30",
+          "code = hotp(secret, step)",
+          "",
+          "if code == user_code:",
+          "    login()"
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Isliye phone ki ghadi galat, toh code reject ho sakta hai. Code ko network nahi, sahi ghadi chahiye.",
+      "speak": "इसलिए phone की घड़ी गलत, तो code reject हो सकता है। Code को network नहीं, सही घड़ी चाहिए।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Phone ki ghadi galat",
+            "icon": "clock",
+            "cue": "ghadi"
+          },
+          {
+            "text": "Code reject ho sakta hai",
+            "icon": "warning",
+            "cue": "reject"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: AI ne fake package install karwaya?. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: AI ने fake package install करवाया?. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "AI told you to install a fake package",
+    "short": "AI ne fake package install karwaya?",
+    "short_speak": "AI ने fake package install करवाया?",
+    "label": "Coming soon",
+    "art": [
+      "robot",
+      "warning",
+      "laptop"
+    ]
+  },
+  "caption": "How Google Authenticator works offline | TOTP explained in Hindi, 2FA code not working\n\nAuthenticator app ka code kahin se aata nahi, phone mein hi banta hai: shared secret aur current time se. Tum login ke liye SMS OTP use karte ho ya authenticator app?\n\n🎬 Inside the Internet\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: AI told you to install a fake package. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#cybersecurity #techinhindi #btech #interviewtips #googleauthenticator"
+}
