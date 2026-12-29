@@ -1,0 +1,163 @@
+{
+  "title": "Offer letter asli hai ya fake?",
+  "cover": {
+    "title": "Sahi email se aaya offer bhi ==fake?==",
+    "theme": "orange",
+    "art": [
+      "envelope",
+      "warning"
+    ]
+  },
+  "series": "Tech Myths: Busted",
+  "scenes": [
+    {
+      "id": "s1",
+      "beat": "problem",
+      "say": "Offer mail mein company ka asli address dikha? Phir bhi fake ho sakta hai.",
+      "speak": "Offer mail में company का असली address दिखा? फिर भी fake हो सकता है.",
+      "show": {
+        "kind": "big",
+        "icon": "envelope",
+        "label": "Address asli. Offer bhi?",
+        "cue": "address"
+      }
+    },
+    {
+      "id": "s2",
+      "beat": "stay",
+      "say": "Infosys ka alert kehta hai, scammers uska domain dikha sakte hain. Toh asli pehchaanein kaise? Teen checks: sender, interview, confirmation.",
+      "speak": "Infosys का alert कहता है, scammers उसका domain दिखा सकते हैं. तो असली पहचानें कैसे? तीन checks: sender, interview, confirmation.",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "Kisne bheja?",
+            "cue": "sender"
+          },
+          {
+            "text": "Kahan hua?",
+            "cue": "interview"
+          },
+          {
+            "text": "Confirm kiya?",
+            "cue": "confirmation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beat": "build",
+      "say": "Pehle sender ka poora domain padho. Wipro ke mutabik fake offers aksar public email ids se aate hain.",
+      "speak": "पहले sender का पूरा domain पढ़ो. Wipro के मुताबिक fake offers अक्सर public email ids से आते हैं.",
+      "show": {
+        "kind": "flow",
+        "seen": 0,
+        "items": [
+          {
+            "text": "Offer mail",
+            "icon": "envelope",
+            "cue": "sender"
+          },
+          {
+            "text": "Poora domain",
+            "icon": "search",
+            "cue": "domain"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "beat": "build",
+      "say": "Domain sahi? Ab interview ka channel dekho. Wipro WhatsApp ya Telegram pe interview request nahi karta. Payment bhi nahi maangta.",
+      "speak": "Domain सही? अब interview का channel देखो. Wipro WhatsApp या Telegram पे interview request नहीं करता. Payment भी नहीं मांगता.",
+      "show": {
+        "kind": "flow",
+        "seen": 2,
+        "items": [
+          {
+            "text": "Offer mail",
+            "icon": "envelope",
+            "cue": "Domain"
+          },
+          {
+            "text": "Poora domain",
+            "icon": "search",
+            "cue": "Domain"
+          },
+          {
+            "text": "Interview kahan?",
+            "icon": "chat",
+            "cue": "channel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beat": "reveal",
+      "say": "Dono theek? Tab bhi mail ke link, attachment, search ads mat kholo. Company ki official careers site ke contact se poochho: “Is this offer genuine?”",
+      "speak": "दोनों ठीक? तब भी mail के link, attachment, search ads मत खोलो. Company की official careers site के contact से पूछो: “Is this offer genuine?”",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Offer mail",
+            "icon": "envelope",
+            "cue": "mail"
+          },
+          {
+            "text": "Poora domain",
+            "icon": "search",
+            "cue": "mail"
+          },
+          {
+            "text": "Interview kahan?",
+            "icon": "chat",
+            "cue": "mail"
+          },
+          {
+            "text": "Careers site",
+            "icon": "browser",
+            "cue": "careers"
+          },
+          {
+            "text": "Official contact",
+            "icon": "shield",
+            "cue": "contact"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "beat": "payoff",
+      "say": "Address sirf daava hai. Saboot tab, jab company khud haan bole. Documents tab tak nahi. Paisa kabhi nahi.",
+      "speak": "Address सिर्फ दावा है. सबूत तब, जब company खुद हाँ बोले. Documents तब तक नहीं. पैसा कभी नहीं.",
+      "show": {
+        "kind": "quote",
+        "text": "Address sirf daava hai. Saboot tab, jab company khud haan bole.",
+        "cue": "daava"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Agla video: WHERE ya HAVING? SQL interview trap. Follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. अगला video: WHERE या HAVING? SQL interview trap. Follow करो!"
+    }
+  ],
+  "next": {
+    "title": "WHERE or HAVING? The SQL interview trap",
+    "short": "WHERE ya HAVING? SQL interview trap",
+    "short_speak": "WHERE या HAVING? SQL interview trap",
+    "label": "Coming soon",
+    "art": [
+      "database",
+      "search",
+      "users"
+    ]
+  },
+  "caption": "How to check if an offer letter is real or fake | fake job offer check for freshers\n\nOffer letter aaye toh teen checks: sender ka poora domain, interview ka channel, aur company ki apni careers site ke contact se confirmation. Tumhe ya kisi dost ko kabhi fake offer aaya hai? Kis baat se pakda?\n\n🎬 Tech Myths: Busted\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Jald hi: WHERE or HAVING? The SQL interview trap. Follow @techinsketches\n👉 Free interview lessons: techinsketches.pages.dev (link in bio)\n\n#offerletter #jobscam #freshers #placementpreparation #btech"
+}
