@@ -1,0 +1,189 @@
+{
+  "title": "UPI pe extra charge? Kiski fee?",
+  "cover": {
+    "title": "Dukaan ne ==UPI charge== joda. Doge?",
+    "theme": "orange",
+    "art": [
+      "phone",
+      "coin",
+      "warning"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "bill",
+      "beat": "problem",
+      "say": "Bill teen hazaar. Dukandaar bola, UPI charge baarah rupaye extra. Doge?",
+      "speak": "बिल तीन हज़ार। दुकानदार बोला, UPI charge बारह रुपये extra। दोगे?",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Bill ₹3,000",
+            "icon": "page",
+            "cue": "Bill"
+          },
+          {
+            "text": "UPI charge +₹12",
+            "icon": "warning",
+            "cue": "charge"
+          },
+          {
+            "text": "Doge?",
+            "icon": "person",
+            "cue": "Doge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "khabar",
+      "beat": "stay",
+      "turn": "cut",
+      "say": "Khabar thi, do hazaar se upar kai UPI payments pe fee. Par deni kise hai: tumhe ya dukaan ko?",
+      "speak": "ख़बर थी, दो हज़ार से ऊपर कई UPI payments पे fee। पर देनी किसे है: तुम्हें या दुकान को?",
+      "show": {
+        "kind": "chips",
+        "items": [
+          {
+            "text": "₹2,000+ pe fee",
+            "cue": "hazaar"
+          },
+          {
+            "text": "Main dun?",
+            "cue": "tumhe"
+          },
+          {
+            "text": "Dukaan de?",
+            "cue": "dukaan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "beat": "build",
+      "turn": "page-turn",
+      "say": "Plan NPCI ka tha, jo UPI chalata hai. Customer sirf bill de. Fee chhoti nahi, badi dukaan de, bank aur app ko.",
+      "speak": "Plan NPCI का था, जो UPI चलाता है। Customer सिर्फ़ bill दे। Fee छोटी नहीं, बड़ी दुकान दे, bank और app को।",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Tum: sirf bill",
+            "icon": "person",
+            "cue": "Customer"
+          },
+          {
+            "text": "Badi dukaan: fee",
+            "icon": "house",
+            "cue": "badi"
+          },
+          {
+            "text": "Bank aur app",
+            "icon": "card",
+            "cue": "bank"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taali",
+      "beat": "build",
+      "turn": "cut",
+      "say": "Par fee shuru nahi hui. October mein taal di gayi. Baees December ko sansad mein jawab: ab bhi taali hui.",
+      "speak": "पर fee शुरू नहीं हुई। October में टाल दी गई। बाईस December को संसद में जवाब: अब भी टाली हुई।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Plan: 15 October se shuru",
+            "icon": "clock",
+            "cue": "shuru"
+          },
+          {
+            "text": "13 October: NPCI ne taal di",
+            "icon": "swap",
+            "cue": "taal"
+          },
+          {
+            "text": "22 December: ab bhi taali hui",
+            "icon": "page",
+            "cue": "December"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bolo",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "Kal lage, tab bhi NPCI ke mutabik dukaan ise customer se nahi le sakti. Toh bolo: UPI fee nahi, sirf bill ka amount lijiye.",
+      "speak": "कल लगे, तब भी NPCI के मुताबिक़ दुकान इसे customer से नहीं ले सकती। तो बोलो: UPI fee नहीं, सिर्फ़ bill का amount लीजिए।",
+      "show": {
+        "kind": "quote",
+        "text": "UPI fee nahi, sirf bill ka amount lijiye.",
+        "cue": "bolo"
+      }
+    },
+    {
+      "id": "zero",
+      "beat": "payoff",
+      "turn": "wipe",
+      "say": "Toh baarah rupaye? Fee lage bhi, tumhari nahi. Family ya dost ko bhejo, rakam chhoti ya badi, fee zero.",
+      "speak": "तो बारह रुपये? Fee लगे भी, तुम्हारी नहीं। Family या दोस्त को भेजो, रक़म छोटी या बड़ी, fee zero।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Dukaan ka bill",
+          "icon": "page",
+          "cue": "baarah",
+          "points": [
+            {
+              "text": "UPI fee lage bhi",
+              "cue": "lage"
+            },
+            {
+              "text": "Tumhari nahi",
+              "cue": "tumhari"
+            }
+          ]
+        },
+        "b": {
+          "title": "Family aur dost",
+          "icon": "users",
+          "cue": "Family",
+          "points": [
+            {
+              "text": "Rakam chhoti ya badi",
+              "cue": "rakam"
+            },
+            {
+              "text": "UPI fee zero",
+              "cue": "zero"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "UPI charges above 2000 rupees: who pays, customer or shop? | UPI fee update December 2026\n\n28 December 2026 tak: UPI fee taali hui hai, nayi tareekh nahi aayi. NPCI ne Supreme Court mein kaha hai ki dukaan ise customer se nahi le sakti. Kya kisi dukaan ne tumse UPI ka extra charge maanga hai?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#upi #upipayment #upicharges #digitalpayments #npci"
+}
