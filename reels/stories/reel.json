@@ -1,0 +1,209 @@
+{
+  "title": "WhatsApp Web: tab band, login on?",
+  "cover": {
+    "title": "Tab band kiya. WhatsApp ==abhi bhi khula?==",
+    "theme": "green",
+    "art": [
+      "browser",
+      "lock",
+      "phone"
+    ]
+  },
+  "series": "none",
+  "scenes": [
+    {
+      "id": "tab-band",
+      "beat": "problem",
+      "say": "Print nikalwaya, WhatsApp Web ka tab band kiya. Par login shayad abhi bhi chalu!",
+      "speak": "Print निकलवाया, WhatsApp Web का tab बंद किया। पर login शायद अभी भी चालू!",
+      "show": {
+        "kind": "flow",
+        "items": [
+          {
+            "text": "Print nikalwaya",
+            "icon": "page",
+            "cue": "Print"
+          },
+          {
+            "text": "Tab band kiya",
+            "icon": "browser",
+            "cue": "tab"
+          },
+          {
+            "text": "Login chalu?",
+            "icon": "warning",
+            "cue": "login"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kya-ho-sakta",
+      "beat": "stay",
+      "say": "Sarkari cybercrime centre I4C ki chetavni: koi aur chats padh sakta hai, tumhare naam se message bhej sakta hai. Ab ghar se kaise rokoge?",
+      "speak": "सरकारी cybercrime centre आई-फ़ोर-सी की चेतावनी: कोई और chats पढ़ सकता है, तुम्हारे नाम से message भेज सकता है। अब घर से कैसे रोकोगे?",
+      "show": {
+        "kind": "flow",
+        "seen": 3,
+        "items": [
+          {
+            "text": "Print nikalwaya",
+            "icon": "page",
+            "cue": "Sarkari"
+          },
+          {
+            "text": "Tab band kiya",
+            "icon": "browser",
+            "cue": "Sarkari"
+          },
+          {
+            "text": "Login chalu?",
+            "icon": "warning",
+            "cue": "Sarkari"
+          },
+          {
+            "text": "Koi chats padhe",
+            "icon": "eye",
+            "cue": "chats"
+          },
+          {
+            "text": "Naam se message",
+            "icon": "chat",
+            "cue": "message"
+          }
+        ]
+      }
+    },
+    {
+      "id": "darwaza-taala",
+      "beat": "build",
+      "turn": "wipe",
+      "say": "Tab band karna, darwaza bhidana. Log out, taala lagana. Par dukaan se nikal gaye? Chaabi tumhare phone mein bhi hai.",
+      "speak": "Tab बंद करना, दरवाज़ा भिड़ाना। Log out, ताला लगाना। पर दुकान से निकल गए? चाबी तुम्हारे phone में भी है।",
+      "show": {
+        "kind": "versus",
+        "a": {
+          "title": "Tab band",
+          "icon": "browser",
+          "cue": "Tab",
+          "points": [
+            {
+              "text": "Darwaza bas bhida",
+              "cue": "darwaza"
+            },
+            {
+              "text": "Login reh sakta hai",
+              "cue": "bhidana"
+            }
+          ]
+        },
+        "b": {
+          "title": "Log out",
+          "icon": "lock",
+          "cue": "Log",
+          "points": [
+            {
+              "text": "Taala lag gaya",
+              "cue": "taala"
+            },
+            {
+              "text": "Phone se bhi hota hai",
+              "cue": "phone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "phone-se-logout",
+      "beat": "reveal",
+      "turn": "page-turn",
+      "say": "WhatsApp kholo. Android pe teen dots. Phir Linked devices. iPhone pe bhi yahi naam dhoondho. Dukaan ka ya anjaan computer chuno, Log out dabao.",
+      "speak": "WhatsApp खोलो। Android पे तीन dots। फिर Linked devices। iPhone पे भी यही नाम ढूँढो। दुकान का या अनजान computer चुनो, Log out दबाओ।",
+      "show": {
+        "kind": "steps",
+        "items": [
+          {
+            "text": "Android: 3 dots",
+            "icon": "phone",
+            "cue": "Android"
+          },
+          {
+            "text": "Linked devices kholo",
+            "icon": "gear",
+            "cue": "Linked"
+          },
+          {
+            "text": "Dukaan ka ya anjaan computer chuno",
+            "icon": "laptop",
+            "cue": "computer"
+          },
+          {
+            "text": "Log out dabao",
+            "icon": "lock",
+            "cue": "Log"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agli-baar",
+      "beat": "reveal",
+      "turn": "cut",
+      "say": "I4C ki salah: cyber cafe pe login mat karo. Majboori ho toh kaam ke baad khud Log out karo.",
+      "speak": "आई-फ़ोर-सी की सलाह: cyber cafe पे login मत करो। मजबूरी हो तो काम के बाद खुद Log out करो।",
+      "show": {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Cafe pe login nahi",
+            "icon": "warning",
+            "cue": "cafe",
+            "tags": [
+              "I4C"
+            ]
+          },
+          {
+            "text": "Khud Log out karo",
+            "icon": "lock",
+            "cue": "Log",
+            "tags": [
+              "Har baar"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "login-bhi-band",
+      "beat": "payoff",
+      "turn": "cut",
+      "say": "Agli baar dukaan se sirf print mat uthana. Login bhi band karke aana.",
+      "speak": "अगली बार दुकान से सिर्फ़ print मत उठाना। Login भी बंद करके आना।",
+      "show": {
+        "kind": "big",
+        "icon": "lock",
+        "label": "Print liya? Login bhi band karo",
+        "cue": "Login"
+      }
+    },
+    {
+      "id": "next",
+      "say": "Yeh us dost ko bhejo jise iski zaroorat hai. Aisi hi tech updates ke liye follow karo!",
+      "speak": "यह उस दोस्त को भेजो जिसे इसकी ज़रूरत है. ऐसी ही tech updates के लिए follow करो!"
+    }
+  ],
+  "next": {
+    "title": "Fresh tech updates",
+    "short": "tech updates",
+    "short_speak": "tech updates",
+    "label": "Stay updated",
+    "art": [
+      "bulb",
+      "phone",
+      "chart"
+    ],
+    "anyOrder": true
+  },
+  "caption": "WhatsApp Web logout kaise kare | how to log out of WhatsApp Web from phone, linked devices\n\nTab band karne se WhatsApp Web ka login khatam hona zaroori nahi. Apne phone mein Linked devices kholo aur dukaan ya anjaan computer ko Log out karo. Tumhari list mein kitne devices nikle?\n\n📩 Kisi dost ko bhejo jise iski zaroorat hai.\n▶️ Aisi hi tech updates ke liye follow @techinsketches\n👉 Free sketch lessons: techinsketches.pages.dev (link in bio)\n\n#whatsapp #whatsappweb #whatsapptips #cybersecurity #onlinesafety"
+}
