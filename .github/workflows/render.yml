@@ -1,0 +1,18 @@
+name: Join a video
+on: { push: { branches: ['reel-*'] } }
+permissions: { contents: write }
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat parts/p* > reel.mp4
+          echo "b11caa386447c40b192e9fbdd11e8fd53e633ed2c8d5b6231bd12f682d2cddb6  reel.mp4" | sha256sum -c -
+          git rm -rq parts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reel.mp4
+          git commit -qm "The finished video"
+          git push -q
