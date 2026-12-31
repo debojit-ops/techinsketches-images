@@ -1,0 +1,27 @@
+{
+  "name": "cs-sketch-notes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "make": "node src/make.mjs",
+    "samples": "node src/render.mjs && node src/gallery.mjs",
+    "scout": "node src/scout-run.mjs",
+    "post": "node src/post-run.mjs",
+    "site": "node site/build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/caveat-brush": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
+    "playwright-core": "^1.66.1",
+    "roughjs": "^4.6.6",
+    "three": "^0.188.0"
+  }
+}

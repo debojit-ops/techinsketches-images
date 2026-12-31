@@ -1,0 +1,63 @@
+# Draws one 3D Reel on GitHub's computers, so the owner's computer may sleep. reels/world/cloud.mjs puts this file, the film's code and its voice
+# on a branch of their own in the public pictures project (free minutes). Ten computers draw a slice each at once; the last job joins them,
+# adds the sound and saves reel.mp4 and cover.jpg on the same branch. FILM and PARTS are filled in by cloud.mjs.
+name: Draw a 3D Reel
+on: { push: { branches: ['reel-*'] } }
+permissions: { contents: write }
+env: { FILM: 'superbike-poori-khol-dein-toh-film', PARTS: '10' }
+jobs:
+  slice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: true, matrix: { k: [0,1,2,3,4,5,6,7,8,9] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4 # the font and the browser driver
+        with: { repository: debojit-ops/techinsketches, path: learn }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) & a=$!
+          npm ci --no-audit --no-fund & b=$!
+          (cd learn && npm ci --no-audit --no-fund) & c=$!
+          wait $a && wait $b && wait $c
+      - run: ffmpeg -v error -y -i film/voice.flac film/voice.wav
+      - run: node reels/world/shot.mjs "$FILM" film part "${{ matrix.k }}/$PARTS"
+      - uses: actions/upload-artifact@v4
+        with: { name: 'part-${{ matrix.k }}', path: 'film/part${{ matrix.k }}.mp4', retention-days: 1 }
+  join:
+    needs: slice
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: debojit-ops/techinsketches, path: learn }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy) & a=$!
+          npm ci --no-audit --no-fund & b=$!
+          (cd learn && npm ci --no-audit --no-fund) & c=$!
+          wait $a && wait $b && wait $c
+      - run: ffmpeg -v error -y -i film/voice.flac film/voice.wav
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'part-*', merge-multiple: true, path: film }
+      - name: Join the slices and add the sound
+        run: |
+          node reels/world/shot.mjs "$FILM" film cover
+          node reels/world/shot.mjs "$FILM" film cues
+          python3 reels/sound.py film
+          for k in $(seq 0 $((PARTS - 1))); do echo "file 'part$k.mp4'"; done > film/parts.txt
+          ffmpeg -v error -y -f concat -safe 0 -i film/parts.txt -c copy film/silent.mp4
+          ffmpeg -v error -y -i film/silent.mp4 -i film/sound.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart reel.mp4
+          v=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of csv=p=0 reel.mp4); a=$(ffprobe -v error -select_streams a:0 -show_entries stream=duration -of csv=p=0 reel.mp4)
+          echo "video $v s, sound $a s"; awk -v v="$v" -v a="$a" 'BEGIN { d = v - a; if (v < 40 || v > 178 || d > 0.6 || d < -0.6) exit 1 }'
+          cp film/cover.jpg cover.jpg
+      - name: Save the video
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reel.mp4 cover.jpg
+          git commit -qm "The finished video"
+          git push -q
